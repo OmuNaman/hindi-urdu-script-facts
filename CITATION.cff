@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Why Do Language Models Miss Hindi and Urdu Facts When the Script Changes?"
+authors:
+  - family-names: Dwivedi
+    given-names: Naman
+    affiliation: Vizuara AI Labs
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Why Do Language Models Miss Hindi and Urdu Facts When the Script Changes?"
+  authors:
+    - family-names: Dwivedi
+      given-names: Naman
+      affiliation: Vizuara AI Labs
+  conference:
+    name: "5th Workshop on Deployable AI (DAI) at AAAI-27"
+    city: "Montréal"
+    country: CA
+  year: 2027

@@ -1,0 +1,25 @@
+# Exploratory punctuation and numerical-state checks
+
+Prepared on 2026-09-30 before any inference for this follow-up. The earlier results are known. This is exploratory, not a change to the original pre-registration. Preserve all frozen files and original results.
+
+## Paired punctuation check
+
+Use every existing word-composed question in `data/revision-v3/corrected_composition.jsonl`: 461 Hindi-source and 461 Urdu-source facts. Preserve order, subjects, options, answer indices, all internal characters, and word spellings. Replace only the terminal question punctuation with ASCII U+002E full stop. Hindi questions end with U+0964 and Urdu-source questions end with U+06D4. Assert the source-specific code point before editing. Do not change the answer prompt or generate new translations. Record every before/after question and source hash. A preparation assertion caught an incorrect visual reading of the Urdu punctuation. Code-point inspection confirmed the original plan's two distinct endings before any inference. The implementation and test now check them explicitly.
+
+Run the same five pinned models in `configs/models.json`, with the original libraries, BF16 precision, attention implementation, right padding, and option-logit decision. Reuse 24-item batches from the historical surface run, including their exact original input context. First re-score original batches that contain these 922 questions and verify original option logits within 1e-6 and exactly matching predictions. Correct the composed questions in those same batches, leaving any surrounding rows unchanged. Save all four option logits, predictions and correctness, before and after. Stop a model on parity failure and preserve its diagnostics. No retries or alternative numerical setting will replace a failed primary run.
+
+Report native, uroman, original word-composed and ASCII-period word-composed accuracies beside each other. Native/uroman/original table cells remain the frozen canonical cells. The new contrasts are corrected minus original composed accuracy and corrected composed minus uroman accuracy, paired on the same 461 fact IDs within each source. Use 2,000 fact-bootstrap draws, seed 20261004, two-sided percentile 95% intervals. Report all five models, both sources, gains, harms and null or negative results. No selected subset or hypothesis gate will be used. Expected outcome: removing the punctuation may change some predictions, while much of the spelling benefit will remain. This expectation does not determine reporting.
+
+## Urdu subject-state investigation
+
+Use the existing 250 Hindi-source causal facts and the already committed original/corrected Urdu prompts from the earlier ending check. Do not redo its patching or alter its results. Only Gemma 2 9B and Llama 3.1 8B need this diagnostic. Reuse the original 24/32-item batches, subject positions and fixed 0.10 to 0.35 window. Verify identical token prefixes through each subject. Capture original/corrected states with the frozen encoding and forward functions, and compare to the already saved per-layer equality counts and maximum absolute differences.
+
+For each fact and layer, report original-state L2 norm, difference L2 norm, their ratio, largest absolute coordinate difference, that difference divided by the original-state L2 norm, and whether the coordinate change exceeds one BF16 unit in the last place at the original value. Keep full per-fact diagnostics. Identify the maximum relative L2 difference and the state that attains the largest absolute coordinate difference.
+
+Separate suffix content from numerical sequence-shape effects with: (a) an exact repeated original run, (b) original and corrected inputs both padded to their shared maximum sequence length in each original batch, and (c) a float32 replay of the batch containing the maximum relative L2 difference, with TF32 disabled. Compare the original/corrected prefixes and attention masks through the subject in every condition. Report all outcomes even if common padding does not eliminate the difference. More than one BF16 step is not dismissed as mere output rounding. If common padding eliminates the difference, describe this as evidence for sequence-shape-dependent numerical computation, not as proof that practical subject states are invariant to suffix edits. The causal attention mask alone does not justify bitwise invariance in finite precision.
+
+## Execution and provenance
+
+Commit this plan, preparation, runner, tests and input hashes before launch. Record the exact reviewed commit and UTC launch. Use at most five H100 workers. Cached model revisions must match their pinned metadata. Write only to `punctuation_check/inputs`, `punctuation_check/results/<commit>` and `punctuation_check/analysis/<commit>`. Refuse to overwrite completed outputs. Preserve successes and failures. Do not print, save or commit credentials.
+
+The 461-per-source check concerns unpatched spelling accuracy. The earlier 250-fact check concerns the primary donor contrast, unmodified-question accuracy, and its separate matched spelling baseline. They are distinct cohorts and will be described that way in the paper.

@@ -1,0 +1,11 @@
+{
+  "purpose": "Frozen uroman per-fact inputs and final analysis implementation hashes",
+  "sha256": {
+    "results/full-v1/google--gemma-2-9b/predictions.jsonl": "3cc67adbce7f22713739553d9a859a042a7a07f2f2c10cd341f5fe36054ba689",
+    "results/full-v1/meta-llama--Llama-3.1-8B/predictions.jsonl": "2c7038f1406ff87372359a83fc7180cc2466909f0825839b6b00e13dcb76d6d2",
+    "results/full-v1/Qwen--Qwen3-8B/predictions.jsonl": "222eef1f85be8ea24be74f26b6576adb9d4f9d7ae98b820ec47f4d1f9fde845a",
+    "results/full-v1/Qwen--Qwen3-8B-Base/predictions.jsonl": "4d7e829a45d22e6962caee4ff3fad36fbe2bda975e4bd7ca8331f3afca4b2689",
+    "results/full-v1/sarvamai--sarvam-1/predictions.jsonl": "3c3c006e9daf3b176a0f13f095f46edbae47c0ed4e7944731449e147b8e1588b",
+    "punctuation_check/analyze.py": "a5ef90fb36b3c6824b4d7e9852c7483ba216b2b7f0d0302987491a24ec3312ee"
+  }
+}

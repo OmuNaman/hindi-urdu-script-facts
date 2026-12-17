@@ -1,0 +1,17 @@
+model,language,row,setting,value,lower,upper,valid_resamples,resamples,replicate
+google/gemma-2-2b,Hindi,1,published_pdf_vector_bar,0.101512,,,,,
+google/gemma-2-2b,Hindi,2,released_flores_diacritics_11,0.10151187904967603,0.09613453469977302,0.10452401250355214,50.0,50.0,0.0
+google/gemma-2-2b,Hindi,3,released_dakshina_human_11,0.1936127744510978,0.185629543972247,0.19752181143352934,50.0,50.0,0.0
+google/gemma-2-2b,Hindi,4,adapted_selector_dakshina_human_11_float32,0.1936127744510978,0.185629543972247,0.19752181143352934,50.0,50.0,0.0
+google/gemma-2-2b,Urdu,1,published_pdf_vector_bar,0.071943,,,,,
+google/gemma-2-2b,Urdu,2,released_flores_diacritics_11,0.07194244604316546,0.06781486742424242,0.07408690703267985,50.0,50.0,0.0
+google/gemma-2-2b,Urdu,3,released_dakshina_human_11,0.14906832298136646,0.14752348975412724,0.15984224640040517,50.0,50.0,0.0
+google/gemma-2-2b,Urdu,4,adapted_selector_dakshina_human_11_float32,0.14906832298136646,0.14752348975412724,0.15984224640040517,50.0,50.0,0.0
+meta-llama/Llama-3.2-1B,Hindi,1,published_pdf_vector_bar,0.102941,,,,,
+meta-llama/Llama-3.2-1B,Hindi,2,released_flores_diacritics_11,0.10294117647058823,0.10120481927710843,0.11181426403093492,50.0,50.0,0.0
+meta-llama/Llama-3.2-1B,Hindi,3,released_dakshina_human_11,0.16382252559726962,0.14840989399293286,0.17203532380151387,50.0,50.0,0.0
+meta-llama/Llama-3.2-1B,Hindi,4,adapted_selector_dakshina_human_11_float32,0.16382252559726962,0.14840989399293286,0.17203532380151387,50.0,50.0,0.0
+meta-llama/Llama-3.2-1B,Urdu,1,published_pdf_vector_bar,0.055224,,,,,
+meta-llama/Llama-3.2-1B,Urdu,2,released_flores_diacritics_11,0.05522388059701493,0.05382978437743348,0.05939519065921137,50.0,50.0,0.0
+meta-llama/Llama-3.2-1B,Urdu,3,released_dakshina_human_11,0.08786610878661087,0.08123406425293218,0.09444881509088991,50.0,50.0,0.0
+meta-llama/Llama-3.2-1B,Urdu,4,adapted_selector_dakshina_human_11_float32,0.08786610878661087,0.08123406425293218,0.09444881509088991,50.0,50.0,0.0

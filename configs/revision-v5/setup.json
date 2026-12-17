@@ -1,0 +1,172 @@
+{
+  "created_utc": "2026-09-29T12:53:21.658390+00:00",
+  "upstream_commit": "f0a38142cc8281c5b72080d6ea3f374c9328cc3c",
+  "dataset_id": "openlanguagedata/flores_plus",
+  "dataset_revision": "5fec6c13f9e5a4db2f745d4ec0d7c9721ddc4f06",
+  "panel_source": "data/run_romanize_flores_plus.sh",
+  "panel_source_sha256": "5a97f6346fc27ae096467a09d0b57bd45b38889563f253d3311f84463829f9ee",
+  "languages": [
+    {
+      "code": "hin_Deva",
+      "alias": "hi",
+      "n": 997,
+      "raw_sha256": "def135dec44a6e05e78b4e0481117065a1be01fe859cc532e07f94dcf6ba9109",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "7214b59eeba7d2d8e94df4c26718aeb2947b5c551fa69343e3e81eb541640234",
+      "cached_file_present": true,
+      "cached_sha256": "8309f3304d3c844d9f08e507563a576000a6860bf2d2ffc32f5997ecca2ac68f",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "mar_Deva",
+      "alias": "mr",
+      "n": 997,
+      "raw_sha256": "de8cc46a634d4fbcf60856fd45da497f5cd37eaf119b0631b2abe5ea3ce60322",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "a63d3757d940ccf1d6eca5b1f107d4c2b2edacdd633db149fd79e0c2edfc4118",
+      "cached_file_present": false
+    },
+    {
+      "code": "ben_Beng",
+      "alias": "bn",
+      "n": 997,
+      "raw_sha256": "5e7bc2c11c2943144ba3d79dac82aa60c9661e7aea23258a5d6d26708273a485",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "aee7fe16ec08ee5997a1aeb85e6bba27072cbb108b193fa20ca9bfc084872f65",
+      "cached_file_present": true,
+      "cached_sha256": "bb3526bc7013a2cbaca6ba08b3fd869c94d3ca3043a20c81784f98f68efd0fb3",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "urd_Arab",
+      "alias": "ur",
+      "n": 997,
+      "raw_sha256": "0181ee1bdde655d2eed32fdbc2c0ff0bf77c2876e9d1a7e07e1ac91f51fee9cc",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "fae14fddf199d39b7e6a307a6a8ccbe8e29bfc94da51e907d7d4fd0474fcf920",
+      "cached_file_present": true,
+      "cached_sha256": "f81d9e6b9e5691461be49c4753318f85e30a6840613f04df14e325179cd93650",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "rus_Cyrl",
+      "alias": "ru",
+      "n": 997,
+      "raw_sha256": "ef67fb040a565c162e3250bbc3b73192a59fe1311a09ec66a9467008f3160b69",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "3cad8426c208a2d5f5ccb1bbf5b5284129ffc30636cff4f4421f5f6f31d891a5",
+      "cached_file_present": true,
+      "cached_sha256": "ba7030292f725863e9b47c574f23ba35b6023c6dc04bd832519949944471cde0",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "bul_Cyrl",
+      "alias": "bg",
+      "n": 997,
+      "raw_sha256": "96ac382f40bcf4b983ab45631a028d08ca06ef0fe0d8833d41522c68ee5e863c",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "af2270486f567c9ec4cbf7df0d35ffc5c61b26aa43fb352f3eeae414d23d1f57",
+      "cached_file_present": false
+    },
+    {
+      "code": "jpn_Jpan",
+      "alias": "ja",
+      "n": 997,
+      "raw_sha256": "7c5e6e8a0218548faf2581e479e0b0501c470fd24c9ca1f4c38de04629f152df",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "17a422e2729f2eaecf7bf98aea70e3e72b8cac8acd72547d6ec1ada07ff92f4f",
+      "cached_file_present": true,
+      "cached_sha256": "c1285ccfb79847511cc7f57c0da4efe320c4961220ed439153c6fc24738a51c9",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "cmn_Hans",
+      "alias": "zh",
+      "n": 997,
+      "raw_sha256": "fb87fffbfaceadd065ed2a5afded9e9c719c4470496e9c164a6e60e394a7c505",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "408faf610263d53b3aa173b215c0ce898b165e606f8334373d734698ca8f0575",
+      "cached_file_present": true,
+      "cached_sha256": "e14505b3a7a59373dafbee2624ea54024c215c2e499cb34b52ed26df05cddfff",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "kor_Hang",
+      "alias": "ko",
+      "n": 997,
+      "raw_sha256": "31ed3aa6888ba3d204f50a903aeeade4e29d61f441365a83c16961f1f53f82d1",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "b309cfc95f11fcf5be423eb43c31cef9aef91c504ebd25d4ef6b11cb916c29c2",
+      "cached_file_present": true,
+      "cached_sha256": "63c385f6cfb76006d386a3bf77f66f876c86770f7ba359d02853e6852cd670cb",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "eng_Latn",
+      "alias": "en",
+      "n": 997,
+      "raw_sha256": "5b0267273e0ccc7c2c935f9cb19070f26e4c04775180220ea1a33f72bacbe037",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "51a25f527fd81f428b6933d85a2f5e5544af92aa82042c7fbf0c4120327fba0a",
+      "cached_file_present": true,
+      "cached_sha256": "734f63d9d929582ed9a587fe0d6fcf64bbce8c3c24b1f61de8af58ab879dc02d",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    },
+    {
+      "code": "spa_Latn",
+      "alias": "es",
+      "n": 997,
+      "raw_sha256": "fe127ee1d9ab4002ab211d5a30fcbc5d84fe6a6dabe25dbccf1ea7d42c29900a",
+      "ordered_ids_sha256": "965b226568406c9b915369c326b9f23d75fddbaa275bbba440fbc643f51a51e9",
+      "text_sha256": "f178c85472c1609e419d44c69c8c02d05fa584ed8f89e2a733cd89ae12f641df",
+      "cached_file_present": true,
+      "cached_sha256": "2616aaec51c95e010461647b7ec55dd07edbc186bc517b60e03869d9c3a576e3",
+      "cached_n": 997,
+      "equal_ordered_text": true,
+      "matching_positions": 997
+    }
+  ],
+  "models": [
+    {
+      "id": "google/gemma-2-2b",
+      "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+      "type": "model",
+      "config_access": true,
+      "config_sha256": "56ee4e528fedfe70b2fabb0704eec9f2ef94461de936928220a3d6e7fac5ef98"
+    },
+    {
+      "id": "meta-llama/Llama-3.2-1B",
+      "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+      "type": "model",
+      "config_access": true,
+      "config_sha256": "bfb5d39c327ee5c3a65e3574596ff30b052a445cfc59a25bdf3b4c0c5a44f4d2"
+    },
+    {
+      "id": "EleutherAI/sae-Llama-3.2-1B-131k",
+      "revision": "c0d4d78c87fd77f431e98ba7c182548d4ab521e0",
+      "type": "sae"
+    },
+    {
+      "id": "google/gemma-scope-2b-pt-mlp",
+      "revision": "4c9df613baa9660b522f4c3908b13c9aee41bcad",
+      "type": "sae"
+    }
+  ],
+  "privacy": "Raw FLORES+ text is excluded from Git; no public redistribution."
+}

@@ -1,0 +1,1001 @@
+item_id,relation,variant,recipient,before,after,subject_unchanged
+confirm:P36:Q142:Q90,P36,roman,clean,fraansa ki rajdhani ____ hai।,fraansa ki rajdhani ____ hai.,True
+confirm:P36:Q142:Q90,P36,roman,corrupt,algeria ki rajdhani ____ hai।,algeria ki rajdhani ____ hai.,True
+confirm:P36:Q142:Q90,P36,urdu,clean,فرانس کی راجدھانی ____ ہیث,فرانس کی راجدھانی ____ ہے۔,True
+confirm:P36:Q142:Q90,P36,urdu,corrupt,الجیریا کی راجدھانی ____ ہیث,الجیریا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q80702:Q2807,P36,roman,clean,spanish samrajya ki rajdhani ____ hai।,spanish samrajya ki rajdhani ____ hai.,True
+confirm:P36:Q80702:Q2807,P36,roman,corrupt,aayaralainndda ki rajdhani ____ hai।,aayaralainndda ki rajdhani ____ hai.,True
+confirm:P36:Q80702:Q2807,P36,urdu,clean,سپینش سامراجیہ کی راجدھانی ____ ہیث,سپینش سامراجیہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q80702:Q2807,P36,urdu,corrupt,آئرلینڈ کی راجدھانی ____ ہیث,آئرلینڈ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q1951:Q2096,P36,roman,clean,albarttaa ki rajdhani ____ hai।,albarttaa ki rajdhani ____ hai.,True
+confirm:P36:Q1951:Q2096,P36,roman,corrupt,dakshini kerolaainaa ki rajdhani ____ hai।,dakshini kerolaainaa ki rajdhani ____ hai.,True
+confirm:P36:Q1951:Q2096,P36,urdu,clean,البرٹا کی راجدھانی ____ ہیث,البرٹا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q1951:Q2096,P36,urdu,corrupt,دکشنی کیرولائنا کی راجدھانی ____ ہیث,دکشنی کیرولائنا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q4948:Q641,P36,roman,clean,venice ganarajya ki rajdhani ____ hai।,venice ganarajya ki rajdhani ____ hai.,True
+confirm:P36:Q4948:Q641,P36,roman,corrupt,taataarastaan ki rajdhani ____ hai।,taataarastaan ki rajdhani ____ hai.,True
+confirm:P36:Q4948:Q641,P36,urdu,clean,وینس گنراجیہ کی راجدھانی ____ ہیث,وینس گنراجیہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q4948:Q641,P36,urdu,corrupt,تاتارستان کی راجدھانی ____ ہیث,تاتارستان کی راجدھانی ____ ہے۔,True
+confirm:P36:Q34:Q1754,P36,roman,clean,sweden ki rajdhani ____ hai।,sweden ki rajdhani ____ hai.,True
+confirm:P36:Q34:Q1754,P36,roman,corrupt,sabriya aur monnttenegro ki rajdhani ____ hai।,sabriya aur monnttenegro ki rajdhani ____ hai.,True
+confirm:P36:Q34:Q1754,P36,urdu,clean,سویڈن کی راجدھانی ____ ہیث,سویڈن کی راجدھانی ____ ہے۔,True
+confirm:P36:Q34:Q1754,P36,urdu,corrupt,سربیا اور مونٹینیگرو کی راجدھانی ____ ہیث,سربیا اور مونٹینیگرو کی راجدھانی ____ ہے۔,True
+confirm:P36:Q184:Q2280,P36,roman,clean,belarus ki rajdhani ____ hai।,belarus ki rajdhani ____ hai.,True
+confirm:P36:Q184:Q2280,P36,roman,corrupt,"baaratholomiuu kaaumttii, indiana ki rajdhani ____ hai।","baaratholomiuu kaaumttii, indiana ki rajdhani ____ hai.",True
+confirm:P36:Q184:Q2280,P36,urdu,clean,بیلاروس کی راجدھانی ____ ہیث,بیلاروس کی راجدھانی ____ ہے۔,True
+confirm:P36:Q184:Q2280,P36,urdu,corrupt,"بارتھولومو کاؤنٹی, انڈیانا کی راجدھانی ____ ہیث","بارتھولومو کاؤنٹی, انڈیانا کی راجدھانی ____ ہے۔",True
+confirm:P36:Q222:Q19689,P36,roman,clean,albania ki rajdhani ____ hai।,albania ki rajdhani ____ hai.,True
+confirm:P36:Q222:Q19689,P36,roman,corrupt,poland ki rajdhani ____ hai।,poland ki rajdhani ____ hai.,True
+confirm:P36:Q222:Q19689,P36,urdu,clean,البانیا کی راجدھانی ____ ہیث,البانیا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q222:Q19689,P36,urdu,corrupt,پولینڈ کی راجدھانی ____ ہیث,پولینڈ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q1185:Q1355,P36,roman,clean,karnatak ki rajdhani ____ hai।,karnatak ki rajdhani ____ hai.,True
+confirm:P36:Q1185:Q1355,P36,roman,corrupt,srilanka ki rajdhani ____ hai।,srilanka ki rajdhani ____ hai.,True
+confirm:P36:Q1185:Q1355,P36,urdu,clean,کرناٹک کی راجدھانی ____ ہیث,کرناٹک کی راجدھانی ____ ہے۔,True
+confirm:P36:Q1185:Q1355,P36,urdu,corrupt,شریلنکا کی راجدھانی ____ ہیث,شریلنکا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q842931:Q1354,P36,roman,clean,purvi pakistan ki rajdhani ____ hai।,purvi pakistan ki rajdhani ____ hai.,True
+confirm:P36:Q842931:Q1354,P36,roman,corrupt,ming rajvansh ki rajdhani ____ hai।,ming rajvansh ki rajdhani ____ hai.,True
+confirm:P36:Q842931:Q1354,P36,urdu,clean,پوروی پاکستان کی راجدھانی ____ ہیث,پوروی پاکستان کی راجدھانی ____ ہے۔,True
+confirm:P36:Q842931:Q1354,P36,urdu,corrupt,منگ راجونش کی راجدھانی ____ ہیث,منگ راجونش کی راجدھانی ____ ہے۔,True
+confirm:P36:Q389688:Q5684,P36,roman,clean,hakhaamanii samrajya ki rajdhani ____ hai।,hakhaamanii samrajya ki rajdhani ____ hai.,True
+confirm:P36:Q389688:Q5684,P36,roman,corrupt,tehran praant ki rajdhani ____ hai।,tehran praant ki rajdhani ____ hai.,True
+confirm:P36:Q389688:Q5684,P36,urdu,clean,ہخامنی سامراجیہ کی راجدھانی ____ ہیث,ہخامنی سامراجیہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q389688:Q5684,P36,urdu,corrupt,تہران پرانت کی راجدھانی ____ ہیث,تہران پرانت کی راجدھانی ____ ہے۔,True
+confirm:P36:Q726917:Q37100,P36,roman,clean,auckland kshetra ki rajdhani ____ hai।,auckland kshetra ki rajdhani ____ hai.,True
+confirm:P36:Q726917:Q37100,P36,roman,corrupt,kolaraaddo ki rajdhani ____ hai।,kolaraaddo ki rajdhani ____ hai.,True
+confirm:P36:Q726917:Q37100,P36,urdu,clean,آکلینڈ شیتر کی راجدھانی ____ ہیث,آکلینڈ شیتر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q726917:Q37100,P36,urdu,corrupt,کالراڈو کی راجدھانی ____ ہیث,کالراڈو کی راجدھانی ____ ہے۔,True
+confirm:P36:Q27306:Q64,P36,roman,clean,prashaa rajya ki rajdhani ____ hai।,prashaa rajya ki rajdhani ____ hai.,True
+confirm:P36:Q27306:Q64,P36,roman,corrupt,grand estta ki rajdhani ____ hai।,grand estta ki rajdhani ____ hai.,True
+confirm:P36:Q27306:Q64,P36,urdu,clean,پرشا راجیہ کی راجدھانی ____ ہیث,پرشا راجیہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q27306:Q64,P36,urdu,corrupt,گرانڈ ایسٹ کی راجدھانی ____ ہیث,گرانڈ ایسٹ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q12717:Q6602,P36,roman,clean,baas-rine ki rajdhani ____ hai।,baas-rine ki rajdhani ____ hai.,True
+confirm:P36:Q12717:Q6602,P36,roman,corrupt,naya hempashaayar ki rajdhani ____ hai।,naya hempashaayar ki rajdhani ____ hai.,True
+confirm:P36:Q12717:Q6602,P36,urdu,clean,باس-رائن کی راجدھانی ____ ہیث,باس-رائن کی راجدھانی ____ ہے۔,True
+confirm:P36:Q12717:Q6602,P36,urdu,corrupt,نیا ہیمپشایر کی راجدھانی ____ ہیث,نیا ہیمپشایر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q173822:Q140147,P36,roman,clean,brestta pradesh ki rajdhani ____ hai।,brestta pradesh ki rajdhani ____ hai.,True
+confirm:P36:Q173822:Q140147,P36,roman,corrupt,kabul shahi ki rajdhani ____ hai।,kabul shahi ki rajdhani ____ hai.,True
+confirm:P36:Q173822:Q140147,P36,urdu,clean,بریسٹ پردیش کی راجدھانی ____ ہیث,بریسٹ پردیش کی راجدھانی ____ ہے۔,True
+confirm:P36:Q173822:Q140147,P36,urdu,corrupt,کابل شاہی کی راجدھانی ____ ہیث,کابل شاہی کی راجدھانی ____ ہے۔,True
+confirm:P36:Q30805:Q85,P36,roman,clean,kahira muhaafazaah ki rajdhani ____ hai।,kahira muhaafazaah ki rajdhani ____ hai.,True
+confirm:P36:Q30805:Q85,P36,roman,corrupt,grenaaddaa amirat ki rajdhani ____ hai।,grenaaddaa amirat ki rajdhani ____ hai.,True
+confirm:P36:Q30805:Q85,P36,urdu,clean,قاہرا مہافزاہ کی راجدھانی ____ ہیث,قاہرا مہافزاہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q30805:Q85,P36,urdu,corrupt,گرینیڈا امیرات کی راجدھانی ____ ہیث,گرینیڈا امیرات کی راجدھانی ____ ہے۔,True
+confirm:P36:Q214094:Q3766,P36,roman,clean,homes praanta ki rajdhani ____ hai।,homes praanta ki rajdhani ____ hai.,True
+confirm:P36:Q214094:Q3766,P36,roman,corrupt,dakshini kerolaainaa ki rajdhani ____ hai।,dakshini kerolaainaa ki rajdhani ____ hai.,True
+confirm:P36:Q214094:Q3766,P36,urdu,clean,ہومس پرانت کی راجدھانی ____ ہیث,ہومس پرانت کی راجدھانی ____ ہے۔,True
+confirm:P36:Q214094:Q3766,P36,urdu,corrupt,دکشنی کیرولائنا کی راجدھانی ____ ہیث,دکشنی کیرولائنا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q2131:Q2887,P36,roman,clean,semttiaago metropolitan kshetra ki rajdhani ____ hai।,semttiaago metropolitan kshetra ki rajdhani ____ hai.,True
+confirm:P36:Q2131:Q2887,P36,roman,corrupt,hakhaamanii samrajya ki rajdhani ____ hai।,hakhaamanii samrajya ki rajdhani ____ hai.,True
+confirm:P36:Q2131:Q2887,P36,urdu,clean,سینٹیاگو میٹروپولٹن شیتر کی راجدھانی ____ ہیث,سینٹیاگو میٹروپولٹن شیتر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q2131:Q2887,P36,urdu,corrupt,ہخامنی سامراجیہ کی راجدھانی ____ ہیث,ہخامنی سامراجیہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q1191:Q1156,P36,roman,clean,maharashtra ki rajdhani ____ hai।,maharashtra ki rajdhani ____ hai.,True
+confirm:P36:Q1191:Q1156,P36,roman,corrupt,maanittobaa ki rajdhani ____ hai।,maanittobaa ki rajdhani ____ hai.,True
+confirm:P36:Q1191:Q1156,P36,urdu,clean,مہاراشٹر کی راجدھانی ____ ہیث,مہاراشٹر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q1191:Q1156,P36,urdu,corrupt,مانٹوبا کی راجدھانی ____ ہیث,مانٹوبا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q15121:Q490,P36,roman,clean,milan praant ki rajdhani ____ hai।,milan praant ki rajdhani ____ hai.,True
+confirm:P36:Q15121:Q490,P36,roman,corrupt,ohio ki rajdhani ____ hai।,ohio ki rajdhani ____ hai.,True
+confirm:P36:Q15121:Q490,P36,urdu,clean,ملان پرانت کی راجدھانی ____ ہیث,ملان پرانت کی راجدھانی ____ ہے۔,True
+confirm:P36:Q15121:Q490,P36,urdu,corrupt,اوہایو کی راجدھانی ____ ہیث,اوہایو کی راجدھانی ____ ہے۔,True
+confirm:P36:Q657004:Q79990,P36,roman,clean,"canterbury, nyuujiilaimdd ki rajdhani ____ hai।","canterbury, nyuujiilaimdd ki rajdhani ____ hai.",True
+confirm:P36:Q657004:Q79990,P36,roman,corrupt,sikandariyaa muhaafazaah ki rajdhani ____ hai।,sikandariyaa muhaafazaah ki rajdhani ____ hai.,True
+confirm:P36:Q657004:Q79990,P36,urdu,clean,"کینٹربری, نیوزیلینڈ کی راجدھانی ____ ہیث","کینٹربری, نیوزیلینڈ کی راجدھانی ____ ہے۔",True
+confirm:P36:Q657004:Q79990,P36,urdu,corrupt,سکندریا مہافزاہ کی راجدھانی ____ ہیث,سکندریا مہافزاہ کی راجدھانی ____ ہے۔,True
+confirm:P36:Q17167:Q220,P36,roman,clean,rom ganatantra ki rajdhani ____ hai।,rom ganatantra ki rajdhani ____ hai.,True
+confirm:P36:Q17167:Q220,P36,roman,corrupt,algeria ki rajdhani ____ hai।,algeria ki rajdhani ____ hai.,True
+confirm:P36:Q17167:Q220,P36,urdu,clean,روم گنتنتر کی راجدھانی ____ ہیث,روم گنتنتر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q17167:Q220,P36,urdu,corrupt,الجیریا کی راجدھانی ____ ہیث,الجیریا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q173:Q29364,P36,roman,clean,alaabaamaa ki rajdhani ____ hai।,alaabaamaa ki rajdhani ____ hai.,True
+confirm:P36:Q173:Q29364,P36,roman,corrupt,ddevan ki rajdhani ____ hai।,ddevan ki rajdhani ____ hai.,True
+confirm:P36:Q173:Q29364,P36,urdu,clean,الاباما کی راجدھانی ____ ہیث,الاباما کی راجدھانی ____ ہے۔,True
+confirm:P36:Q173:Q29364,P36,urdu,corrupt,ڈیون کی راجدھانی ____ ہیث,ڈیون کی راجدھانی ____ ہے۔,True
+confirm:P36:Q854:Q35381,P36,roman,clean,srilanka ki rajdhani ____ hai।,srilanka ki rajdhani ____ hai.,True
+confirm:P36:Q854:Q35381,P36,roman,corrupt,kaanaagaavaa priiphekcar ki rajdhani ____ hai।,kaanaagaavaa priiphekcar ki rajdhani ____ hai.,True
+confirm:P36:Q854:Q35381,P36,urdu,clean,شریلنکا کی راجدھانی ____ ہیث,شریلنکا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q854:Q35381,P36,urdu,corrupt,کاناگاوا پریپھیکچر کی راجدھانی ____ ہیث,کاناگاوا پریپھیکچر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q759:Q28249,P36,roman,clean,naya hempashaayar ki rajdhani ____ hai।,naya hempashaayar ki rajdhani ____ hai.,True
+confirm:P36:Q759:Q28249,P36,roman,corrupt,ottaago kshetra ki rajdhani ____ hai।,ottaago kshetra ki rajdhani ____ hai.,True
+confirm:P36:Q759:Q28249,P36,urdu,clean,نیا ہیمپشایر کی راجدھانی ____ ہیث,نیا ہیمپشایر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q759:Q28249,P36,urdu,corrupt,اوٹاگو شیتر کی راجدھانی ____ ہیث,اوٹاگو شیتر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q713750:Q586,P36,roman,clean,paschim germany ki rajdhani ____ hai।,paschim germany ki rajdhani ____ hai.,True
+confirm:P36:Q713750:Q586,P36,roman,corrupt,misisippii ki rajdhani ____ hai।,misisippii ki rajdhani ____ hai.,True
+confirm:P36:Q713750:Q586,P36,urdu,clean,پچھم جرمنی کی راجدھانی ____ ہیث,پچھم جرمنی کی راجدھانی ____ ہے۔,True
+confirm:P36:Q713750:Q586,P36,urdu,corrupt,مسسپی کی راجدھانی ____ ہیث,مسسپی کی راجدھانی ____ ہے۔,True
+confirm:P36:Q23115:Q192240,P36,roman,clean,northahaimpattanashaayar ki rajdhani ____ hai।,northahaimpattanashaayar ki rajdhani ____ hai.,True
+confirm:P36:Q23115:Q192240,P36,roman,corrupt,ohio ki rajdhani ____ hai।,ohio ki rajdhani ____ hai.,True
+confirm:P36:Q23115:Q192240,P36,urdu,clean,نارتھہیمپٹنشایر کی راجدھانی ____ ہیث,نارتھہیمپٹنشایر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q23115:Q192240,P36,urdu,corrupt,اوہایو کی راجدھانی ____ ہیث,اوہایو کی راجدھانی ____ ہے۔,True
+confirm:P36:Q240:Q239,P36,roman,clean,bruselsa ki rajdhani ____ hai।,bruselsa ki rajdhani ____ hai.,True
+confirm:P36:Q240:Q239,P36,roman,corrupt,emiiliyaa-romaanyaa ki rajdhani ____ hai।,emiiliyaa-romaanyaa ki rajdhani ____ hai.,True
+confirm:P36:Q240:Q239,P36,urdu,clean,برسیلس کی راجدھانی ____ ہیث,برسیلس کی راجدھانی ____ ہے۔,True
+confirm:P36:Q240:Q239,P36,urdu,corrupt,ایمیلیا-رومانا کی راجدھانی ____ ہیث,ایمیلیا-رومانا کی راجدھانی ____ ہے۔,True
+confirm:P36:Q238445:Q8810,P36,roman,clean,grenaaddaa amirat ki rajdhani ____ hai।,grenaaddaa amirat ki rajdhani ____ hai.,True
+confirm:P36:Q238445:Q8810,P36,roman,corrupt,aaicii priifekcar ki rajdhani ____ hai।,aaicii priifekcar ki rajdhani ____ hai.,True
+confirm:P36:Q238445:Q8810,P36,urdu,clean,گرینیڈا امیرات کی راجدھانی ____ ہیث,گرینیڈا امیرات کی راجدھانی ____ ہے۔,True
+confirm:P36:Q238445:Q8810,P36,urdu,corrupt,آئچی پریفیکچر کی راجدھانی ____ ہیث,آئچی پریفیکچر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q9337:Q239,P36,roman,clean,phlemish kshetra ki rajdhani ____ hai।,phlemish kshetra ki rajdhani ____ hai.,True
+confirm:P36:Q9337:Q239,P36,roman,corrupt,nova skottiyaa ki rajdhani ____ hai।,nova skottiyaa ki rajdhani ____ hai.,True
+confirm:P36:Q9337:Q239,P36,urdu,clean,پھلیمش شیتر کی راجدھانی ____ ہیث,پھلیمش شیتر کی راجدھانی ____ ہے۔,True
+confirm:P36:Q9337:Q239,P36,urdu,corrupt,نووا سکاٹیا کی راجدھانی ____ ہیث,نووا سکاٹیا کی راجدھانی ____ ہے۔,True
+confirm:P19:Q6122147:Q1165,P19,roman,clean,jagannath mishr ka janm ____ mein hua tha।,jagannath mishr ka janm ____ mein hua tha.,True
+confirm:P19:Q6122147:Q1165,P19,roman,corrupt,lopo sores d albaragaariyaa ka janm ____ mein hua tha।,lopo sores d albaragaariyaa ka janm ____ mein hua tha.,True
+confirm:P19:Q6122147:Q1165,P19,urdu,clean,جگناتھ مشر کا جنم ____ میں ہوا تھابھ,جگناتھ مشر کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q6122147:Q1165,P19,urdu,corrupt,لوپو سوریس ڈی البرگاریا کا جنم ____ میں ہوا تھابھ,لوپو سوریس ڈی البرگاریا کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q312712:Q84,P19,roman,clean,mark strong ka janm ____ mein hua tha।,mark strong ka janm ____ mein hua tha.,True
+confirm:P19:Q312712:Q84,P19,roman,corrupt,amol paalekar ka janm ____ mein hua tha।,amol paalekar ka janm ____ mein hua tha.,True
+confirm:P19:Q312712:Q84,P19,urdu,clean,مارک سٹرانگ کا جنم ____ میں ہوا تھابھ,مارک سٹرانگ کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q312712:Q84,P19,urdu,corrupt,امول پالیکر کا جنم ____ میں ہوا تھابھ,امول پالیکر کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q2076898:Q84,P19,roman,clean,peter mark rojett ka janm ____ mein hua tha।,peter mark rojett ka janm ____ mein hua tha.,True
+confirm:P19:Q2076898:Q84,P19,roman,corrupt,william carlos williams ka janm ____ mein hua tha।,william carlos williams ka janm ____ mein hua tha.,True
+confirm:P19:Q2076898:Q84,P19,urdu,clean,پیٹر مارک روجیٹ کا جنم ____ میں ہوا تھابھ,پیٹر مارک روجیٹ کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q2076898:Q84,P19,urdu,corrupt,ولیم کارلوس ولیمس کا جنم ____ میں ہوا تھابھ,ولیم کارلوس ولیمس کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q2121062:Q172,P19,roman,clean,di vikemdd ka janm ____ mein hua tha।,di vikemdd ka janm ____ mein hua tha.,True
+confirm:P19:Q2121062:Q172,P19,roman,corrupt,william carlos williams ka janm ____ mein hua tha।,william carlos williams ka janm ____ mein hua tha.,True
+confirm:P19:Q2121062:Q172,P19,urdu,clean,دی وکینڈ کا جنم ____ میں ہوا تھابھ,دی وکینڈ کا جنم ____ میں ہوا تھا۔,True
+confirm:P19:Q2121062:Q172,P19,urdu,corrupt,ولیم کارلوس ولیمس کا جنم ____ میں ہوا تھابھ,ولیم کارلوس ولیمس کا جنم ____ میں ہوا تھا۔,True
+confirm:P20:Q310129:Q8652,P20,roman,clean,nicholas liverpool ____ mein mrityu ho gai।,nicholas liverpool ____ mein mrityu ho gai.,True
+confirm:P20:Q310129:Q8652,P20,roman,corrupt,michael dwitiya ____ mein mrityu ho gai।,michael dwitiya ____ mein mrityu ho gai.,True
+confirm:P20:Q310129:Q8652,P20,urdu,clean,نکولس لورپول ____ میں مرتیو ہو گئیشا,نکولس لورپول ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q310129:Q8652,P20,urdu,corrupt,مائکل دوتیہ ____ میں مرتیو ہو گئیشا,مائکل دوتیہ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q455625:Q1754,P20,roman,clean,evartta taube ____ mein mrityu ho gai।,evartta taube ____ mein mrityu ho gai.,True
+confirm:P20:Q455625:Q1754,P20,roman,corrupt,edward hiith ____ mein mrityu ho gai।,edward hiith ____ mein mrityu ho gai.,True
+confirm:P20:Q455625:Q1754,P20,urdu,clean,ایورٹ توبے ____ میں مرتیو ہو گئیشا,ایورٹ توبے ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q455625:Q1754,P20,urdu,corrupt,ایڈورڈ ہیتھ ____ میں مرتیو ہو گئیشا,ایڈورڈ ہیتھ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q83233:Q90,P20,roman,clean,jeksa kosteuu ____ mein mrityu ho gai।,jeksa kosteuu ____ mein mrityu ho gai.,True
+confirm:P20:Q83233:Q90,P20,roman,corrupt,muhammad naajibullaah ____ mein mrityu ho gai।,muhammad naajibullaah ____ mein mrityu ho gai.,True
+confirm:P20:Q83233:Q90,P20,urdu,clean,جیکس کاستیؤ ____ میں مرتیو ہو گئیشا,جیکس کاستیؤ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q83233:Q90,P20,urdu,corrupt,محمد ناجبلاہ ____ میں مرتیو ہو گئیشا,محمد ناجبلاہ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q41640:Q16869,P20,roman,clean,michael dwitiya ____ mein mrityu ho gai।,michael dwitiya ____ mein mrityu ho gai.,True
+confirm:P20:Q41640:Q16869,P20,roman,corrupt,dderiddaa ____ mein mrityu ho gai।,dderiddaa ____ mein mrityu ho gai.,True
+confirm:P20:Q41640:Q16869,P20,urdu,clean,مائکل دوتیہ ____ میں مرتیو ہو گئیشا,مائکل دوتیہ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q41640:Q16869,P20,urdu,corrupt,ڈیرڈا ____ میں مرتیو ہو گئیشا,ڈیرڈا ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q4794148:Q1352,P20,roman,clean,muttulakssmii reddy ____ mein mrityu ho gai।,muttulakssmii reddy ____ mein mrityu ho gai.,True
+confirm:P20:Q4794148:Q1352,P20,roman,corrupt,michael dwitiya ____ mein mrityu ho gai।,michael dwitiya ____ mein mrityu ho gai.,True
+confirm:P20:Q4794148:Q1352,P20,urdu,clean,متلکشمی ریڈی ____ میں مرتیو ہو گئیشا,متلکشمی ریڈی ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q4794148:Q1352,P20,urdu,corrupt,مائکل دوتیہ ____ میں مرتیو ہو گئیشا,مائکل دوتیہ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q36620:Q1085,P20,roman,clean,teko braahe ____ mein mrityu ho gai।,teko braahe ____ mein mrityu ho gai.,True
+confirm:P20:Q36620:Q1085,P20,roman,corrupt,roja paarksa ____ mein mrityu ho gai।,roja paarksa ____ mein mrityu ho gai.,True
+confirm:P20:Q36620:Q1085,P20,urdu,clean,ٹیکو براہے ____ میں مرتیو ہو گئیشا,ٹیکو براہے ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q36620:Q1085,P20,urdu,corrupt,روزا پارکس ____ میں مرتیو ہو گئیشا,روزا پارکس ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q290572:Q1352,P20,roman,clean,bii॰ naagi reddy ____ mein mrityu ho gai।,bii॰ naagi reddy ____ mein mrityu ho gai.,True
+confirm:P20:Q290572:Q1352,P20,roman,corrupt,klos von sttofenabarga ____ mein mrityu ho gai।,klos von sttofenabarga ____ mein mrityu ho gai.,True
+confirm:P20:Q290572:Q1352,P20,urdu,clean,بی ناگی ریڈی ____ میں مرتیو ہو گئیشا,بی ناگی ریڈی ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q290572:Q1352,P20,urdu,corrupt,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئیشا,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q455438:Q84,P20,roman,clean,alen hyuum ____ mein mrityu ho gai।,alen hyuum ____ mein mrityu ho gai.,True
+confirm:P20:Q455438:Q84,P20,roman,corrupt,muhammad zaahir shah ____ mein mrityu ho gai।,muhammad zaahir shah ____ mein mrityu ho gai.,True
+confirm:P20:Q455438:Q84,P20,urdu,clean,ایلین ہیوم ____ میں مرتیو ہو گئیشا,ایلین ہیوم ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q455438:Q84,P20,urdu,corrupt,محمد ظاہر شاہ ____ میں مرتیو ہو گئیشا,محمد ظاہر شاہ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q529276:Q1297,P20,roman,clean,sttaddsa ttarkel ____ mein mrityu ho gai।,sttaddsa ttarkel ____ mein mrityu ho gai.,True
+confirm:P20:Q529276:Q1297,P20,roman,corrupt,klos von sttofenabarga ____ mein mrityu ho gai।,klos von sttofenabarga ____ mein mrityu ho gai.,True
+confirm:P20:Q529276:Q1297,P20,urdu,clean,سٹڈس ٹرکیل ____ میں مرتیو ہو گئیشا,سٹڈس ٹرکیل ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q529276:Q1297,P20,urdu,corrupt,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئیشا,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q233265:Q641,P20,roman,clean,robert browning ____ mein mrityu ho gai।,robert browning ____ mein mrityu ho gai.,True
+confirm:P20:Q233265:Q641,P20,roman,corrupt,robert huuk ____ mein mrityu ho gai।,robert huuk ____ mein mrityu ho gai.,True
+confirm:P20:Q233265:Q641,P20,urdu,clean,رابرٹ براؤننگ ____ میں مرتیو ہو گئیشا,رابرٹ براؤننگ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q233265:Q641,P20,urdu,corrupt,رابرٹ ہوک ____ میں مرتیو ہو گئیشا,رابرٹ ہوک ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q82409:Q84,P20,roman,clean,saimyual tailor kolarij ____ mein mrityu ho gai।,saimyual tailor kolarij ____ mein mrityu ho gai.,True
+confirm:P20:Q82409:Q84,P20,roman,corrupt,muttulakssmii reddy ____ mein mrityu ho gai।,muttulakssmii reddy ____ mein mrityu ho gai.,True
+confirm:P20:Q82409:Q84,P20,urdu,clean,سیمیئل ٹیلر کالرج ____ میں مرتیو ہو گئیشا,سیمیئل ٹیلر کالرج ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q82409:Q84,P20,urdu,corrupt,متلکشمی ریڈی ____ میں مرتیو ہو گئیشا,متلکشمی ریڈی ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q11758:Q270,P20,roman,clean,ludwig laazar zaamenahof ____ mein mrityu ho gai।,ludwig laazar zaamenahof ____ mein mrityu ho gai.,True
+confirm:P20:Q11758:Q270,P20,roman,corrupt,jovaanii piko delaa miiradelaa ____ mein mrityu ho gai।,jovaanii piko delaa miiradelaa ____ mein mrityu ho gai.,True
+confirm:P20:Q11758:Q270,P20,urdu,clean,لڈوگ لازر زامینہوف ____ میں مرتیو ہو گئیشا,لڈوگ لازر زامینہوف ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q11758:Q270,P20,urdu,corrupt,جووانی پکو دیلا میردیلا ____ میں مرتیو ہو گئیشا,جووانی پکو دیلا میردیلا ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q45661:Q90,P20,roman,clean,coco chanel ____ mein mrityu ho gai।,coco chanel ____ mein mrityu ho gai.,True
+confirm:P20:Q45661:Q90,P20,roman,corrupt,michael angelo ____ mein mrityu ho gai।,michael angelo ____ mein mrityu ho gai.,True
+confirm:P20:Q45661:Q90,P20,urdu,clean,coco chanel ____ میں مرتیو ہو گئیشا,coco chanel ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q45661:Q90,P20,urdu,corrupt,مائکل اینجیلو ____ میں مرتیو ہو گئیشا,مائکل اینجیلو ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q29179:Q2807,P20,roman,clean,francisco phremko ____ mein mrityu ho gai।,francisco phremko ____ mein mrityu ho gai.,True
+confirm:P20:Q29179:Q2807,P20,roman,corrupt,bii॰ naagi reddy ____ mein mrityu ho gai।,bii॰ naagi reddy ____ mein mrityu ho gai.,True
+confirm:P20:Q29179:Q2807,P20,urdu,clean,فرانسسکو پھرینکو ____ میں مرتیو ہو گئیشا,فرانسسکو پھرینکو ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q29179:Q2807,P20,urdu,corrupt,بی ناگی ریڈی ____ میں مرتیو ہو گئیشا,بی ناگی ریڈی ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q18425:Q90,P20,roman,clean,marseliin barttalo ____ mein mrityu ho gai।,marseliin barttalo ____ mein mrityu ho gai.,True
+confirm:P20:Q18425:Q90,P20,roman,corrupt,pop nicholas II ____ mein mrityu ho gai।,pop nicholas II ____ mein mrityu ho gai.,True
+confirm:P20:Q18425:Q90,P20,urdu,clean,مرسیلین برٹلو ____ میں مرتیو ہو گئیشا,مرسیلین برٹلو ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q18425:Q90,P20,urdu,corrupt,پوپ نکولس II ____ میں مرتیو ہو گئیشا,پوپ نکولس II ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q1346713:Q10086,P20,roman,clean,krishna pattttaabhi joyiis ____ mein mrityu ho gai।,krishna pattttaabhi joyiis ____ mein mrityu ho gai.,True
+confirm:P20:Q1346713:Q10086,P20,roman,corrupt,francisco phremko ____ mein mrityu ho gai।,francisco phremko ____ mein mrityu ho gai.,True
+confirm:P20:Q1346713:Q10086,P20,urdu,clean,کرشن پٹابھی جوییس ____ میں مرتیو ہو گئیشا,کرشن پٹابھی جوییس ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q1346713:Q10086,P20,urdu,corrupt,فرانسسکو پھرینکو ____ میں مرتیو ہو گئیشا,فرانسسکو پھرینکو ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q21209:Q64,P20,roman,clean,klos von sttofenabarga ____ mein mrityu ho gai।,klos von sttofenabarga ____ mein mrityu ho gai.,True
+confirm:P20:Q21209:Q64,P20,roman,corrupt,ludwig laazar zaamenahof ____ mein mrityu ho gai।,ludwig laazar zaamenahof ____ mein mrityu ho gai.,True
+confirm:P20:Q21209:Q64,P20,urdu,clean,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئیشا,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q21209:Q64,P20,urdu,corrupt,لڈوگ لازر زامینہوف ____ میں مرتیو ہو گئیشا,لڈوگ لازر زامینہوف ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q313776:Q29364,P20,roman,clean,jyorja wallace ____ mein mrityu ho gai।,jyorja wallace ____ mein mrityu ho gai.,True
+confirm:P20:Q313776:Q29364,P20,roman,corrupt,muhammad zaahir shah ____ mein mrityu ho gai।,muhammad zaahir shah ____ mein mrityu ho gai.,True
+confirm:P20:Q313776:Q29364,P20,urdu,clean,جیورج والیس ____ میں مرتیو ہو گئیشا,جیورج والیس ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q313776:Q29364,P20,urdu,corrupt,محمد ظاہر شاہ ____ میں مرتیو ہو گئیشا,محمد ظاہر شاہ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q29297:Q64,P20,roman,clean,karl rittar ____ mein mrityu ho gai।,karl rittar ____ mein mrityu ho gai.,True
+confirm:P20:Q29297:Q64,P20,roman,corrupt,bii॰ naagi reddy ____ mein mrityu ho gai।,bii॰ naagi reddy ____ mein mrityu ho gai.,True
+confirm:P20:Q29297:Q64,P20,urdu,clean,کارل رٹر ____ میں مرتیو ہو گئیشا,کارل رٹر ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q29297:Q64,P20,urdu,corrupt,بی ناگی ریڈی ____ میں مرتیو ہو گئیشا,بی ناگی ریڈی ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q1452713:Q1345,P20,roman,clean,fredrick yujiin aaivsa ____ mein mrityu ho gai।,fredrick yujiin aaivsa ____ mein mrityu ho gai.,True
+confirm:P20:Q1452713:Q1345,P20,roman,corrupt,evartta taube ____ mein mrityu ho gai।,evartta taube ____ mein mrityu ho gai.,True
+confirm:P20:Q1452713:Q1345,P20,urdu,clean,فریڈرک یجین آئوس ____ میں مرتیو ہو گئیشا,فریڈرک یجین آئوس ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q1452713:Q1345,P20,urdu,corrupt,ایورٹ توبے ____ میں مرتیو ہو گئیشا,ایورٹ توبے ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q46830:Q84,P20,roman,clean,robert huuk ____ mein mrityu ho gai।,robert huuk ____ mein mrityu ho gai.,True
+confirm:P20:Q46830:Q84,P20,roman,corrupt,klos von sttofenabarga ____ mein mrityu ho gai।,klos von sttofenabarga ____ mein mrityu ho gai.,True
+confirm:P20:Q46830:Q84,P20,urdu,clean,رابرٹ ہوک ____ میں مرتیو ہو گئیشا,رابرٹ ہوک ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q46830:Q84,P20,urdu,corrupt,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئیشا,کلاس وان سٹافینبرگ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q128967:Q160642,P20,roman,clean,edward hiith ____ mein mrityu ho gai।,edward hiith ____ mein mrityu ho gai.,True
+confirm:P20:Q128967:Q160642,P20,roman,corrupt,roja paarksa ____ mein mrityu ho gai।,roja paarksa ____ mein mrityu ho gai.,True
+confirm:P20:Q128967:Q160642,P20,urdu,clean,ایڈورڈ ہیتھ ____ میں مرتیو ہو گئیشا,ایڈورڈ ہیتھ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q128967:Q160642,P20,urdu,corrupt,روزا پارکس ____ میں مرتیو ہو گئیشا,روزا پارکس ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q470140:Q23436,P20,roman,clean,james young simpson ____ mein mrityu ho gai।,james young simpson ____ mein mrityu ho gai.,True
+confirm:P20:Q470140:Q23436,P20,roman,corrupt,edward hiith ____ mein mrityu ho gai।,edward hiith ____ mein mrityu ho gai.,True
+confirm:P20:Q470140:Q23436,P20,urdu,clean,جیمس ینگ سمپسن ____ میں مرتیو ہو گئیشا,جیمس ینگ سمپسن ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q470140:Q23436,P20,urdu,corrupt,ایڈورڈ ہیتھ ____ میں مرتیو ہو گئیشا,ایڈورڈ ہیتھ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q1373408:Q1156,P20,roman,clean,vii shaamtaaraam ____ mein mrityu ho gai।,vii shaamtaaraam ____ mein mrityu ho gai.,True
+confirm:P20:Q1373408:Q1156,P20,roman,corrupt,imglainndda ke henry chaturth ____ mein mrityu ho gai।,imglainndda ke henry chaturth ____ mein mrityu ho gai.,True
+confirm:P20:Q1373408:Q1156,P20,urdu,clean,وی شانتارام ____ میں مرتیو ہو گئیشا,وی شانتارام ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q1373408:Q1156,P20,urdu,corrupt,انگلینڈ کے ہینری چترتھ ____ میں مرتیو ہو گئیشا,انگلینڈ کے ہینری چترتھ ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q184535:Q1754,P20,roman,clean,sofia kovaalevaskayaa ____ mein mrityu ho gai।,sofia kovaalevaskayaa ____ mein mrityu ho gai.,True
+confirm:P20:Q184535:Q1754,P20,roman,corrupt,muhammad naajibullaah ____ mein mrityu ho gai।,muhammad naajibullaah ____ mein mrityu ho gai.,True
+confirm:P20:Q184535:Q1754,P20,urdu,clean,صوفیا کووالیوسکیا ____ میں مرتیو ہو گئیشا,صوفیا کووالیوسکیا ____ میں مرتیو ہو گئی۔,True
+confirm:P20:Q184535:Q1754,P20,urdu,corrupt,محمد ناجبلاہ ____ میں مرتیو ہو گئیشا,محمد ناجبلاہ ____ میں مرتیو ہو گئی۔,True
+confirm:P17:Q235727:Q262,P17,roman,clean,guelamaa praant ____ mein sthit hai।,guelamaa praant ____ mein sthit hai.,True
+confirm:P17:Q235727:Q262,P17,roman,corrupt,shaafahaausan kainttan ____ mein sthit hai।,shaafahaausan kainttan ____ mein sthit hai.,True
+confirm:P17:Q235727:Q262,P17,urdu,clean,گیلما پرانت ____ میں ستھت ہیث,گیلما پرانت ____ میں ستھت ہے۔,True
+confirm:P17:Q235727:Q262,P17,urdu,corrupt,شافہاؤسن کینٹن ____ میں ستھت ہیث,شافہاؤسن کینٹن ____ میں ستھت ہے۔,True
+confirm:P17:Q1288:Q40,P17,roman,clean,kaarapaithii parvat ____ mein sthit hai।,kaarapaithii parvat ____ mein sthit hai.,True
+confirm:P17:Q1288:Q40,P17,roman,corrupt,risodd ____ mein sthit hai।,risodd ____ mein sthit hai.,True
+confirm:P17:Q1288:Q40,P17,urdu,clean,کارپیتھی پروت ____ میں ستھت ہیث,کارپیتھی پروت ____ میں ستھت ہے۔,True
+confirm:P17:Q1288:Q40,P17,urdu,corrupt,رسوڈ ____ میں ستھت ہیث,رسوڈ ____ میں ستھت ہے۔,True
+confirm:P17:Q171382:Q889,P17,roman,clean,baamayaan praanta ____ mein sthit hai।,baamayaan praanta ____ mein sthit hai.,True
+confirm:P17:Q171382:Q889,P17,roman,corrupt,saraniyaa ____ mein sthit hai।,saraniyaa ____ mein sthit hai.,True
+confirm:P17:Q171382:Q889,P17,urdu,clean,بامیان پرانت ____ میں ستھت ہیث,بامیان پرانت ____ میں ستھت ہے۔,True
+confirm:P17:Q171382:Q889,P17,urdu,corrupt,سرنیا ____ میں ستھت ہیث,سرنیا ____ میں ستھت ہے۔,True
+confirm:P17:Q3505860:Q842,P17,roman,clean,suvek ____ mein sthit hai।,suvek ____ mein sthit hai.,True
+confirm:P17:Q3505860:Q842,P17,roman,corrupt,boss sansthan ____ mein sthit hai।,boss sansthan ____ mein sthit hai.,True
+confirm:P17:Q3505860:Q842,P17,urdu,clean,سویک ____ میں ستھت ہیث,سویک ____ میں ستھت ہے۔,True
+confirm:P17:Q3505860:Q842,P17,urdu,corrupt,بوس سنستھان ____ میں ستھت ہیث,بوس سنستھان ____ میں ستھت ہے۔,True
+confirm:P17:Q2973:Q183,P17,roman,clean,Darmstadt ____ mein sthit hai।,Darmstadt ____ mein sthit hai.,True
+confirm:P17:Q2973:Q183,P17,roman,corrupt,jaapharaa nagarpalika ____ mein sthit hai।,jaapharaa nagarpalika ____ mein sthit hai.,True
+confirm:P17:Q2973:Q183,P17,urdu,clean,Darmstadt ____ میں ستھت ہیث,Darmstadt ____ میں ستھت ہے۔,True
+confirm:P17:Q2973:Q183,P17,urdu,corrupt,جاپھرا نگرپالکا ____ میں ستھت ہیث,جاپھرا نگرپالکا ____ میں ستھت ہے۔,True
+confirm:P17:Q7163363:Q668,P17,roman,clean,pennahobilam (anamtapur) ____ mein sthit hai।,pennahobilam (anamtapur) ____ mein sthit hai.,True
+confirm:P17:Q7163363:Q668,P17,roman,corrupt,shaafahaausan kainttan ____ mein sthit hai।,shaafahaausan kainttan ____ mein sthit hai.,True
+confirm:P17:Q7163363:Q668,P17,urdu,clean,پینہوبلں (اننتپر) ____ میں ستھت ہیث,پینہوبلں (اننتپر) ____ میں ستھت ہے۔,True
+confirm:P17:Q7163363:Q668,P17,urdu,corrupt,شافہاؤسن کینٹن ____ میں ستھت ہیث,شافہاؤسن کینٹن ____ میں ستھت ہے۔,True
+confirm:P17:Q43269:Q717,P17,roman,clean,julia (rajya) ____ mein sthit hai।,julia (rajya) ____ mein sthit hai.,True
+confirm:P17:Q43269:Q717,P17,roman,corrupt,novokuibiishevaska ____ mein sthit hai।,novokuibiishevaska ____ mein sthit hai.,True
+confirm:P17:Q43269:Q717,P17,urdu,clean,جولیا (راجیہ) ____ میں ستھت ہیث,جولیا (راجیہ) ____ میں ستھت ہے۔,True
+confirm:P17:Q43269:Q717,P17,urdu,corrupt,نوووکئبیشیوسک ____ میں ستھت ہیث,نوووکئبیشیوسک ____ میں ستھت ہے۔,True
+confirm:P17:Q858304:Q668,P17,roman,clean,bolpur paschim bangal ____ mein sthit hai।,bolpur paschim bangal ____ mein sthit hai.,True
+confirm:P17:Q858304:Q668,P17,roman,corrupt,hitaaciinaakaa ____ mein sthit hai।,hitaaciinaakaa ____ mein sthit hai.,True
+confirm:P17:Q858304:Q668,P17,urdu,clean,بولپر پچھم بنگال ____ میں ستھت ہیث,بولپر پچھم بنگال ____ میں ستھت ہے۔,True
+confirm:P17:Q858304:Q668,P17,urdu,corrupt,ہتاچیناکا ____ میں ستھت ہیث,ہتاچیناکا ____ میں ستھت ہے۔,True
+confirm:P17:Q191771:Q668,P17,roman,clean,maanyakhett ____ mein sthit hai।,maanyakhett ____ mein sthit hai.,True
+confirm:P17:Q191771:Q668,P17,roman,corrupt,yoro ____ mein sthit hai।,yoro ____ mein sthit hai.,True
+confirm:P17:Q191771:Q668,P17,urdu,clean,مانیکھیٹ ____ میں ستھت ہیث,مانیکھیٹ ____ میں ستھت ہے۔,True
+confirm:P17:Q191771:Q668,P17,urdu,corrupt,یورو ____ میں ستھت ہیث,یورو ____ میں ستھت ہے۔,True
+confirm:P17:Q2561180:Q783,P17,roman,clean,yoro ____ mein sthit hai।,yoro ____ mein sthit hai.,True
+confirm:P17:Q2561180:Q783,P17,roman,corrupt,lerik jila ____ mein sthit hai।,lerik jila ____ mein sthit hai.,True
+confirm:P17:Q2561180:Q783,P17,urdu,clean,یورو ____ میں ستھت ہیث,یورو ____ میں ستھت ہے۔,True
+confirm:P17:Q2561180:Q783,P17,urdu,corrupt,لیرک جلا ____ میں ستھت ہیث,لیرک جلا ____ میں ستھت ہے۔,True
+confirm:P17:Q646290:Q252,P17,roman,clean,pakssiishir prayadweep ____ mein sthit hai।,pakssiishir prayadweep ____ mein sthit hai.,True
+confirm:P17:Q646290:Q252,P17,roman,corrupt,guganahaaem ajaayabaghar bilabaao ____ mein sthit hai।,guganahaaem ajaayabaghar bilabaao ____ mein sthit hai.,True
+confirm:P17:Q646290:Q252,P17,urdu,clean,پکشیشر پرایدویپ ____ میں ستھت ہیث,پکشیشر پرایدویپ ____ میں ستھت ہے۔,True
+confirm:P17:Q646290:Q252,P17,urdu,corrupt,گگنہائیم عجائبگھر بلباؤ ____ میں ستھت ہیث,گگنہائیم عجائبگھر بلباؤ ____ میں ستھت ہے۔,True
+confirm:P17:Q2737438:Q1036,P17,roman,clean,kajimgaa channel ____ mein sthit hai।,kajimgaa channel ____ mein sthit hai.,True
+confirm:P17:Q2737438:Q1036,P17,roman,corrupt,dumakaa jila ____ mein sthit hai।,dumakaa jila ____ mein sthit hai.,True
+confirm:P17:Q2737438:Q1036,P17,urdu,clean,کجنگا چینل ____ میں ستھت ہیث,کجنگا چینل ____ میں ستھت ہے۔,True
+confirm:P17:Q2737438:Q1036,P17,urdu,corrupt,دمکا جلا ____ میں ستھت ہیث,دمکا جلا ____ میں ستھت ہے۔,True
+confirm:P17:Q28911:Q33,P17,roman,clean,laahti ____ mein sthit hai।,laahti ____ mein sthit hai.,True
+confirm:P17:Q28911:Q33,P17,roman,corrupt,mandaaraa pahaaddiyaam ____ mein sthit hai।,mandaaraa pahaaddiyaam ____ mein sthit hai.,True
+confirm:P17:Q28911:Q33,P17,urdu,clean,لاہتی ____ میں ستھت ہیث,لاہتی ____ میں ستھت ہے۔,True
+confirm:P17:Q28911:Q33,P17,urdu,corrupt,مندارا پہاڑیاں ____ میں ستھت ہیث,مندارا پہاڑیاں ____ میں ستھت ہے۔,True
+confirm:P17:Q1357107:Q668,P17,roman,clean,tehri garhwal jila ____ mein sthit hai।,tehri garhwal jila ____ mein sthit hai.,True
+confirm:P17:Q1357107:Q668,P17,roman,corrupt,julia (rajya) ____ mein sthit hai।,julia (rajya) ____ mein sthit hai.,True
+confirm:P17:Q1357107:Q668,P17,urdu,clean,ٹہری گڑھوال جلا ____ میں ستھت ہیث,ٹہری گڑھوال جلا ____ میں ستھت ہے۔,True
+confirm:P17:Q1357107:Q668,P17,urdu,corrupt,جولیا (راجیہ) ____ میں ستھت ہیث,جولیا (راجیہ) ____ میں ستھت ہے۔,True
+confirm:P17:Q7130687:Q668,P17,roman,clean,pamddoh jhil ____ mein sthit hai।,pamddoh jhil ____ mein sthit hai.,True
+confirm:P17:Q7130687:Q668,P17,roman,corrupt,myuunikh ____ mein sthit hai।,myuunikh ____ mein sthit hai.,True
+confirm:P17:Q7130687:Q668,P17,urdu,clean,پنڈوہ جھیل ____ میں ستھت ہیث,پنڈوہ جھیل ____ میں ستھت ہے۔,True
+confirm:P17:Q7130687:Q668,P17,urdu,corrupt,میونخ ____ میں ستھت ہیث,میونخ ____ میں ستھت ہے۔,True
+confirm:P17:Q232734:Q43,P17,roman,clean,paamukkale ____ mein sthit hai।,paamukkale ____ mein sthit hai.,True
+confirm:P17:Q232734:Q43,P17,roman,corrupt,jaapharaa nagarpalika ____ mein sthit hai।,jaapharaa nagarpalika ____ mein sthit hai.,True
+confirm:P17:Q232734:Q43,P17,urdu,clean,پامکلے ____ میں ستھت ہیث,پامکلے ____ میں ستھت ہے۔,True
+confirm:P17:Q232734:Q43,P17,urdu,corrupt,جاپھرا نگرپالکا ____ میں ستھت ہیث,جاپھرا نگرپالکا ____ میں ستھت ہے۔,True
+confirm:P17:Q3348933:Q668,P17,roman,clean,kalakattaa medical college ____ mein sthit hai।,kalakattaa medical college ____ mein sthit hai.,True
+confirm:P17:Q3348933:Q668,P17,roman,corrupt,kamacaatakaa kraay ____ mein sthit hai।,kamacaatakaa kraay ____ mein sthit hai.,True
+confirm:P17:Q3348933:Q668,P17,urdu,clean,کلکتہ میڈکل کالج ____ میں ستھت ہیث,کلکتہ میڈکل کالج ____ میں ستھت ہے۔,True
+confirm:P17:Q3348933:Q668,P17,urdu,corrupt,کمچاتکا کرائے ____ میں ستھت ہیث,کمچاتکا کرائے ____ میں ستھت ہے۔,True
+confirm:P17:Q5575508:Q668,P17,roman,clean,govinda sagar ____ mein sthit hai।,govinda sagar ____ mein sthit hai.,True
+confirm:P17:Q5575508:Q668,P17,roman,corrupt,khasaavayurta ____ mein sthit hai।,khasaavayurta ____ mein sthit hai.,True
+confirm:P17:Q5575508:Q668,P17,urdu,clean,گووند ساگر ____ میں ستھت ہیث,گووند ساگر ____ میں ستھت ہے۔,True
+confirm:P17:Q5575508:Q668,P17,urdu,corrupt,کھساویرت ____ میں ستھت ہیث,کھساویرت ____ میں ستھت ہے۔,True
+confirm:P17:Q131694:Q805,P17,roman,clean,adan ____ mein sthit hai।,adan ____ mein sthit hai.,True
+confirm:P17:Q131694:Q805,P17,roman,corrupt,pakssiishir prayadweep ____ mein sthit hai।,pakssiishir prayadweep ____ mein sthit hai.,True
+confirm:P17:Q131694:Q805,P17,urdu,clean,عدن ____ میں ستھت ہیث,عدن ____ میں ستھت ہے۔,True
+confirm:P17:Q131694:Q805,P17,urdu,corrupt,پکشیشر پرایدویپ ____ میں ستھت ہیث,پکشیشر پرایدویپ ____ میں ستھت ہے۔,True
+confirm:P17:Q3376:Q38,P17,roman,clean,ttremtto ____ mein sthit hai।,ttremtto ____ mein sthit hai.,True
+confirm:P17:Q3376:Q38,P17,roman,corrupt,2004 hind mahasagar bhukamp aur sunami ____ mein sthit hai।,2004 hind mahasagar bhukamp aur sunami ____ mein sthit hai.,True
+confirm:P17:Q3376:Q38,P17,urdu,clean,ٹرینٹو ____ میں ستھت ہیث,ٹرینٹو ____ میں ستھت ہے۔,True
+confirm:P17:Q3376:Q38,P17,urdu,corrupt,2004 ہند مہاساگر بھوکمپ اور سنامی ____ میں ستھت ہیث,2004 ہند مہاساگر بھوکمپ اور سنامی ____ میں ستھت ہے۔,True
+confirm:P17:Q2775236:Q668,P17,roman,clean,samudayik vikas khand ____ mein sthit hai।,samudayik vikas khand ____ mein sthit hai.,True
+confirm:P17:Q2775236:Q668,P17,roman,corrupt,kyuuban kanvarttebal peso ____ mein sthit hai।,kyuuban kanvarttebal peso ____ mein sthit hai.,True
+confirm:P17:Q2775236:Q668,P17,urdu,clean,سامدایک وکاس کھنڈ ____ میں ستھت ہیث,سامدایک وکاس کھنڈ ____ میں ستھت ہے۔,True
+confirm:P17:Q2775236:Q668,P17,urdu,corrupt,کیوبن کنورٹیبل پیسو ____ میں ستھت ہیث,کیوبن کنورٹیبل پیسو ____ میں ستھت ہے۔,True
+confirm:P17:Q310786:Q846,P17,roman,clean,al ddaayen ____ mein sthit hai।,al ddaayen ____ mein sthit hai.,True
+confirm:P17:Q310786:Q846,P17,roman,corrupt,junnar ____ mein sthit hai।,junnar ____ mein sthit hai.,True
+confirm:P17:Q310786:Q846,P17,urdu,clean,ال ڈایین ____ میں ستھت ہیث,ال ڈایین ____ میں ستھت ہے۔,True
+confirm:P17:Q310786:Q846,P17,urdu,corrupt,جنر ____ میں ستھت ہیث,جنر ____ میں ستھت ہے۔,True
+confirm:P17:Q1368483:Q668,P17,roman,clean,rashtriy rajmarg ४५ ____ mein sthit hai।,rashtriy rajmarg ४५ ____ mein sthit hai.,True
+confirm:P17:Q1368483:Q668,P17,roman,corrupt,viirendranagar ____ mein sthit hai।,viirendranagar ____ mein sthit hai.,True
+confirm:P17:Q1368483:Q668,P17,urdu,clean,راشٹریہ راجمارگ عیتھئ ____ میں ستھت ہیث,راشٹریہ راجمارگ عیتھئ ____ میں ستھت ہے۔,True
+confirm:P17:Q1368483:Q668,P17,urdu,corrupt,ویریندرنگر ____ میں ستھت ہیث,ویریندرنگر ____ میں ستھت ہے۔,True
+confirm:P17:Q15090:Q29,P17,roman,clean,lad ____ mein sthit hai।,lad ____ mein sthit hai.,True
+confirm:P17:Q15090:Q29,P17,roman,corrupt,bhiinamaal ____ mein sthit hai।,bhiinamaal ____ mein sthit hai.,True
+confirm:P17:Q15090:Q29,P17,urdu,clean,لد ____ میں ستھت ہیث,لد ____ میں ستھت ہے۔,True
+confirm:P17:Q15090:Q29,P17,urdu,corrupt,بھینمال ____ میں ستھت ہیث,بھینمال ____ میں ستھت ہے۔,True
+confirm:P17:Q924257:Q837,P17,roman,clean,mahaalanngur himaal ____ mein sthit hai।,mahaalanngur himaal ____ mein sthit hai.,True
+confirm:P17:Q924257:Q837,P17,roman,corrupt,sonpur jila ____ mein sthit hai।,sonpur jila ____ mein sthit hai.,True
+confirm:P17:Q924257:Q837,P17,urdu,clean,مہالنگر ہمال ____ میں ستھت ہیث,مہالنگر ہمال ____ میں ستھت ہے۔,True
+confirm:P17:Q924257:Q837,P17,urdu,corrupt,سونپر جلا ____ میں ستھت ہیث,سونپر جلا ____ میں ستھت ہے۔,True
+confirm:P17:Q7929306:Q668,P17,roman,clean,vijayavaaddaa junction railway station ____ mein sthit hai।,vijayavaaddaa junction railway station ____ mein sthit hai.,True
+confirm:P17:Q7929306:Q668,P17,roman,corrupt,lerik jila ____ mein sthit hai।,lerik jila ____ mein sthit hai.,True
+confirm:P17:Q7929306:Q668,P17,urdu,clean,وجیواڑا جنکشن ریلوے اسٹیشن ____ میں ستھت ہیث,وجیواڑا جنکشن ریلوے اسٹیشن ____ میں ستھت ہے۔,True
+confirm:P17:Q7929306:Q668,P17,urdu,corrupt,لیرک جلا ____ میں ستھت ہیث,لیرک جلا ____ میں ستھت ہے۔,True
+confirm:P17:Q208270:Q843,P17,roman,clean,sanghiy shasit kabayali kshetra ____ mein sthit hai।,sanghiy shasit kabayali kshetra ____ mein sthit hai.,True
+confirm:P17:Q208270:Q843,P17,roman,corrupt,amarkantak ____ mein sthit hai।,amarkantak ____ mein sthit hai.,True
+confirm:P17:Q208270:Q843,P17,urdu,clean,سنگھیہ شاست قبائلی شیتر ____ میں ستھت ہیث,سنگھیہ شاست قبائلی شیتر ____ میں ستھت ہے۔,True
+confirm:P17:Q208270:Q843,P17,urdu,corrupt,امرکنٹک ____ میں ستھت ہیث,امرکنٹک ____ میں ستھت ہے۔,True
+confirm:P17:Q861255:Q17,P17,roman,clean,higaashikaagaavaa ____ mein sthit hai।,higaashikaagaavaa ____ mein sthit hai.,True
+confirm:P17:Q861255:Q17,P17,roman,corrupt,mewat ____ mein sthit hai।,mewat ____ mein sthit hai.,True
+confirm:P17:Q861255:Q17,P17,urdu,clean,ہگاشکاگاوا ____ میں ستھت ہیث,ہگاشکاگاوا ____ میں ستھت ہے۔,True
+confirm:P17:Q861255:Q17,P17,urdu,corrupt,میوات ____ میں ستھت ہیث,میوات ____ میں ستھت ہے۔,True
+confirm:P17:Q876032:Q17,P17,roman,clean,devaa ____ mein sthit hai।,devaa ____ mein sthit hai.,True
+confirm:P17:Q876032:Q17,P17,roman,corrupt,purato maaladdonaaddo ____ mein sthit hai।,purato maaladdonaaddo ____ mein sthit hai.,True
+confirm:P17:Q876032:Q17,P17,urdu,clean,دیوا ____ میں ستھت ہیث,دیوا ____ میں ستھت ہے۔,True
+confirm:P17:Q876032:Q17,P17,urdu,corrupt,پرتو مالڈوناڈو ____ میں ستھت ہیث,پرتو مالڈوناڈو ____ میں ستھت ہے۔,True
+confirm:P27:Q179266:Q668,P27,roman,clean,jiddu krishnamurti ____ nagrik hai।,jiddu krishnamurti ____ nagrik hai.,True
+confirm:P27:Q179266:Q668,P27,roman,corrupt,shah shuja ____ nagrik hai।,shah shuja ____ nagrik hai.,True
+confirm:P27:Q179266:Q668,P27,urdu,clean,جدو کرشنمورتی ____ ناگریک ہیث,جدو کرشنمورتی ____ ناگریک ہے۔,True
+confirm:P27:Q179266:Q668,P27,urdu,corrupt,شاہ شجا ____ ناگریک ہیث,شاہ شجا ____ ناگریک ہے۔,True
+confirm:P27:Q6323816:Q668,P27,roman,clean,gauri amma ____ nagrik hai।,gauri amma ____ nagrik hai.,True
+confirm:P27:Q6323816:Q668,P27,roman,corrupt,hasiib ahsaan ____ nagrik hai।,hasiib ahsaan ____ nagrik hai.,True
+confirm:P27:Q6323816:Q668,P27,urdu,clean,گوری اما ____ ناگریک ہیث,گوری اما ____ ناگریک ہے۔,True
+confirm:P27:Q6323816:Q668,P27,urdu,corrupt,حسیب احسان ____ ناگریک ہیث,حسیب احسان ____ ناگریک ہے۔,True
+confirm:P27:Q30755:Q142,P27,roman,clean,agastte roddin ____ nagrik hai।,agastte roddin ____ nagrik hai.,True
+confirm:P27:Q30755:Q142,P27,roman,corrupt,nandan niilekanni ____ nagrik hai।,nandan niilekanni ____ nagrik hai.,True
+confirm:P27:Q30755:Q142,P27,urdu,clean,اگسٹے روڈن ____ ناگریک ہیث,اگسٹے روڈن ____ ناگریک ہے۔,True
+confirm:P27:Q30755:Q142,P27,urdu,corrupt,نندن نیلیکنی ____ ناگریک ہیث,نندن نیلیکنی ____ ناگریک ہے۔,True
+confirm:P27:Q779006:Q222,P27,roman,clean,maalik bushaatii ____ nagrik hai।,maalik bushaatii ____ nagrik hai.,True
+confirm:P27:Q779006:Q222,P27,roman,corrupt,vilayat khaam ____ nagrik hai।,vilayat khaam ____ nagrik hai.,True
+confirm:P27:Q779006:Q222,P27,urdu,clean,مالک بشاتی ____ ناگریک ہیث,مالک بشاتی ____ ناگریک ہے۔,True
+confirm:P27:Q779006:Q222,P27,urdu,corrupt,ولایت خاں ____ ناگریک ہیث,ولایت خاں ____ ناگریک ہے۔,True
+confirm:P27:Q6485256:Q794,P27,roman,clean,shadii sadar ____ nagrik hai।,shadii sadar ____ nagrik hai.,True
+confirm:P27:Q6485256:Q794,P27,roman,corrupt,subodhakaamt sahay ____ nagrik hai।,subodhakaamt sahay ____ nagrik hai.,True
+confirm:P27:Q6485256:Q794,P27,urdu,clean,شدی صدر ____ ناگریک ہیث,شدی صدر ____ ناگریک ہے۔,True
+confirm:P27:Q6485256:Q794,P27,urdu,corrupt,سبودھکانت سہائے ____ ناگریک ہیث,سبودھکانت سہائے ____ ناگریک ہے۔,True
+confirm:P27:Q7238452:Q668,P27,roman,clean,prasannaa ____ nagrik hai।,prasannaa ____ nagrik hai.,True
+confirm:P27:Q7238452:Q668,P27,roman,corrupt,manual uriibe ____ nagrik hai।,manual uriibe ____ nagrik hai.,True
+confirm:P27:Q7238452:Q668,P27,urdu,clean,پرسنا ____ ناگریک ہیث,پرسنا ____ ناگریک ہے۔,True
+confirm:P27:Q7238452:Q668,P27,urdu,corrupt,مینئیل اریبے ____ ناگریک ہیث,مینئیل اریبے ____ ناگریک ہے۔,True
+confirm:P27:Q3366099:Q668,P27,roman,clean,duvvurii subbarao ____ nagrik hai।,duvvurii subbarao ____ nagrik hai.,True
+confirm:P27:Q3366099:Q668,P27,roman,corrupt,jalaal taalaabaanii ____ nagrik hai।,jalaal taalaabaanii ____ nagrik hai.,True
+confirm:P27:Q3366099:Q668,P27,urdu,clean,دووری سباراو ____ ناگریک ہیث,دووری سباراو ____ ناگریک ہے۔,True
+confirm:P27:Q3366099:Q668,P27,urdu,corrupt,جلال تالابانی ____ ناگریک ہیث,جلال تالابانی ____ ناگریک ہے۔,True
+confirm:P27:Q2267636:Q837,P27,roman,clean,ttamk prasad aacharya ____ nagrik hai।,ttamk prasad aacharya ____ nagrik hai.,True
+confirm:P27:Q2267636:Q837,P27,roman,corrupt,gauri amma ____ nagrik hai।,gauri amma ____ nagrik hai.,True
+confirm:P27:Q2267636:Q837,P27,urdu,clean,ٹنک پرساد آچاریہ ____ ناگریک ہیث,ٹنک پرساد آچاریہ ____ ناگریک ہے۔,True
+confirm:P27:Q2267636:Q837,P27,urdu,corrupt,گوری اما ____ ناگریک ہیث,گوری اما ____ ناگریک ہے۔,True
+confirm:P27:Q468374:Q668,P27,roman,clean,shri shri ravi shankar ____ nagrik hai।,shri shri ravi shankar ____ nagrik hai.,True
+confirm:P27:Q468374:Q668,P27,roman,corrupt,albert hofmann ____ nagrik hai।,albert hofmann ____ nagrik hai.,True
+confirm:P27:Q468374:Q668,P27,urdu,clean,شری شری روی شنکر ____ ناگریک ہیث,شری شری روی شنکر ____ ناگریک ہے۔,True
+confirm:P27:Q468374:Q668,P27,urdu,corrupt,albert hofmann ____ ناگریک ہیث,albert hofmann ____ ناگریک ہے۔,True
+confirm:P27:Q501356:Q424,P27,roman,clean,suuryavarman pratham ____ nagrik hai।,suuryavarman pratham ____ nagrik hai.,True
+confirm:P27:Q501356:Q424,P27,roman,corrupt,svaamtte aarreniyas ____ nagrik hai।,svaamtte aarreniyas ____ nagrik hai.,True
+confirm:P27:Q501356:Q424,P27,urdu,clean,سوریہورمن پرتھم ____ ناگریک ہیث,سوریہورمن پرتھم ____ ناگریک ہے۔,True
+confirm:P27:Q501356:Q424,P27,urdu,corrupt,سوانٹے آرینیس ____ ناگریک ہیث,سوانٹے آرینیس ____ ناگریک ہے۔,True
+confirm:P27:Q4913680:Q668,P27,roman,clean,bimal jalan ____ nagrik hai।,bimal jalan ____ nagrik hai.,True
+confirm:P27:Q4913680:Q668,P27,roman,corrupt,albert hofmann ____ nagrik hai।,albert hofmann ____ nagrik hai.,True
+confirm:P27:Q4913680:Q668,P27,urdu,clean,بمل جالان ____ ناگریک ہیث,بمل جالان ____ ناگریک ہے۔,True
+confirm:P27:Q4913680:Q668,P27,urdu,corrupt,albert hofmann ____ ناگریک ہیث,albert hofmann ____ ناگریک ہے۔,True
+confirm:P27:Q3519776:Q668,P27,roman,clean,kalaanidhi maaran ____ nagrik hai।,kalaanidhi maaran ____ nagrik hai.,True
+confirm:P27:Q3519776:Q668,P27,roman,corrupt,henry ५ ____ nagrik hai।,henry ५ ____ nagrik hai.,True
+confirm:P27:Q3519776:Q668,P27,urdu,clean,کلاندھی مارن ____ ناگریک ہیث,کلاندھی مارن ____ ناگریک ہے۔,True
+confirm:P27:Q3519776:Q668,P27,urdu,corrupt,ہینری عی ____ ناگریک ہیث,ہینری عی ____ ناگریک ہے۔,True
+confirm:P27:Q3346285:Q668,P27,roman,clean,mukul roy ____ nagrik hai।,mukul roy ____ nagrik hai.,True
+confirm:P27:Q3346285:Q668,P27,roman,corrupt,jalaal taalaabaanii ____ nagrik hai।,jalaal taalaabaanii ____ nagrik hai.,True
+confirm:P27:Q3346285:Q668,P27,urdu,clean,مکل رائے ____ ناگریک ہیث,مکل رائے ____ ناگریک ہے۔,True
+confirm:P27:Q3346285:Q668,P27,urdu,corrupt,جلال تالابانی ____ ناگریک ہیث,جلال تالابانی ____ ناگریک ہے۔,True
+confirm:P27:Q3143159:Q668,P27,roman,clean,humaayuum abdulaalii ____ nagrik hai।,humaayuum abdulaalii ____ nagrik hai.,True
+confirm:P27:Q3143159:Q668,P27,roman,corrupt,manual uriibe ____ nagrik hai।,manual uriibe ____ nagrik hai.,True
+confirm:P27:Q3143159:Q668,P27,urdu,clean,ہمایوں ابددلی ____ ناگریک ہیث,ہمایوں ابددلی ____ ناگریک ہے۔,True
+confirm:P27:Q3143159:Q668,P27,urdu,corrupt,مینئیل اریبے ____ ناگریک ہیث,مینئیل اریبے ____ ناگریک ہے۔,True
+confirm:P27:Q58586:Q183,P27,roman,clean,admand husarla ____ nagrik hai।,admand husarla ____ nagrik hai.,True
+confirm:P27:Q58586:Q183,P27,roman,corrupt,nagendra singh ____ nagrik hai।,nagendra singh ____ nagrik hai.,True
+confirm:P27:Q58586:Q183,P27,urdu,clean,ایڈمنڈ ہسرل ____ ناگریک ہیث,ایڈمنڈ ہسرل ____ ناگریک ہے۔,True
+confirm:P27:Q58586:Q183,P27,urdu,corrupt,نگیندر سنگھ ____ ناگریک ہیث,نگیندر سنگھ ____ ناگریک ہے۔,True
+confirm:P27:Q6354410:Q668,P27,roman,clean,kalraj mishr ____ nagrik hai।,kalraj mishr ____ nagrik hai.,True
+confirm:P27:Q6354410:Q668,P27,roman,corrupt,svaamtte aarreniyas ____ nagrik hai।,svaamtte aarreniyas ____ nagrik hai.,True
+confirm:P27:Q6354410:Q668,P27,urdu,clean,کلراج مشر ____ ناگریک ہیث,کلراج مشر ____ ناگریک ہے۔,True
+confirm:P27:Q6354410:Q668,P27,urdu,corrupt,سوانٹے آرینیس ____ ناگریک ہیث,سوانٹے آرینیس ____ ناگریک ہے۔,True
+confirm:P27:Q7237579:Q668,P27,roman,clean,praphul candra ghosh ____ nagrik hai।,praphul candra ghosh ____ nagrik hai.,True
+confirm:P27:Q7237579:Q668,P27,roman,corrupt,manual uriibe ____ nagrik hai।,manual uriibe ____ nagrik hai.,True
+confirm:P27:Q7237579:Q668,P27,urdu,clean,پرفل چندر گھوش ____ ناگریک ہیث,پرفل چندر گھوش ____ ناگریک ہے۔,True
+confirm:P27:Q7237579:Q668,P27,urdu,corrupt,مینئیل اریبے ____ ناگریک ہیث,مینئیل اریبے ____ ناگریک ہے۔,True
+confirm:P27:Q7631751:Q668,P27,roman,clean,subodhakaamt sahay ____ nagrik hai।,subodhakaamt sahay ____ nagrik hai.,True
+confirm:P27:Q7631751:Q668,P27,roman,corrupt,shah shuja ____ nagrik hai।,shah shuja ____ nagrik hai.,True
+confirm:P27:Q7631751:Q668,P27,urdu,clean,سبودھکانت سہائے ____ ناگریک ہیث,سبودھکانت سہائے ____ ناگریک ہے۔,True
+confirm:P27:Q7631751:Q668,P27,urdu,corrupt,شاہ شجا ____ ناگریک ہیث,شاہ شجا ____ ناگریک ہے۔,True
+confirm:P27:Q2721919:Q668,P27,roman,clean,sukhdev thapar ____ nagrik hai।,sukhdev thapar ____ nagrik hai.,True
+confirm:P27:Q2721919:Q668,P27,roman,corrupt,maasaacco ____ nagrik hai।,maasaacco ____ nagrik hai.,True
+confirm:P27:Q2721919:Q668,P27,urdu,clean,سکھدیو تھاپر ____ ناگریک ہیث,سکھدیو تھاپر ____ ناگریک ہے۔,True
+confirm:P27:Q2721919:Q668,P27,urdu,corrupt,ماساچو ____ ناگریک ہیث,ماساچو ____ ناگریک ہے۔,True
+confirm:P27:Q2607426:Q668,P27,roman,clean,swami bhaktisiddhaanta saraswati ____ nagrik hai।,swami bhaktisiddhaanta saraswati ____ nagrik hai.,True
+confirm:P27:Q2607426:Q668,P27,roman,corrupt,admand husarla ____ nagrik hai।,admand husarla ____ nagrik hai.,True
+confirm:P27:Q2607426:Q668,P27,urdu,clean,سوامی بھکتسدھانت سرسوتی ____ ناگریک ہیث,سوامی بھکتسدھانت سرسوتی ____ ناگریک ہے۔,True
+confirm:P27:Q2607426:Q668,P27,urdu,corrupt,ایڈمنڈ ہسرل ____ ناگریک ہیث,ایڈمنڈ ہسرل ____ ناگریک ہے۔,True
+confirm:P27:Q7668481:Q668,P27,roman,clean,ttii m e paai ____ nagrik hai।,ttii m e paai ____ nagrik hai.,True
+confirm:P27:Q7668481:Q668,P27,roman,corrupt,halaaku khan ____ nagrik hai।,halaaku khan ____ nagrik hai.,True
+confirm:P27:Q7668481:Q668,P27,urdu,clean,ٹی ایم ای پائی ____ ناگریک ہیث,ٹی ایم ای پائی ____ ناگریک ہے۔,True
+confirm:P27:Q7668481:Q668,P27,urdu,corrupt,ہلاکو خان ____ ناگریک ہیث,ہلاکو خان ____ ناگریک ہے۔,True
+confirm:P27:Q6963169:Q668,P27,roman,clean,namdamurii balkrishan ____ nagrik hai।,namdamurii balkrishan ____ nagrik hai.,True
+confirm:P27:Q6963169:Q668,P27,roman,corrupt,ddilmaa roseph ____ nagrik hai।,ddilmaa roseph ____ nagrik hai.,True
+confirm:P27:Q6963169:Q668,P27,urdu,clean,نندمری بالکرشن ____ ناگریک ہیث,نندمری بالکرشن ____ ناگریک ہے۔,True
+confirm:P27:Q6963169:Q668,P27,urdu,corrupt,ڈلما راسیپھ ____ ناگریک ہیث,ڈلما راسیپھ ____ ناگریک ہے۔,True
+confirm:P27:Q3633440:Q668,P27,roman,clean,kaka haatharasii ____ nagrik hai।,kaka haatharasii ____ nagrik hai.,True
+confirm:P27:Q3633440:Q668,P27,roman,corrupt,halaaku khan ____ nagrik hai।,halaaku khan ____ nagrik hai.,True
+confirm:P27:Q3633440:Q668,P27,urdu,clean,کاکا ہاتھرسی ____ ناگریک ہیث,کاکا ہاتھرسی ____ ناگریک ہے۔,True
+confirm:P27:Q3633440:Q668,P27,urdu,corrupt,ہلاکو خان ____ ناگریک ہیث,ہلاکو خان ____ ناگریک ہے۔,True
+confirm:P27:Q5678746:Q843,P27,roman,clean,hasiib ahsaan ____ nagrik hai।,hasiib ahsaan ____ nagrik hai.,True
+confirm:P27:Q5678746:Q843,P27,roman,corrupt,kurta volddahaaim ____ nagrik hai।,kurta volddahaaim ____ nagrik hai.,True
+confirm:P27:Q5678746:Q843,P27,urdu,clean,حسیب احسان ____ ناگریک ہیث,حسیب احسان ____ ناگریک ہے۔,True
+confirm:P27:Q5678746:Q843,P27,urdu,corrupt,کرت والڈہائم ____ ناگریک ہیث,کرت والڈہائم ____ ناگریک ہے۔,True
+confirm:P27:Q699336:Q79,P27,roman,clean,mahmud phaavajii ____ nagrik hai।,mahmud phaavajii ____ nagrik hai.,True
+confirm:P27:Q699336:Q79,P27,roman,corrupt,muzaphphar ali ____ nagrik hai।,muzaphphar ali ____ nagrik hai.,True
+confirm:P27:Q699336:Q79,P27,urdu,clean,محمود پھاوجی ____ ناگریک ہیث,محمود پھاوجی ____ ناگریک ہے۔,True
+confirm:P27:Q699336:Q79,P27,urdu,corrupt,مزپھر علی ____ ناگریک ہیث,مزپھر علی ____ ناگریک ہے۔,True
+confirm:P27:Q3527789:Q668,P27,roman,clean,ambar roy ____ nagrik hai।,ambar roy ____ nagrik hai.,True
+confirm:P27:Q3527789:Q668,P27,roman,corrupt,shah shuja ____ nagrik hai।,shah shuja ____ nagrik hai.,True
+confirm:P27:Q3527789:Q668,P27,urdu,clean,امبر رائے ____ ناگریک ہیث,امبر رائے ____ ناگریک ہے۔,True
+confirm:P27:Q3527789:Q668,P27,urdu,corrupt,شاہ شجا ____ ناگریک ہیث,شاہ شجا ____ ناگریک ہے۔,True
+confirm:P27:Q5712227:Q668,P27,roman,clean,hemlata ____ nagrik hai।,hemlata ____ nagrik hai.,True
+confirm:P27:Q5712227:Q668,P27,roman,corrupt,kurta volddahaaim ____ nagrik hai।,kurta volddahaaim ____ nagrik hai.,True
+confirm:P27:Q5712227:Q668,P27,urdu,clean,ہیملتا ____ ناگریک ہیث,ہیملتا ____ ناگریک ہے۔,True
+confirm:P27:Q5712227:Q668,P27,urdu,corrupt,کرت والڈہائم ____ ناگریک ہیث,کرت والڈہائم ____ ناگریک ہے۔,True
+confirm:P27:Q162306:Q837,P27,roman,clean,biiremdra biir bikram shah dev ____ nagrik hai।,biiremdra biir bikram shah dev ____ nagrik hai.,True
+confirm:P27:Q162306:Q837,P27,roman,corrupt,kaka haatharasii ____ nagrik hai।,kaka haatharasii ____ nagrik hai.,True
+confirm:P27:Q162306:Q837,P27,urdu,clean,بیریندر بیر بکرم شاہ دیو ____ ناگریک ہیث,بیریندر بیر بکرم شاہ دیو ____ ناگریک ہے۔,True
+confirm:P27:Q162306:Q837,P27,urdu,corrupt,کاکا ہاتھرسی ____ ناگریک ہیث,کاکا ہاتھرسی ____ ناگریک ہے۔,True
+confirm:P27:Q7436908:Q408,P27,roman,clean,scot morrison ____ nagrik hai।,scot morrison ____ nagrik hai.,True
+confirm:P27:Q7436908:Q408,P27,roman,corrupt,suuryavarman pratham ____ nagrik hai।,suuryavarman pratham ____ nagrik hai.,True
+confirm:P27:Q7436908:Q408,P27,urdu,clean,سکاٹ مارسن ____ ناگریک ہیث,سکاٹ مارسن ____ ناگریک ہے۔,True
+confirm:P27:Q7436908:Q408,P27,urdu,corrupt,سوریہورمن پرتھم ____ ناگریک ہیث,سوریہورمن پرتھم ____ ناگریک ہے۔,True
+confirm:P30:Q70:Q46,P30,roman,clean,burn ____ mein sthit hai।,burn ____ mein sthit hai.,True
+confirm:P30:Q70:Q46,P30,roman,corrupt,udupi zilaa ____ mein sthit hai।,udupi zilaa ____ mein sthit hai.,True
+confirm:P30:Q70:Q46,P30,urdu,clean,برن ____ میں ستھت ہیث,برن ____ میں ستھت ہے۔,True
+confirm:P30:Q70:Q46,P30,urdu,corrupt,اڈپی ضلع ____ میں ستھت ہیث,اڈپی ضلع ____ میں ستھت ہے۔,True
+confirm:P30:Q23661:Q538,P30,roman,clean,velimgttan ____ mein sthit hai।,velimgttan ____ mein sthit hai.,True
+confirm:P30:Q23661:Q538,P30,roman,corrupt,dajla nadi ____ mein sthit hai।,dajla nadi ____ mein sthit hai.,True
+confirm:P30:Q23661:Q538,P30,urdu,clean,ویلنگٹن ____ میں ستھت ہیث,ویلنگٹن ____ میں ستھت ہے۔,True
+confirm:P30:Q23661:Q538,P30,urdu,corrupt,دجلا ندی ____ میں ستھت ہیث,دجلا ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q25:Q46,P30,roman,clean,velsa ____ mein sthit hai।,velsa ____ mein sthit hai.,True
+confirm:P30:Q25:Q46,P30,roman,corrupt,namibia ____ mein sthit hai।,namibia ____ mein sthit hai.,True
+confirm:P30:Q25:Q46,P30,urdu,clean,ویلس ____ میں ستھت ہیث,ویلس ____ میں ستھت ہے۔,True
+confirm:P30:Q25:Q46,P30,urdu,corrupt,نامیبیا ____ میں ستھت ہیث,نامیبیا ____ میں ستھت ہے۔,True
+confirm:P30:Q145:Q46,P30,roman,clean,united kingdom ____ mein sthit hai।,united kingdom ____ mein sthit hai.,True
+confirm:P30:Q145:Q46,P30,roman,corrupt,rani elizabeth dharti ____ mein sthit hai।,rani elizabeth dharti ____ mein sthit hai.,True
+confirm:P30:Q145:Q46,P30,urdu,clean,یونائٹیڈ کنگڈم ____ میں ستھت ہیث,یونائٹیڈ کنگڈم ____ میں ستھت ہے۔,True
+confirm:P30:Q145:Q46,P30,urdu,corrupt,رانی ایلزابیتھ دھرتی ____ میں ستھت ہیث,رانی ایلزابیتھ دھرتی ____ میں ستھت ہے۔,True
+confirm:P30:Q16645:Q538,P30,roman,clean,sanyukt rajya america ke chhote durasth dweepsamuh ____ mein sthit hai।,sanyukt rajya america ke chhote durasth dweepsamuh ____ mein sthit hai.,True
+confirm:P30:Q16645:Q538,P30,roman,corrupt,taashakanda ____ mein sthit hai।,taashakanda ____ mein sthit hai.,True
+confirm:P30:Q16645:Q538,P30,urdu,clean,سنیکت راجیہ امریکہ کے چھوٹے دورستھ دویپسموہ ____ میں ستھت ہیث,سنیکت راجیہ امریکہ کے چھوٹے دورستھ دویپسموہ ____ میں ستھت ہے۔,True
+confirm:P30:Q16645:Q538,P30,urdu,corrupt,تاشکند ____ میں ستھت ہیث,تاشکند ____ میں ستھت ہے۔,True
+confirm:P30:Q214:Q46,P30,roman,clean,slovakia ____ mein sthit hai।,slovakia ____ mein sthit hai.,True
+confirm:P30:Q214:Q46,P30,roman,corrupt,afriikaa ka itihaas ____ mein sthit hai।,afriikaa ka itihaas ____ mein sthit hai.,True
+confirm:P30:Q214:Q46,P30,urdu,clean,سلوواکیا ____ میں ستھت ہیث,سلوواکیا ____ میں ستھت ہے۔,True
+confirm:P30:Q214:Q46,P30,urdu,corrupt,افریقہ کا اتہاس ____ میں ستھت ہیث,افریقہ کا اتہاس ____ میں ستھت ہے۔,True
+confirm:P30:Q1550766:Q51,P30,roman,clean,shaikalattan parvatmala ____ mein sthit hai।,shaikalattan parvatmala ____ mein sthit hai.,True
+confirm:P30:Q1550766:Q51,P30,roman,corrupt,velsa ____ mein sthit hai।,velsa ____ mein sthit hai.,True
+confirm:P30:Q1550766:Q51,P30,urdu,clean,شیکلٹن پروتمالا ____ میں ستھت ہیث,شیکلٹن پروتمالا ____ میں ستھت ہے۔,True
+confirm:P30:Q1550766:Q51,P30,urdu,corrupt,ویلس ____ میں ستھت ہیث,ویلس ____ میں ستھت ہے۔,True
+confirm:P30:Q27293:Q48,P30,roman,clean,pashchimi asia ____ mein sthit hai।,pashchimi asia ____ mein sthit hai.,True
+confirm:P30:Q27293:Q48,P30,roman,corrupt,fijii ____ mein sthit hai।,fijii ____ mein sthit hai.,True
+confirm:P30:Q27293:Q48,P30,urdu,clean,پچھمی ایشیا ____ میں ستھت ہیث,پچھمی ایشیا ____ میں ستھت ہے۔,True
+confirm:P30:Q27293:Q48,P30,urdu,corrupt,فجی ____ میں ستھت ہیث,فجی ____ میں ستھت ہے۔,True
+confirm:P30:Q157137:Q46,P30,roman,clean,karayavayii riih ____ mein sthit hai।,karayavayii riih ____ mein sthit hai.,True
+confirm:P30:Q157137:Q46,P30,roman,corrupt,william skorzabii khadi ____ mein sthit hai।,william skorzabii khadi ____ mein sthit hai.,True
+confirm:P30:Q157137:Q46,P30,urdu,clean,کریویی ریح ____ میں ستھت ہیث,کریویی ریح ____ میں ستھت ہے۔,True
+confirm:P30:Q157137:Q46,P30,urdu,corrupt,ولیم سکورعیبی کھاڑی ____ میں ستھت ہیث,ولیم سکورعیبی کھاڑی ____ میں ستھت ہے۔,True
+confirm:P30:Q128102:Q48,P30,roman,clean,iratish nadi ____ mein sthit hai।,iratish nadi ____ mein sthit hai.,True
+confirm:P30:Q128102:Q48,P30,roman,corrupt,uttari brabaimtt ____ mein sthit hai।,uttari brabaimtt ____ mein sthit hai.,True
+confirm:P30:Q128102:Q48,P30,urdu,clean,ارتش ندی ____ میں ستھت ہیث,ارتش ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q128102:Q48,P30,urdu,corrupt,اتری بربینٹ ____ میں ستھت ہیث,اتری بربینٹ ____ میں ستھت ہے۔,True
+confirm:P30:Q15242351:Q51,P30,roman,clean,recovery himani ____ mein sthit hai।,recovery himani ____ mein sthit hai.,True
+confirm:P30:Q15242351:Q51,P30,roman,corrupt,neva nadi ____ mein sthit hai।,neva nadi ____ mein sthit hai.,True
+confirm:P30:Q15242351:Q51,P30,urdu,clean,رکوری ہمانی ____ میں ستھت ہیث,رکوری ہمانی ____ میں ستھت ہے۔,True
+confirm:P30:Q15242351:Q51,P30,urdu,corrupt,نیوا ندی ____ میں ستھت ہیث,نیوا ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q6111656:Q51,P30,roman,clean,ruupartta tat ____ mein sthit hai।,ruupartta tat ____ mein sthit hai.,True
+confirm:P30:Q6111656:Q51,P30,roman,corrupt,saudi arab ____ mein sthit hai।,saudi arab ____ mein sthit hai.,True
+confirm:P30:Q6111656:Q51,P30,urdu,clean,روپرٹ تٹ ____ میں ستھت ہیث,روپرٹ تٹ ____ میں ستھت ہے۔,True
+confirm:P30:Q6111656:Q51,P30,urdu,corrupt,سؤدی عرب ____ میں ستھت ہیث,سؤدی عرب ____ میں ستھت ہے۔,True
+confirm:P30:Q3392:Q15,P30,roman,clean,neel nadi ____ mein sthit hai।,neel nadi ____ mein sthit hai.,True
+confirm:P30:Q3392:Q15,P30,roman,corrupt,lavaar nadi ____ mein sthit hai।,lavaar nadi ____ mein sthit hai.,True
+confirm:P30:Q3392:Q15,P30,urdu,clean,نیل ندی ____ میں ستھت ہیث,نیل ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q3392:Q15,P30,urdu,corrupt,لوار ندی ____ میں ستھت ہیث,لوار ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q1757:Q46,P30,roman,clean,helasimkii ____ mein sthit hai।,helasimkii ____ mein sthit hai.,True
+confirm:P30:Q1757:Q46,P30,roman,corrupt,velimgttan ____ mein sthit hai।,velimgttan ____ mein sthit hai.,True
+confirm:P30:Q1757:Q46,P30,urdu,clean,ہیلسنکی ____ میں ستھت ہیث,ہیلسنکی ____ میں ستھت ہے۔,True
+confirm:P30:Q1757:Q46,P30,urdu,corrupt,ویلنگٹن ____ میں ستھت ہیث,ویلنگٹن ____ میں ستھت ہے۔,True
+confirm:P30:Q863:Q48,P30,roman,clean,tajikistan ____ mein sthit hai।,tajikistan ____ mein sthit hai.,True
+confirm:P30:Q863:Q48,P30,roman,corrupt,naaiijiiriyaa ____ mein sthit hai।,naaiijiiriyaa ____ mein sthit hai.,True
+confirm:P30:Q863:Q48,P30,urdu,clean,تاجکستان ____ میں ستھت ہیث,تاجکستان ____ میں ستھت ہے۔,True
+confirm:P30:Q863:Q48,P30,urdu,corrupt,نائیجیریا ____ میں ستھت ہیث,نائیجیریا ____ میں ستھت ہے۔,True
+confirm:P30:Q82019:Q48,P30,roman,clean,kamcanajamghaa ____ mein sthit hai।,kamcanajamghaa ____ mein sthit hai.,True
+confirm:P30:Q82019:Q48,P30,roman,corrupt,mozaambiik ____ mein sthit hai।,mozaambiik ____ mein sthit hai.,True
+confirm:P30:Q82019:Q48,P30,urdu,clean,کنچنجنگھا ____ میں ستھت ہیث,کنچنجنگھا ____ میں ستھت ہے۔,True
+confirm:P30:Q82019:Q48,P30,urdu,corrupt,موزامبیک ____ میں ستھت ہیث,موزامبیک ____ میں ستھت ہے۔,True
+confirm:P30:Q141648:Q51,P30,roman,clean,edward ८ khadi ____ mein sthit hai।,edward ८ khadi ____ mein sthit hai.,True
+confirm:P30:Q141648:Q51,P30,roman,corrupt,mozaambiik ____ mein sthit hai।,mozaambiik ____ mein sthit hai.,True
+confirm:P30:Q141648:Q51,P30,urdu,clean,ایڈورڈ عی کھاڑی ____ میں ستھت ہیث,ایڈورڈ عی کھاڑی ____ میں ستھت ہے۔,True
+confirm:P30:Q141648:Q51,P30,urdu,corrupt,موزامبیک ____ میں ستھت ہیث,موزامبیک ____ میں ستھت ہے۔,True
+confirm:P30:Q881:Q48,P30,roman,clean,viyatnam ____ mein sthit hai।,viyatnam ____ mein sthit hai.,True
+confirm:P30:Q881:Q48,P30,roman,corrupt,alsachai loren ____ mein sthit hai।,alsachai loren ____ mein sthit hai.,True
+confirm:P30:Q881:Q48,P30,urdu,clean,ویتنام ____ میں ستھت ہیث,ویتنام ____ میں ستھت ہے۔,True
+confirm:P30:Q881:Q48,P30,urdu,corrupt,السچھے لورین ____ میں ستھت ہیث,السچھے لورین ____ میں ستھت ہے۔,True
+confirm:P30:Q191:Q46,P30,roman,clean,esconia ____ mein sthit hai।,esconia ____ mein sthit hai.,True
+confirm:P30:Q191:Q46,P30,roman,corrupt,cambal nadi ____ mein sthit hai।,cambal nadi ____ mein sthit hai.,True
+confirm:P30:Q191:Q46,P30,urdu,clean,ایسٹونیا ____ میں ستھت ہیث,ایسٹونیا ____ میں ستھت ہے۔,True
+confirm:P30:Q191:Q46,P30,urdu,corrupt,چنبل ندی ____ میں ستھت ہیث,چنبل ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q5413:Q48,P30,roman,clean,yaamgtsiikyaamg ____ mein sthit hai।,yaamgtsiikyaamg ____ mein sthit hai.,True
+confirm:P30:Q5413:Q48,P30,roman,corrupt,meyott ____ mein sthit hai।,meyott ____ mein sthit hai.,True
+confirm:P30:Q5413:Q48,P30,urdu,clean,یانگتسیکیانگ ____ میں ستھت ہیث,یانگتسیکیانگ ____ میں ستھت ہے۔,True
+confirm:P30:Q5413:Q48,P30,urdu,corrupt,مییوٹ ____ میں ستھت ہیث,مییوٹ ____ میں ستھت ہے۔,True
+confirm:P30:Q1193:Q48,P30,roman,clean,manipur ____ mein sthit hai।,manipur ____ mein sthit hai.,True
+confirm:P30:Q1193:Q48,P30,roman,corrupt,diiniyaa ____ mein sthit hai।,diiniyaa ____ mein sthit hai.,True
+confirm:P30:Q1193:Q48,P30,urdu,clean,منیپور ____ میں ستھت ہیث,منیپور ____ میں ستھت ہے۔,True
+confirm:P30:Q1193:Q48,P30,urdu,corrupt,دینیا ____ میں ستھت ہیث,دینیا ____ میں ستھت ہے۔,True
+confirm:P30:Q695:Q538,P30,roman,clean,palaau ____ mein sthit hai।,palaau ____ mein sthit hai.,True
+confirm:P30:Q695:Q538,P30,roman,corrupt,skottalainndda ____ mein sthit hai।,skottalainndda ____ mein sthit hai.,True
+confirm:P30:Q695:Q538,P30,urdu,clean,پلاؤ ____ میں ستھت ہیث,پلاؤ ____ میں ستھت ہے۔,True
+confirm:P30:Q695:Q538,P30,urdu,corrupt,سکاٹلینڈ ____ میں ستھت ہیث,سکاٹلینڈ ____ میں ستھت ہے۔,True
+confirm:P30:Q1483337:Q48,P30,roman,clean,udupi zilaa ____ mein sthit hai।,udupi zilaa ____ mein sthit hai.,True
+confirm:P30:Q1483337:Q48,P30,roman,corrupt,angola ____ mein sthit hai।,angola ____ mein sthit hai.,True
+confirm:P30:Q1483337:Q48,P30,urdu,clean,اڈپی ضلع ____ میں ستھت ہیث,اڈپی ضلع ____ میں ستھت ہے۔,True
+confirm:P30:Q1483337:Q48,P30,urdu,corrupt,انگولا ____ میں ستھت ہیث,انگولا ____ میں ستھت ہے۔,True
+confirm:P30:Q28513:Q46,P30,roman,clean,austria-hungry ____ mein sthit hai।,austria-hungry ____ mein sthit hai.,True
+confirm:P30:Q28513:Q46,P30,roman,corrupt,australia ____ mein sthit hai।,australia ____ mein sthit hai.,True
+confirm:P30:Q28513:Q46,P30,urdu,clean,آسٹریا-ہنگری ____ میں ستھت ہیث,آسٹریا-ہنگری ____ میں ستھت ہے۔,True
+confirm:P30:Q28513:Q46,P30,urdu,corrupt,آسٹریلیا ____ میں ستھت ہیث,آسٹریلیا ____ میں ستھت ہے۔,True
+confirm:P30:Q141915:Q15,P30,roman,clean,shebelle nadi ____ mein sthit hai।,shebelle nadi ____ mein sthit hai.,True
+confirm:P30:Q141915:Q15,P30,roman,corrupt,denmark ____ mein sthit hai।,denmark ____ mein sthit hai.,True
+confirm:P30:Q141915:Q15,P30,urdu,clean,شیبلے ندی ____ میں ستھت ہیث,شیبلے ندی ____ میں ستھت ہے۔,True
+confirm:P30:Q141915:Q15,P30,urdu,corrupt,ڈینمارک ____ میں ستھت ہیث,ڈینمارک ____ میں ستھت ہے۔,True
+confirm:P30:Q12536:Q15,P30,roman,clean,abbasi khilaafat ____ mein sthit hai।,abbasi khilaafat ____ mein sthit hai.,True
+confirm:P30:Q12536:Q15,P30,roman,corrupt,kazakhstan ____ mein sthit hai।,kazakhstan ____ mein sthit hai.,True
+confirm:P30:Q12536:Q15,P30,urdu,clean,اباسی خلافت ____ میں ستھت ہیث,اباسی خلافت ____ میں ستھت ہے۔,True
+confirm:P30:Q12536:Q15,P30,urdu,corrupt,کزاخستان ____ میں ستھت ہیث,کزاخستان ____ میں ستھت ہے۔,True
+confirm:P30:Q200223:Q51,P30,roman,clean,ailekzainddar dweep ____ mein sthit hai।,ailekzainddar dweep ____ mein sthit hai.,True
+confirm:P30:Q200223:Q51,P30,roman,corrupt,cook dweepsamuh ____ mein sthit hai।,cook dweepsamuh ____ mein sthit hai.,True
+confirm:P30:Q200223:Q51,P30,urdu,clean,ایلیکزینڈر دیپ ____ میں ستھت ہیث,ایلیکزینڈر دیپ ____ میں ستھت ہے۔,True
+confirm:P30:Q200223:Q51,P30,urdu,corrupt,کک دویپسموہ ____ میں ستھت ہیث,کک دویپسموہ ____ میں ستھت ہے۔,True
+confirm:P30:Q31747:Q46,P30,roman,clean,aayarish mukt rajya ____ mein sthit hai।,aayarish mukt rajya ____ mein sthit hai.,True
+confirm:P30:Q31747:Q46,P30,roman,corrupt,cook dweepsamuh ____ mein sthit hai।,cook dweepsamuh ____ mein sthit hai.,True
+confirm:P30:Q31747:Q46,P30,urdu,clean,آیرش مکت راجیہ ____ میں ستھت ہیث,آیرش مکت راجیہ ____ میں ستھت ہے۔,True
+confirm:P30:Q31747:Q46,P30,urdu,corrupt,کک دویپسموہ ____ میں ستھت ہیث,کک دویپسموہ ____ میں ستھت ہے۔,True
+confirm:P30:Q821911:Q15,P30,roman,clean,sobaat ____ mein sthit hai।,sobaat ____ mein sthit hai.,True
+confirm:P30:Q821911:Q15,P30,roman,corrupt,niidaralainndda ____ mein sthit hai।,niidaralainndda ____ mein sthit hai.,True
+confirm:P30:Q821911:Q15,P30,urdu,clean,سوبات ____ میں ستھت ہیث,سوبات ____ میں ستھت ہے۔,True
+confirm:P30:Q821911:Q15,P30,urdu,corrupt,نیدرلینڈ ____ میں ستھت ہیث,نیدرلینڈ ____ میں ستھت ہے۔,True
+confirm:P37:Q47048:Q1412,P37,roman,clean,auluu ki adhikarik bhasha ____ hai।,auluu ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q47048:Q1412,P37,roman,corrupt,wale kainttan ki adhikarik bhasha ____ hai।,wale kainttan ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q47048:Q1412,P37,urdu,clean,اولو کی آدھکارک بھاشا ____ ہیث,اولو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q47048:Q1412,P37,urdu,corrupt,والے کینٹن کی آدھکارک بھاشا ____ ہیث,والے کینٹن کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q219:Q7918,P37,roman,clean,bulgaria ki adhikarik bhasha ____ hai।,bulgaria ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q219:Q7918,P37,roman,corrupt,aace ki adhikarik bhasha ____ hai।,aace ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q219:Q7918,P37,urdu,clean,بلگاریا کی آدھکارک بھاشا ____ ہیث,بلگاریا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q219:Q7918,P37,urdu,corrupt,آچے کی آدھکارک بھاشا ____ ہیث,آچے کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q165783:Q1860,P37,roman,clean,brittish amttaarkattik kshetra ki adhikarik bhasha ____ hai।,brittish amttaarkattik kshetra ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q165783:Q1860,P37,roman,corrupt,staavropol kraay ki adhikarik bhasha ____ hai।,staavropol kraay ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q165783:Q1860,P37,urdu,clean,برٹش انٹارکٹک شیتر کی آدھکارک بھاشا ____ ہیث,برٹش انٹارکٹک شیتر کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q165783:Q1860,P37,urdu,corrupt,ستاوروپول کرائے کی آدھکارک بھاشا ____ ہیث,ستاوروپول کرائے کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q189:Q294,P37,roman,clean,aaisalainndda ki adhikarik bhasha ____ hai।,aaisalainndda ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q189:Q294,P37,roman,corrupt,misisippii ki adhikarik bhasha ____ hai।,misisippii ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q189:Q294,P37,urdu,clean,آئسلینڈ کی آدھکارک بھاشا ____ ہیث,آئسلینڈ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q189:Q294,P37,urdu,corrupt,مسسپی کی آدھکارک بھاشا ____ ہیث,مسسپی کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q804:Q1321,P37,roman,clean,panama ki adhikarik bhasha ____ hai।,panama ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q804:Q1321,P37,roman,corrupt,samuhik suraksha sandhi sangathan ki adhikarik bhasha ____ hai।,samuhik suraksha sandhi sangathan ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q804:Q1321,P37,urdu,clean,پناما کی آدھکارک بھاشا ____ ہیث,پناما کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q804:Q1321,P37,urdu,corrupt,ساموہک سرکشا سندھی سنگٹھن کی آدھکارک بھاشا ____ ہیث,ساموہک سرکشا سندھی سنگٹھن کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q9337:Q7411,P37,roman,clean,phlemish kshetra ki adhikarik bhasha ____ hai।,phlemish kshetra ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q9337:Q7411,P37,roman,corrupt,kenttakii ki adhikarik bhasha ____ hai।,kenttakii ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q9337:Q7411,P37,urdu,clean,پھلیمش شیتر کی آدھکارک بھاشا ____ ہیث,پھلیمش شیتر کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q9337:Q7411,P37,urdu,corrupt,کینٹکی کی آدھکارک بھاشا ____ ہیث,کینٹکی کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1212:Q1860,P37,roman,clean,monttaanaa ki adhikarik bhasha ____ hai।,monttaanaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1212:Q1860,P37,roman,corrupt,boneyer ki adhikarik bhasha ____ hai।,boneyer ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1212:Q1860,P37,urdu,clean,مونٹانا کی آدھکارک بھاشا ____ ہیث,مونٹانا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1212:Q1860,P37,urdu,corrupt,بونیییر کی آدھکارک بھاشا ____ ہیث,بونیییر کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q734:Q1860,P37,roman,clean,gayana ki adhikarik bhasha ____ hai।,gayana ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q734:Q1860,P37,roman,corrupt,cuba ki adhikarik bhasha ____ hai।,cuba ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q734:Q1860,P37,urdu,clean,گیانا کی آدھکارک بھاشا ____ ہیث,گیانا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q734:Q1860,P37,urdu,corrupt,کیوبا کی آدھکارک بھاشا ____ ہیث,کیوبا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1214:Q1860,P37,roman,clean,vaayomimg ki adhikarik bhasha ____ hai।,vaayomimg ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1214:Q1860,P37,roman,corrupt,ttogo ki adhikarik bhasha ____ hai।,ttogo ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1214:Q1860,P37,urdu,clean,وایومنگ کی آدھکارک بھاشا ____ ہیث,وایومنگ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1214:Q1860,P37,urdu,corrupt,ٹوگو کی آدھکارک بھاشا ____ ہیث,ٹوگو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q786:Q1321,P37,roman,clean,ddominikan ganarajya ki adhikarik bhasha ____ hai।,ddominikan ganarajya ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q786:Q1321,P37,roman,corrupt,kaabaaradiino-balkaariyaa ki adhikarik bhasha ____ hai।,kaabaaradiino-balkaariyaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q786:Q1321,P37,urdu,clean,ڈومینیکن گنراجیہ کی آدھکارک بھاشا ____ ہیث,ڈومینیکن گنراجیہ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q786:Q1321,P37,urdu,corrupt,کاباردینو-بلکاریا کی آدھکارک بھاشا ____ ہیث,کاباردینو-بلکاریا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q834:Q150,P37,roman,clean,wale kainttan ki adhikarik bhasha ____ hai।,wale kainttan ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q834:Q150,P37,roman,corrupt,al salvadoor ki adhikarik bhasha ____ hai।,al salvadoor ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q834:Q150,P37,urdu,clean,والے کینٹن کی آدھکارک بھاشا ____ ہیث,والے کینٹن کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q834:Q150,P37,urdu,corrupt,ال سالواڈور کی آدھکارک بھاشا ____ ہیث,ال سالواڈور کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q6809:Q7737,P37,roman,clean,buryaatiyaa ki adhikarik bhasha ____ hai।,buryaatiyaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q6809:Q7737,P37,roman,corrupt,sabriya aur monnttenegro ki adhikarik bhasha ____ hai।,sabriya aur monnttenegro ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q6809:Q7737,P37,urdu,clean,بریاتیا کی آدھکارک بھاشا ____ ہیث,بریاتیا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q6809:Q7737,P37,urdu,corrupt,سربیا اور مونٹینیگرو کی آدھکارک بھاشا ____ ہیث,سربیا اور مونٹینیگرو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q16641:Q1860,P37,roman,clean,ameriki samoaa ki adhikarik bhasha ____ hai।,ameriki samoaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q16641:Q1860,P37,roman,corrupt,rusi tsaar-rajya ki adhikarik bhasha ____ hai।,rusi tsaar-rajya ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q16641:Q1860,P37,urdu,clean,امریکی سموآ کی آدھکارک بھاشا ____ ہیث,امریکی سموآ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q16641:Q1860,P37,urdu,corrupt,روسی تسار-راجیہ کی آدھکارک بھاشا ____ ہیث,روسی تسار-راجیہ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q5466:Q7737,P37,roman,clean,cuvaish ganatantra ki adhikarik bhasha ____ hai।,cuvaish ganatantra ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q5466:Q7737,P37,roman,corrupt,alaabaamaa ki adhikarik bhasha ____ hai।,alaabaamaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q5466:Q7737,P37,urdu,clean,چویش گنتنتر کی آدھکارک بھاشا ____ ہیث,چویش گنتنتر کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q5466:Q7737,P37,urdu,corrupt,الاباما کی آدھکارک بھاشا ____ ہیث,الاباما کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q22:Q1860,P37,roman,clean,skottalainndda ki adhikarik bhasha ____ hai।,skottalainndda ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q22:Q1860,P37,roman,corrupt,aruubaa ki adhikarik bhasha ____ hai।,aruubaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q22:Q1860,P37,urdu,clean,سکاٹلینڈ کی آدھکارک بھاشا ____ ہیث,سکاٹلینڈ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q22:Q1860,P37,urdu,corrupt,اروبا کی آدھکارک بھاشا ____ ہیث,اروبا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q854:Q5885,P37,roman,clean,srilanka ki adhikarik bhasha ____ hai।,srilanka ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q854:Q5885,P37,roman,corrupt,guatemala ki adhikarik bhasha ____ hai।,guatemala ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q854:Q5885,P37,urdu,clean,شریلنکا کی آدھکارک بھاشا ____ ہیث,شریلنکا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q854:Q5885,P37,urdu,corrupt,گواٹیمالا کی آدھکارک بھاشا ____ ہیث,گواٹیمالا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q837:Q33823,P37,roman,clean,nepal ki adhikarik bhasha ____ hai।,nepal ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q837:Q33823,P37,roman,corrupt,kaaraacaae-carakassiyaa ki adhikarik bhasha ____ hai।,kaaraacaae-carakassiyaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q837:Q33823,P37,urdu,clean,نیپال کی آدھکارک بھاشا ____ ہیث,نیپال کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q837:Q33823,P37,urdu,corrupt,کاراچائے-چرکسسیا کی آدھکارک بھاشا ____ ہیث,کاراچائے-چرکسسیا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q657:Q150,P37,roman,clean,chad ki adhikarik bhasha ____ hai।,chad ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q657:Q150,P37,roman,corrupt,onnttaariyo ki adhikarik bhasha ____ hai।,onnttaariyo ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q657:Q150,P37,urdu,clean,چاڈ کی آدھکارک بھاشا ____ ہیث,چاڈ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q657:Q150,P37,urdu,corrupt,اونٹاریو کی آدھکارک بھاشا ____ ہیث,اونٹاریو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q9885:Q5885,P37,roman,clean,coimbatore ki adhikarik bhasha ____ hai।,coimbatore ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q9885:Q5885,P37,roman,corrupt,albarttaa ki adhikarik bhasha ____ hai।,albarttaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q9885:Q5885,P37,urdu,clean,کویمبتور کی آدھکارک بھاشا ____ ہیث,کویمبتور کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q9885:Q5885,P37,urdu,corrupt,البرٹا کی آدھکارک بھاشا ____ ہیث,البرٹا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1044:Q1860,P37,roman,clean,sierra leone ki adhikarik bhasha ____ hai।,sierra leone ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1044:Q1860,P37,roman,corrupt,kuopio ki adhikarik bhasha ____ hai।,kuopio ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1044:Q1860,P37,urdu,clean,سئیرا لیون کی آدھکارک بھاشا ____ ہیث,سئیرا لیون کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1044:Q1860,P37,urdu,corrupt,کؤپیو کی آدھکارک بھاشا ____ ہیث,کؤپیو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q37024:Q9299,P37,roman,clean,sabriya aur monnttenegro ki adhikarik bhasha ____ hai।,sabriya aur monnttenegro ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q37024:Q9299,P37,roman,corrupt,gaambiyaa ki adhikarik bhasha ____ hai।,gaambiyaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q37024:Q9299,P37,urdu,clean,سربیا اور مونٹینیگرو کی آدھکارک بھاشا ____ ہیث,سربیا اور مونٹینیگرو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q37024:Q9299,P37,urdu,corrupt,گامبیا کی آدھکارک بھاشا ____ ہیث,گامبیا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1020:Q1860,P37,roman,clean,malavi ki adhikarik bhasha ____ hai।,malavi ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1020:Q1860,P37,roman,corrupt,kyuusattemddil praant ki adhikarik bhasha ____ hai।,kyuusattemddil praant ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1020:Q1860,P37,urdu,clean,ملاوی کی آدھکارک بھاشا ____ ہیث,ملاوی کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1020:Q1860,P37,urdu,corrupt,کیوسٹینڈل پرانت کی آدھکارک بھاشا ____ ہیث,کیوسٹینڈل پرانت کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q2184:Q7737,P37,roman,clean,rusi soviyat samghaatmak samajwadi ganarajya ki adhikarik bhasha ____ hai।,rusi soviyat samghaatmak samajwadi ganarajya ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q2184:Q7737,P37,roman,corrupt,congo ganarajya ki adhikarik bhasha ____ hai।,congo ganarajya ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q2184:Q7737,P37,urdu,clean,روسی سوویت سنگھاتمک سماجوادی گنراجیہ کی آدھکارک بھاشا ____ ہیث,روسی سوویت سنگھاتمک سماجوادی گنراجیہ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q2184:Q7737,P37,urdu,corrupt,کانگو گنراجیہ کی آدھکارک بھاشا ____ ہیث,کانگو گنراجیہ کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1341:Q7737,P37,roman,clean,ttollyaatatii ki adhikarik bhasha ____ hai।,ttollyaatatii ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1341:Q7737,P37,roman,corrupt,belimzoaa ki adhikarik bhasha ____ hai।,belimzoaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1341:Q7737,P37,urdu,clean,ٹولیاتتی کی آدھکارک بھاشا ____ ہیث,ٹولیاتتی کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1341:Q7737,P37,urdu,corrupt,بیلنزوا کی آدھکارک بھاشا ____ ہیث,بیلنزوا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1415:Q1860,P37,roman,clean,indiana ki adhikarik bhasha ____ hai।,indiana ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1415:Q1860,P37,roman,corrupt,udamuurtiyaa ki adhikarik bhasha ____ hai।,udamuurtiyaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1415:Q1860,P37,urdu,clean,انڈیانا کی آدھکارک بھاشا ____ ہیث,انڈیانا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1415:Q1860,P37,urdu,corrupt,ادمورتیا کی آدھکارک بھاشا ____ ہیث,ادمورتیا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1437:Q1568,P37,roman,clean,rajasthan ki adhikarik bhasha ____ hai।,rajasthan ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1437:Q1568,P37,roman,corrupt,auluu ki adhikarik bhasha ____ hai।,auluu ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1437:Q1568,P37,urdu,clean,راجستھان کی آدھکارک بھاشا ____ ہیث,راجستھان کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1437:Q1568,P37,urdu,corrupt,اولو کی آدھکارک بھاشا ____ ہیث,اولو کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1948:Q1860,P37,roman,clean,maanittobaa ki adhikarik bhasha ____ hai।,maanittobaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1948:Q1860,P37,roman,corrupt,arjennttiinaa ki adhikarik bhasha ____ hai।,arjennttiinaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q1948:Q1860,P37,urdu,clean,مانٹوبا کی آدھکارک بھاشا ____ ہیث,مانٹوبا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q1948:Q1860,P37,urdu,corrupt,ارجینٹینا کی آدھکارک بھاشا ____ ہیث,ارجینٹینا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q610669:Q1860,P37,roman,clean,australia ke governor-general ki adhikarik bhasha ____ hai।,australia ke governor-general ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q610669:Q1860,P37,roman,corrupt,perma kraay ki adhikarik bhasha ____ hai।,perma kraay ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q610669:Q1860,P37,urdu,clean,آسٹریلیا کے گورنر-جنرل کی آدھکارک بھاشا ____ ہیث,آسٹریلیا کے گورنر-جنرل کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q610669:Q1860,P37,urdu,corrupt,پیرم کرائے کی آدھکارک بھاشا ____ ہیث,پیرم کرائے کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q5267:Q7737,P37,roman,clean,kaabaaradiino-balkaariyaa ki adhikarik bhasha ____ hai।,kaabaaradiino-balkaariyaa ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q5267:Q7737,P37,roman,corrupt,srilanka ki adhikarik bhasha ____ hai।,srilanka ki adhikarik bhasha ____ hai.,True
+confirm:P37:Q5267:Q7737,P37,urdu,clean,کاباردینو-بلکاریا کی آدھکارک بھاشا ____ ہیث,کاباردینو-بلکاریا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P37:Q5267:Q7737,P37,urdu,corrupt,شریلنکا کی آدھکارک بھاشا ____ ہیث,شریلنکا کی آدھکارک بھاشا ____ ہے۔,True
+confirm:P103:Q4802166:Q8097,P103,roman,clean,aruna muceralaa ki mool bhasha ____ hai।,aruna muceralaa ki mool bhasha ____ hai.,True
+confirm:P103:Q4802166:Q8097,P103,roman,corrupt,jyaam-paal saartra ki mool bhasha ____ hai।,jyaam-paal saartra ki mool bhasha ____ hai.,True
+confirm:P103:Q4802166:Q8097,P103,urdu,clean,ارنا مچیرلا کی مول بھاشا ____ ہیث,ارنا مچیرلا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q4802166:Q8097,P103,urdu,corrupt,جیاں-پال سارتر کی مول بھاشا ____ ہیث,جیاں-پال سارتر کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q23333:Q1860,P103,roman,clean,gaph vittalam ki mool bhasha ____ hai।,gaph vittalam ki mool bhasha ____ hai.,True
+confirm:P103:Q23333:Q1860,P103,roman,corrupt,haims christian anderson ki mool bhasha ____ hai।,haims christian anderson ki mool bhasha ____ hai.,True
+confirm:P103:Q23333:Q1860,P103,urdu,clean,گف وٹلم کی مول بھاشا ____ ہیث,گف وٹلم کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q23333:Q1860,P103,urdu,corrupt,ہینس کرشچین اینڈرسن کی مول بھاشا ____ ہیث,ہینس کرشچین اینڈرسن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q3764382:Q8097,P103,roman,clean,nedurumallii janardan reddy ki mool bhasha ____ hai।,nedurumallii janardan reddy ki mool bhasha ____ hai.,True
+confirm:P103:Q3764382:Q8097,P103,roman,corrupt,veera zvonaarevaa ki mool bhasha ____ hai।,veera zvonaarevaa ki mool bhasha ____ hai.,True
+confirm:P103:Q3764382:Q8097,P103,urdu,clean,نیدرملی جناردن ریڈی کی مول بھاشا ____ ہیث,نیدرملی جناردن ریڈی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q3764382:Q8097,P103,urdu,corrupt,ویرا زووناریوا کی مول بھاشا ____ ہیث,ویرا زووناریوا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q1530559:Q7737,P103,roman,clean,yevgenii nikolaayevic prilepin ki mool bhasha ____ hai।,yevgenii nikolaayevic prilepin ki mool bhasha ____ hai.,True
+confirm:P103:Q1530559:Q7737,P103,roman,corrupt,kim philbii ki mool bhasha ____ hai।,kim philbii ki mool bhasha ____ hai.,True
+confirm:P103:Q1530559:Q7737,P103,urdu,clean,ییوگینی نکولاییوچ پرلیپن کی مول بھاشا ____ ہیث,ییوگینی نکولاییوچ پرلیپن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q1530559:Q7737,P103,urdu,corrupt,کم فلبی کی مول بھاشا ____ ہیث,کم فلبی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q49496:Q150,P103,roman,clean,la phaanten ki mool bhasha ____ hai।,la phaanten ki mool bhasha ____ hai.,True
+confirm:P103:Q49496:Q150,P103,roman,corrupt,kim philbii ki mool bhasha ____ hai।,kim philbii ki mool bhasha ____ hai.,True
+confirm:P103:Q49496:Q150,P103,urdu,clean,لا پھانتین کی مول بھاشا ____ ہیث,لا پھانتین کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q49496:Q150,P103,urdu,corrupt,کم فلبی کی مول بھاشا ____ ہیث,کم فلبی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q383541:Q9027,P103,roman,clean,bosahamttar ki mool bhasha ____ hai।,bosahamttar ki mool bhasha ____ hai.,True
+confirm:P103:Q383541:Q9027,P103,roman,corrupt,akkitam ki mool bhasha ____ hai।,akkitam ki mool bhasha ____ hai.,True
+confirm:P103:Q383541:Q9027,P103,urdu,clean,باسہنٹر کی مول بھاشا ____ ہیث,باسہنٹر کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q383541:Q9027,P103,urdu,corrupt,اکتم کی مول بھاشا ____ ہیث,اکتم کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q425373:Q150,P103,roman,clean,jacks kaizott ki mool bhasha ____ hai।,jacks kaizott ki mool bhasha ____ hai.,True
+confirm:P103:Q425373:Q150,P103,roman,corrupt,prabhas raju uppalapati ki mool bhasha ____ hai।,prabhas raju uppalapati ki mool bhasha ____ hai.,True
+confirm:P103:Q425373:Q150,P103,urdu,clean,جیکس کیزوٹ کی مول بھاشا ____ ہیث,جیکس کیزوٹ کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q425373:Q150,P103,urdu,corrupt,پربھاس راجو اپلپتی کی مول بھاشا ____ ہیث,پربھاس راجو اپلپتی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q234458:Q7737,P103,roman,clean,irinaa shyaak ki mool bhasha ____ hai।,irinaa shyaak ki mool bhasha ____ hai.,True
+confirm:P103:Q234458:Q7737,P103,roman,corrupt,shakira ki mool bhasha ____ hai।,shakira ki mool bhasha ____ hai.,True
+confirm:P103:Q234458:Q7737,P103,urdu,clean,ارنا شیاک کی مول بھاشا ____ ہیث,ارنا شیاک کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q234458:Q7737,P103,urdu,corrupt,شکیرا کی مول بھاشا ____ ہیث,شکیرا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q203591:Q7737,P103,roman,clean,enasttesiyaa miskiinaa ki mool bhasha ____ hai।,enasttesiyaa miskiinaa ki mool bhasha ____ hai.,True
+confirm:P103:Q203591:Q7737,P103,roman,corrupt,semas henii ki mool bhasha ____ hai।,semas henii ki mool bhasha ____ hai.,True
+confirm:P103:Q203591:Q7737,P103,urdu,clean,اینسٹیسیا مسکینا کی مول بھاشا ____ ہیث,اینسٹیسیا مسکینا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q203591:Q7737,P103,urdu,corrupt,سیمس ہینی کی مول بھاشا ____ ہیث,سیمس ہینی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q7288658:Q8097,P103,roman,clean,rama prabha ki mool bhasha ____ hai।,rama prabha ki mool bhasha ____ hai.,True
+confirm:P103:Q7288658:Q8097,P103,roman,corrupt,cerushsheri nampuutiri ki mool bhasha ____ hai।,cerushsheri nampuutiri ki mool bhasha ____ hai.,True
+confirm:P103:Q7288658:Q8097,P103,urdu,clean,رما پربھا کی مول بھاشا ____ ہیث,رما پربھا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q7288658:Q8097,P103,urdu,corrupt,چیرششیری نمپوتری کی مول بھاشا ____ ہیث,چیرششیری نمپوتری کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q2050534:Q36236,P103,roman,clean,mohanalaal ki mool bhasha ____ hai।,mohanalaal ki mool bhasha ____ hai.,True
+confirm:P103:Q2050534:Q36236,P103,roman,corrupt,es॰es॰ raajaamaulii ki mool bhasha ____ hai।,es॰es॰ raajaamaulii ki mool bhasha ____ hai.,True
+confirm:P103:Q2050534:Q36236,P103,urdu,clean,موہنلال کی مول بھاشا ____ ہیث,موہنلال کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q2050534:Q36236,P103,urdu,corrupt,ایسئیس راجامولی کی مول بھاشا ____ ہیث,ایسئیس راجامولی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q39803:Q1321,P103,roman,clean,mariyo vargaas liyosaa ki mool bhasha ____ hai।,mariyo vargaas liyosaa ki mool bhasha ____ hai.,True
+confirm:P103:Q39803:Q1321,P103,roman,corrupt,suman pokharel ki mool bhasha ____ hai।,suman pokharel ki mool bhasha ____ hai.,True
+confirm:P103:Q39803:Q1321,P103,urdu,clean,ماریو ورگاس لیوسا کی مول بھاشا ____ ہیث,ماریو ورگاس لیوسا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q39803:Q1321,P103,urdu,corrupt,سمن پوکھریل کی مول بھاشا ____ ہیث,سمن پوکھریل کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q138765:Q5885,P103,roman,clean,sii. en. annaadurai ki mool bhasha ____ hai।,sii. en. annaadurai ki mool bhasha ____ hai.,True
+confirm:P103:Q138765:Q5885,P103,roman,corrupt,jacks kaizott ki mool bhasha ____ hai।,jacks kaizott ki mool bhasha ____ hai.,True
+confirm:P103:Q138765:Q5885,P103,urdu,clean,سی. این. انادرے کی مول بھاشا ____ ہیث,سی. این. انادرے کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q138765:Q5885,P103,urdu,corrupt,جیکس کیزوٹ کی مول بھاشا ____ ہیث,جیکس کیزوٹ کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q7232984:Q8097,P103,roman,clean,posaanii krishna murali ki mool bhasha ____ hai।,posaanii krishna murali ki mool bhasha ____ hai.,True
+confirm:P103:Q7232984:Q8097,P103,roman,corrupt,veera zvonaarevaa ki mool bhasha ____ hai।,veera zvonaarevaa ki mool bhasha ____ hai.,True
+confirm:P103:Q7232984:Q8097,P103,urdu,clean,پوسانی کرشنا مرلی کی مول بھاشا ____ ہیث,پوسانی کرشنا مرلی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q7232984:Q8097,P103,urdu,corrupt,ویرا زووناریوا کی مول بھاشا ____ ہیث,ویرا زووناریوا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q44980:Q1860,P103,roman,clean,alex phargyuusan ki mool bhasha ____ hai।,alex phargyuusan ki mool bhasha ____ hai.,True
+confirm:P103:Q44980:Q1860,P103,roman,corrupt,ai pi je abdul kalam ki mool bhasha ____ hai।,ai pi je abdul kalam ki mool bhasha ____ hai.,True
+confirm:P103:Q44980:Q1860,P103,urdu,clean,ایلیکس پھرگیوسن کی مول بھاشا ____ ہیث,ایلیکس پھرگیوسن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q44980:Q1860,P103,urdu,corrupt,ای پی جے ابدل کلام کی مول بھاشا ____ ہیث,ای پی جے ابدل کلام کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q3519797:Q5885,P103,roman,clean,kannadaasan ki mool bhasha ____ hai।,kannadaasan ki mool bhasha ____ hai.,True
+confirm:P103:Q3519797:Q5885,P103,roman,corrupt,vuddaro wilson ki mool bhasha ____ hai।,vuddaro wilson ki mool bhasha ____ hai.,True
+confirm:P103:Q3519797:Q5885,P103,urdu,clean,کنداسن کی مول بھاشا ____ ہیث,کنداسن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q3519797:Q5885,P103,urdu,corrupt,وڈرو ولسن کی مول بھاشا ____ ہیث,وڈرو ولسن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q6150953:Q8097,P103,roman,clean,jandhayaalaa subramannyaa shastri ki mool bhasha ____ hai।,jandhayaalaa subramannyaa shastri ki mool bhasha ____ hai.,True
+confirm:P103:Q6150953:Q8097,P103,roman,corrupt,vaikam muhammad bashir ki mool bhasha ____ hai।,vaikam muhammad bashir ki mool bhasha ____ hai.,True
+confirm:P103:Q6150953:Q8097,P103,urdu,clean,جندھیالا سبرمنیا شاستری کی مول بھاشا ____ ہیث,جندھیالا سبرمنیا شاستری کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q6150953:Q8097,P103,urdu,corrupt,ویکم محمد بشیر کی مول بھاشا ____ ہیث,ویکم محمد بشیر کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q47163:Q397,P103,roman,clean,vitruviyas ki mool bhasha ____ hai।,vitruviyas ki mool bhasha ____ hai.,True
+confirm:P103:Q47163:Q397,P103,roman,corrupt,jyaam-paal saartra ki mool bhasha ____ hai।,jyaam-paal saartra ki mool bhasha ____ hai.,True
+confirm:P103:Q47163:Q397,P103,urdu,clean,وترویس کی مول بھاشا ____ ہیث,وترویس کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q47163:Q397,P103,urdu,corrupt,جیاں-پال سارتر کی مول بھاشا ____ ہیث,جیاں-پال سارتر کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q151983:Q150,P103,roman,clean,piere laavel ki mool bhasha ____ hai।,piere laavel ki mool bhasha ____ hai.,True
+confirm:P103:Q151983:Q150,P103,roman,corrupt,thiyodor roosevelt ki mool bhasha ____ hai।,thiyodor roosevelt ki mool bhasha ____ hai.,True
+confirm:P103:Q151983:Q150,P103,urdu,clean,پیرے لاویل کی مول بھاشا ____ ہیث,پیرے لاویل کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q151983:Q150,P103,urdu,corrupt,تھیوڈور روزویلٹ کی مول بھاشا ____ ہیث,تھیوڈور روزویلٹ کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q277422:Q36236,P103,roman,clean,mukesh ki mool bhasha ____ hai।,mukesh ki mool bhasha ____ hai.,True
+confirm:P103:Q277422:Q36236,P103,roman,corrupt,yevgenii nikolaayevic prilepin ki mool bhasha ____ hai।,yevgenii nikolaayevic prilepin ki mool bhasha ____ hai.,True
+confirm:P103:Q277422:Q36236,P103,urdu,clean,مکیش کی مول بھاشا ____ ہیث,مکیش کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q277422:Q36236,P103,urdu,corrupt,ییوگینی نکولاییوچ پرلیپن کی مول بھاشا ____ ہیث,ییوگینی نکولاییوچ پرلیپن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q441272:Q150,P103,roman,clean,romen ddyuris ki mool bhasha ____ hai।,romen ddyuris ki mool bhasha ____ hai.,True
+confirm:P103:Q441272:Q150,P103,roman,corrupt,shridevi ki mool bhasha ____ hai।,shridevi ki mool bhasha ____ hai.,True
+confirm:P103:Q441272:Q150,P103,urdu,clean,رومین ڈیرس کی مول بھاشا ____ ہیث,رومین ڈیرس کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q441272:Q150,P103,urdu,corrupt,شریدیوی کی مول بھاشا ____ ہیث,شریدیوی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q12997551:Q9610,P103,roman,clean,chhaya devi ki mool bhasha ____ hai।,chhaya devi ki mool bhasha ____ hai.,True
+confirm:P103:Q12997551:Q9610,P103,roman,corrupt,enaa kornikovaa ki mool bhasha ____ hai।,enaa kornikovaa ki mool bhasha ____ hai.,True
+confirm:P103:Q12997551:Q9610,P103,urdu,clean,چھایا دیوی کی مول بھاشا ____ ہیث,چھایا دیوی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q12997551:Q9610,P103,urdu,corrupt,اینا کورنکووا کی مول بھاشا ____ ہیث,اینا کورنکووا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q7282980:Q8097,P103,roman,clean,raghu babu ki mool bhasha ____ hai।,raghu babu ki mool bhasha ____ hai.,True
+confirm:P103:Q7282980:Q8097,P103,roman,corrupt,lalitaambik antarjanam ki mool bhasha ____ hai।,lalitaambik antarjanam ki mool bhasha ____ hai.,True
+confirm:P103:Q7282980:Q8097,P103,urdu,clean,رگھو بابو کی مول بھاشا ____ ہیث,رگھو بابو کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q7282980:Q8097,P103,urdu,corrupt,للتامبک انترجنم کی مول بھاشا ____ ہیث,للتامبک انترجنم کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q296313:Q1860,P103,roman,clean,kim philbii ki mool bhasha ____ hai।,kim philbii ki mool bhasha ____ hai.,True
+confirm:P103:Q296313:Q1860,P103,roman,corrupt,akkitam ki mool bhasha ____ hai।,akkitam ki mool bhasha ____ hai.,True
+confirm:P103:Q296313:Q1860,P103,urdu,clean,کم فلبی کی مول بھاشا ____ ہیث,کم فلبی کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q296313:Q1860,P103,urdu,corrupt,اکتم کی مول بھاشا ____ ہیث,اکتم کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q132537:Q1860,P103,roman,clean,robert openahaaimar ki mool bhasha ____ hai।,robert openahaaimar ki mool bhasha ____ hai.,True
+confirm:P103:Q132537:Q1860,P103,roman,corrupt,klaadd saiman ki mool bhasha ____ hai।,klaadd saiman ki mool bhasha ____ hai.,True
+confirm:P103:Q132537:Q1860,P103,urdu,clean,رابرٹ اوپینہائمر کی مول بھاشا ____ ہیث,رابرٹ اوپینہائمر کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q132537:Q1860,P103,urdu,corrupt,کلاڈ سیمن کی مول بھاشا ____ ہیث,کلاڈ سیمن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q10125:Q1860,P103,roman,clean,emddii mare ki mool bhasha ____ hai।,emddii mare ki mool bhasha ____ hai.,True
+confirm:P103:Q10125:Q1860,P103,roman,corrupt,bheemrav aambeddakar ki mool bhasha ____ hai।,bheemrav aambeddakar ki mool bhasha ____ hai.,True
+confirm:P103:Q10125:Q1860,P103,urdu,clean,اینڈی مرے کی مول بھاشا ____ ہیث,اینڈی مرے کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q10125:Q1860,P103,urdu,corrupt,بھیمراو آمبیڈکر کی مول بھاشا ____ ہیث,بھیمراو آمبیڈکر کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q1134840:Q36236,P103,roman,clean,cerushsheri nampuutiri ki mool bhasha ____ hai।,cerushsheri nampuutiri ki mool bhasha ____ hai.,True
+confirm:P103:Q1134840:Q36236,P103,roman,corrupt,peter kropotkin ki mool bhasha ____ hai।,peter kropotkin ki mool bhasha ____ hai.,True
+confirm:P103:Q1134840:Q36236,P103,urdu,clean,چیرششیری نمپوتری کی مول بھاشا ____ ہیث,چیرششیری نمپوتری کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q1134840:Q36236,P103,urdu,corrupt,پیٹر کروپوتکن کی مول بھاشا ____ ہیث,پیٹر کروپوتکن کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q93284:Q7737,P103,roman,clean,mark shogol ki mool bhasha ____ hai।,mark shogol ki mool bhasha ____ hai.,True
+confirm:P103:Q93284:Q7737,P103,roman,corrupt,mariyo vargaas liyosaa ki mool bhasha ____ hai।,mariyo vargaas liyosaa ki mool bhasha ____ hai.,True
+confirm:P103:Q93284:Q7737,P103,urdu,clean,مارک شاگال کی مول بھاشا ____ ہیث,مارک شاگال کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q93284:Q7737,P103,urdu,corrupt,ماریو ورگاس لیوسا کی مول بھاشا ____ ہیث,ماریو ورگاس لیوسا کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q6480418:Q36236,P103,roman,clean,lalitaambik antarjanam ki mool bhasha ____ hai।,lalitaambik antarjanam ki mool bhasha ____ hai.,True
+confirm:P103:Q6480418:Q36236,P103,roman,corrupt,maanten ki mool bhasha ____ hai।,maanten ki mool bhasha ____ hai.,True
+confirm:P103:Q6480418:Q36236,P103,urdu,clean,للتامبک انترجنم کی مول بھاشا ____ ہیث,للتامبک انترجنم کی مول بھاشا ____ ہے۔,True
+confirm:P103:Q6480418:Q36236,P103,urdu,corrupt,مانتین کی مول بھاشا ____ ہیث,مانتین کی مول بھاشا ____ ہے۔,True
+confirm:P140:Q168705:Q47740,P140,roman,clean,al-masuudii ____ dharm se sambaddh hai।,al-masuudii ____ dharm se sambaddh hai.,True
+confirm:P140:Q168705:Q47740,P140,roman,corrupt,sukarnno ____ dharm se sambaddh hai।,sukarnno ____ dharm se sambaddh hai.,True
+confirm:P140:Q168705:Q47740,P140,urdu,clean,ال-مسعودی ____ دھرم سے سمبدھ ہیث,ال-مسعودی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q168705:Q47740,P140,urdu,corrupt,سکرنو ____ دھرم سے سمبدھ ہیث,سکرنو ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q234898:Q9089,P140,roman,clean,bhaktivedaanta swami prabhupaad ____ dharm se sambaddh hai।,bhaktivedaanta swami prabhupaad ____ dharm se sambaddh hai.,True
+confirm:P140:Q234898:Q9089,P140,roman,corrupt,suhaarto ____ dharm se sambaddh hai।,suhaarto ____ dharm se sambaddh hai.,True
+confirm:P140:Q234898:Q9089,P140,urdu,clean,بھکتویدانت سوامی پربھپاد ____ دھرم سے سمبدھ ہیث,بھکتویدانت سوامی پربھپاد ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q234898:Q9089,P140,urdu,corrupt,سہارتو ____ دھرم سے سمبدھ ہیث,سہارتو ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q6734521:Q432,P140,roman,clean,mahmud al-hasan ____ dharm se sambaddh hai।,mahmud al-hasan ____ dharm se sambaddh hai.,True
+confirm:P140:Q6734521:Q432,P140,roman,corrupt,sangh ____ dharm se sambaddh hai।,sangh ____ dharm se sambaddh hai.,True
+confirm:P140:Q6734521:Q432,P140,urdu,clean,محمود ال-حسن ____ دھرم سے سمبدھ ہیث,محمود ال-حسن ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q6734521:Q432,P140,urdu,corrupt,سنگھ ____ دھرم سے سمبدھ ہیث,سنگھ ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q2733487:Q432,P140,roman,clean,daataa ganj bakhsha ____ dharm se sambaddh hai।,daataa ganj bakhsha ____ dharm se sambaddh hai.,True
+confirm:P140:Q2733487:Q432,P140,roman,corrupt,ram ____ dharm se sambaddh hai।,ram ____ dharm se sambaddh hai.,True
+confirm:P140:Q2733487:Q432,P140,urdu,clean,داتا گنج بخش ____ دھرم سے سمبدھ ہیث,داتا گنج بخش ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q2733487:Q432,P140,urdu,corrupt,رام ____ دھرم سے سمبدھ ہیث,رام ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q180123:Q432,P140,roman,clean,faatimaa ____ dharm se sambaddh hai।,faatimaa ____ dharm se sambaddh hai.,True
+confirm:P140:Q180123:Q432,P140,roman,corrupt,pavitra kabr wala church ____ dharm se sambaddh hai।,pavitra kabr wala church ____ dharm se sambaddh hai.,True
+confirm:P140:Q180123:Q432,P140,urdu,clean,فاطما ____ دھرم سے سمبدھ ہیث,فاطما ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q180123:Q432,P140,urdu,corrupt,پوتر قبر والا چرچ ____ دھرم سے سمبدھ ہیث,پوتر قبر والا چرچ ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q466581:Q9089,P140,roman,clean,hoyasal rajvansh ____ dharm se sambaddh hai।,hoyasal rajvansh ____ dharm se sambaddh hai.,True
+confirm:P140:Q466581:Q9089,P140,roman,corrupt,tulsidas ____ dharm se sambaddh hai।,tulsidas ____ dharm se sambaddh hai.,True
+confirm:P140:Q466581:Q9089,P140,urdu,clean,ہوئیسل راجونش ____ دھرم سے سمبدھ ہیث,ہوئیسل راجونش ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q466581:Q9089,P140,urdu,corrupt,تلسیداس ____ دھرم سے سمبدھ ہیث,تلسیداس ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q3595379:Q432,P140,roman,clean,sheikh abuubakra ahmad ____ dharm se sambaddh hai।,sheikh abuubakra ahmad ____ dharm se sambaddh hai.,True
+confirm:P140:Q3595379:Q432,P140,roman,corrupt,gogurayeo ____ dharm se sambaddh hai।,gogurayeo ____ dharm se sambaddh hai.,True
+confirm:P140:Q3595379:Q432,P140,urdu,clean,شیخ ابوبکر احمد ____ دھرم سے سمبدھ ہیث,شیخ ابوبکر احمد ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q3595379:Q432,P140,urdu,corrupt,گوگرییؤ ____ دھرم سے سمبدھ ہیث,گوگرییؤ ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q171349:Q432,P140,roman,clean,abbas pratham ____ dharm se sambaddh hai।,abbas pratham ____ dharm se sambaddh hai.,True
+confirm:P140:Q171349:Q432,P140,roman,corrupt,gupt rajvansh ____ dharm se sambaddh hai।,gupt rajvansh ____ dharm se sambaddh hai.,True
+confirm:P140:Q171349:Q432,P140,urdu,clean,عباس پرتھم ____ دھرم سے سمبدھ ہیث,عباس پرتھم ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q171349:Q432,P140,urdu,corrupt,گپت راجونش ____ دھرم سے سمبدھ ہیث,گپت راجونش ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q44003:Q9268,P140,roman,clean,thiyodor harjla ____ dharm se sambaddh hai।,thiyodor harjla ____ dharm se sambaddh hai.,True
+confirm:P140:Q44003:Q9268,P140,roman,corrupt,firoz shah tugalaq ____ dharm se sambaddh hai।,firoz shah tugalaq ____ dharm se sambaddh hai.,True
+confirm:P140:Q44003:Q9268,P140,urdu,clean,تھیوڈور ہرجل ____ دھرم سے سمبدھ ہیث,تھیوڈور ہرجل ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q44003:Q9268,P140,urdu,corrupt,فروز شاہ تغلق ____ دھرم سے سمبدھ ہیث,فروز شاہ تغلق ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q746990:Q9089,P140,roman,clean,braham ____ dharm se sambaddh hai।,braham ____ dharm se sambaddh hai.,True
+confirm:P140:Q746990:Q9089,P140,roman,corrupt,abraham ____ dharm se sambaddh hai।,abraham ____ dharm se sambaddh hai.,True
+confirm:P140:Q746990:Q9089,P140,urdu,clean,برہم ____ دھرم سے سمبدھ ہیث,برہم ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q746990:Q9089,P140,urdu,corrupt,ابراہم ____ دھرم سے سمبدھ ہیث,ابراہم ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q182914:Q432,P140,roman,clean,hasan ibn ali ____ dharm se sambaddh hai।,hasan ibn ali ____ dharm se sambaddh hai.,True
+confirm:P140:Q182914:Q432,P140,roman,corrupt,gupt rajvansh ____ dharm se sambaddh hai।,gupt rajvansh ____ dharm se sambaddh hai.,True
+confirm:P140:Q182914:Q432,P140,urdu,clean,حسن ابن علی ____ دھرم سے سمبدھ ہیث,حسن ابن علی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q182914:Q432,P140,urdu,corrupt,گپت راجونش ____ دھرم سے سمبدھ ہیث,گپت راجونش ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q263791:Q432,P140,roman,clean,haphsaa binta umar ____ dharm se sambaddh hai।,haphsaa binta umar ____ dharm se sambaddh hai.,True
+confirm:P140:Q263791:Q432,P140,roman,corrupt,kabul shahi ____ dharm se sambaddh hai।,kabul shahi ____ dharm se sambaddh hai.,True
+confirm:P140:Q263791:Q432,P140,urdu,clean,ہپھسا بنت عمر ____ دھرم سے سمبدھ ہیث,ہپھسا بنت عمر ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q263791:Q432,P140,urdu,corrupt,کابل شاہی ____ دھرم سے سمبدھ ہیث,کابل شاہی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q491106:Q432,P140,roman,clean,khiivaa khaanat ____ dharm se sambaddh hai।,khiivaa khaanat ____ dharm se sambaddh hai.,True
+confirm:P140:Q491106:Q432,P140,roman,corrupt,tokugaavaa shogunaraaj ____ dharm se sambaddh hai।,tokugaavaa shogunaraaj ____ dharm se sambaddh hai.,True
+confirm:P140:Q491106:Q432,P140,urdu,clean,خیوا خانت ____ دھرم سے سمبدھ ہیث,خیوا خانت ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q491106:Q432,P140,urdu,corrupt,توکگاوا شوگنراج ____ دھرم سے سمبدھ ہیث,توکگاوا شوگنراج ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q34627:Q9268,P140,roman,clean,yahudi mandir ____ dharm se sambaddh hai।,yahudi mandir ____ dharm se sambaddh hai.,True
+confirm:P140:Q34627:Q9268,P140,roman,corrupt,taj mahal ____ dharm se sambaddh hai।,taj mahal ____ dharm se sambaddh hai.,True
+confirm:P140:Q34627:Q9268,P140,urdu,clean,یہودی مندر ____ دھرم سے سمبدھ ہیث,یہودی مندر ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q34627:Q9268,P140,urdu,corrupt,تاج محل ____ دھرم سے سمبدھ ہیث,تاج محل ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q272588:Q432,P140,roman,clean,abdullaah ahmad badaavii ____ dharm se sambaddh hai।,abdullaah ahmad badaavii ____ dharm se sambaddh hai.,True
+confirm:P140:Q272588:Q432,P140,roman,corrupt,ramkrishna paramhans ____ dharm se sambaddh hai।,ramkrishna paramhans ____ dharm se sambaddh hai.,True
+confirm:P140:Q272588:Q432,P140,urdu,clean,ابدللاہ احمد بداوی ____ دھرم سے سمبدھ ہیث,ابدللاہ احمد بداوی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q272588:Q432,P140,urdu,corrupt,رامکرشن پرمہنس ____ دھرم سے سمبدھ ہیث,رامکرشن پرمہنس ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q28428:Q748,P140,roman,clean,bekaje ____ dharm se sambaddh hai।,bekaje ____ dharm se sambaddh hai.,True
+confirm:P140:Q28428:Q748,P140,roman,corrupt,paramaatma ki praathanaa ____ dharm se sambaddh hai।,paramaatma ki praathanaa ____ dharm se sambaddh hai.,True
+confirm:P140:Q28428:Q748,P140,urdu,clean,بیکجے ____ دھرم سے سمبدھ ہیث,بیکجے ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q28428:Q748,P140,urdu,corrupt,پرماتما کی پراتھنا ____ دھرم سے سمبدھ ہیث,پرماتما کی پراتھنا ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q312976:Q10090,P140,roman,clean,tulsidas ____ dharm se sambaddh hai।,tulsidas ____ dharm se sambaddh hai.,True
+confirm:P140:Q312976:Q10090,P140,roman,corrupt,sheikh ____ dharm se sambaddh hai।,sheikh ____ dharm se sambaddh hai.,True
+confirm:P140:Q312976:Q10090,P140,urdu,clean,تلسیداس ____ دھرم سے سمبدھ ہیث,تلسیداس ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q312976:Q10090,P140,urdu,corrupt,شیخ ____ دھرم سے سمبدھ ہیث,شیخ ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q141317:Q432,P140,roman,clean,al-mukhtar taakaaphii ____ dharm se sambaddh hai।,al-mukhtar taakaaphii ____ dharm se sambaddh hai.,True
+confirm:P140:Q141317:Q432,P140,roman,corrupt,shri aravinda ____ dharm se sambaddh hai।,shri aravinda ____ dharm se sambaddh hai.,True
+confirm:P140:Q141317:Q432,P140,urdu,clean,ال-مختار تاکافی ____ دھرم سے سمبدھ ہیث,ال-مختار تاکافی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q141317:Q432,P140,urdu,corrupt,شری اروند ____ دھرم سے سمبدھ ہیث,شری اروند ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q1479952:Q9089,P140,roman,clean,kadamb rajvansh ____ dharm se sambaddh hai।,kadamb rajvansh ____ dharm se sambaddh hai.,True
+confirm:P140:Q1479952:Q9089,P140,roman,corrupt,eid ul-fitra ____ dharm se sambaddh hai।,eid ul-fitra ____ dharm se sambaddh hai.,True
+confirm:P140:Q1479952:Q9089,P140,urdu,clean,قدمب راجونش ____ دھرم سے سمبدھ ہیث,قدمب راجونش ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q1479952:Q9089,P140,urdu,corrupt,عید ال-فطر ____ دھرم سے سمبدھ ہیث,عید ال-فطر ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q57336:Q432,P140,roman,clean,ali khaameneii ____ dharm se sambaddh hai।,ali khaameneii ____ dharm se sambaddh hai.,True
+confirm:P140:Q57336:Q432,P140,roman,corrupt,vasubandhu ____ dharm se sambaddh hai।,vasubandhu ____ dharm se sambaddh hai.,True
+confirm:P140:Q57336:Q432,P140,urdu,clean,علی خامینیئی ____ دھرم سے سمبدھ ہیث,علی خامینیئی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q57336:Q432,P140,urdu,corrupt,وسبندھو ____ دھرم سے سمبدھ ہیث,وسبندھو ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q34105:Q432,P140,roman,clean,hosanni mubarak ____ dharm se sambaddh hai।,hosanni mubarak ____ dharm se sambaddh hai.,True
+confirm:P140:Q34105:Q432,P140,roman,corrupt,ruso ____ dharm se sambaddh hai।,ruso ____ dharm se sambaddh hai.,True
+confirm:P140:Q34105:Q432,P140,urdu,clean,ہوسنی مبارک ____ دھرم سے سمبدھ ہیث,ہوسنی مبارک ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q34105:Q432,P140,urdu,corrupt,روسو ____ دھرم سے سمبدھ ہیث,روسو ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q2478124:Q9089,P140,roman,clean,diksha ____ dharm se sambaddh hai।,diksha ____ dharm se sambaddh hai.,True
+confirm:P140:Q2478124:Q9089,P140,roman,corrupt,al gazaalii ____ dharm se sambaddh hai।,al gazaalii ____ dharm se sambaddh hai.,True
+confirm:P140:Q2478124:Q9089,P140,urdu,clean,دیکشا ____ دھرم سے سمبدھ ہیث,دیکشا ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q2478124:Q9089,P140,urdu,corrupt,ال غزالی ____ دھرم سے سمبدھ ہیث,ال غزالی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q7331:Q432,P140,roman,clean,ibn-batuutaa ____ dharm se sambaddh hai।,ibn-batuutaa ____ dharm se sambaddh hai.,True
+confirm:P140:Q7331:Q432,P140,roman,corrupt,shri aravinda ____ dharm se sambaddh hai।,shri aravinda ____ dharm se sambaddh hai.,True
+confirm:P140:Q7331:Q432,P140,urdu,clean,ابن-بتوتا ____ دھرم سے سمبدھ ہیث,ابن-بتوتا ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q7331:Q432,P140,urdu,corrupt,شری اروند ____ دھرم سے سمبدھ ہیث,شری اروند ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q188711:Q432,P140,roman,clean,sahaabaa ____ dharm se sambaddh hai।,sahaabaa ____ dharm se sambaddh hai.,True
+confirm:P140:Q188711:Q432,P140,roman,corrupt,ruso ____ dharm se sambaddh hai।,ruso ____ dharm se sambaddh hai.,True
+confirm:P140:Q188711:Q432,P140,urdu,clean,سہابا ____ دھرم سے سمبدھ ہیث,سہابا ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q188711:Q432,P140,urdu,corrupt,روسو ____ دھرم سے سمبدھ ہیث,روسو ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q741545:Q432,P140,roman,clean,moinuddiin cistii ____ dharm se sambaddh hai।,moinuddiin cistii ____ dharm se sambaddh hai.,True
+confirm:P140:Q741545:Q432,P140,roman,corrupt,bauddh darshan ____ dharm se sambaddh hai।,bauddh darshan ____ dharm se sambaddh hai.,True
+confirm:P140:Q741545:Q432,P140,urdu,clean,موئندین چستی ____ دھرم سے سمبدھ ہیث,موئندین چستی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q741545:Q432,P140,urdu,corrupt,بودھ درشن ____ دھرم سے سمبدھ ہیث,بودھ درشن ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q369957:Q432,P140,roman,clean,muhammad asad ____ dharm se sambaddh hai।,muhammad asad ____ dharm se sambaddh hai.,True
+confirm:P140:Q369957:Q432,P140,roman,corrupt,travanakor ____ dharm se sambaddh hai।,travanakor ____ dharm se sambaddh hai.,True
+confirm:P140:Q369957:Q432,P140,urdu,clean,محمد اسد ____ دھرم سے سمبدھ ہیث,محمد اسد ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q369957:Q432,P140,urdu,corrupt,ترونکور ____ دھرم سے سمبدھ ہیث,ترونکور ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q2429461:Q9089,P140,roman,clean,vidyapati ____ dharm se sambaddh hai।,vidyapati ____ dharm se sambaddh hai.,True
+confirm:P140:Q2429461:Q9089,P140,roman,corrupt,golakonnddaa ____ dharm se sambaddh hai।,golakonnddaa ____ dharm se sambaddh hai.,True
+confirm:P140:Q2429461:Q9089,P140,urdu,clean,ودیاپتی ____ دھرم سے سمبدھ ہیث,ودیاپتی ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q2429461:Q9089,P140,urdu,corrupt,گولکونڈا ____ دھرم سے سمبدھ ہیث,گولکونڈا ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q171195:Q748,P140,roman,clean,nagarjun ____ dharm se sambaddh hai।,nagarjun ____ dharm se sambaddh hai.,True
+confirm:P140:Q171195:Q748,P140,roman,corrupt,yaazid pratham ____ dharm se sambaddh hai।,yaazid pratham ____ dharm se sambaddh hai.,True
+confirm:P140:Q171195:Q748,P140,urdu,clean,ناگارجن ____ دھرم سے سمبدھ ہیث,ناگارجن ____ دھرم سے سمبدھ ہے۔,True
+confirm:P140:Q171195:Q748,P140,urdu,corrupt,یازد پرتھم ____ دھرم سے سمبدھ ہیث,یازد پرتھم ____ دھرم سے سمبدھ ہے۔,True
+confirm:P159:Q244317:Q1953,P159,roman,clean,punik football club ka mukhyalay ____ mein hai।,punik football club ka mukhyalay ____ mein hai.,True
+confirm:P159:Q244317:Q1953,P159,roman,corrupt,toyota ka mukhyalay ____ mein hai।,toyota ka mukhyalay ____ mein hai.,True
+confirm:P159:Q244317:Q1953,P159,urdu,clean,پنک پھٹبال کلب کا مکھیالیہ ____ میں ہیث,پنک پھٹبال کلب کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q244317:Q1953,P159,urdu,corrupt,ٹویوٹا کا مکھیالیہ ____ میں ہیث,ٹویوٹا کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q483020:Q90,P159,roman,clean,paris cent-jarmen ka mukhyalay ____ mein hai।,paris cent-jarmen ka mukhyalay ____ mein hai.,True
+confirm:P159:Q483020:Q90,P159,roman,corrupt,indusind bank ka mukhyalay ____ mein hai।,indusind bank ka mukhyalay ____ mein hai.,True
+confirm:P159:Q483020:Q90,P159,urdu,clean,پیرس سینٹ-جرمین کا مکھیالیہ ____ میں ہیث,پیرس سینٹ-جرمین کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q483020:Q90,P159,urdu,corrupt,انڈسنڈ بینک کا مکھیالیہ ____ میں ہیث,انڈسنڈ بینک کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q131479:Q220,P159,roman,clean,dominikii sangh ka mukhyalay ____ mein hai।,dominikii sangh ka mukhyalay ____ mein hai.,True
+confirm:P159:Q131479:Q220,P159,roman,corrupt,tata ttelisarvisej ka mukhyalay ____ mein hai।,tata ttelisarvisej ka mukhyalay ____ mein hai.,True
+confirm:P159:Q131479:Q220,P159,urdu,clean,دومنکی سنگھ کا مکھیالیہ ____ میں ہیث,دومنکی سنگھ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q131479:Q220,P159,urdu,corrupt,ٹاٹا ٹیلسروسیج کا مکھیالیہ ____ میں ہیث,ٹاٹا ٹیلسروسیج کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q1655008:Q1348,P159,roman,clean,aai ttii sii limited ka mukhyalay ____ mein hai।,aai ttii sii limited ka mukhyalay ____ mein hai.,True
+confirm:P159:Q1655008:Q1348,P159,roman,corrupt,ddoyace vele ka mukhyalay ____ mein hai।,ddoyace vele ka mukhyalay ____ mein hai.,True
+confirm:P159:Q1655008:Q1348,P159,urdu,clean,آئی ٹی سی لمٹیڈ کا مکھیالیہ ____ میں ہیث,آئی ٹی سی لمٹیڈ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q1655008:Q1348,P159,urdu,corrupt,ڈایچے ویلے کا مکھیالیہ ____ میں ہیث,ڈایچے ویلے کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q27436:Q12439,P159,roman,clean,cadillac ka mukhyalay ____ mein hai।,cadillac ka mukhyalay ____ mein hai.,True
+confirm:P159:Q27436:Q12439,P159,roman,corrupt,kailkattaa ttraamavez company ka mukhyalay ____ mein hai।,kailkattaa ttraamavez company ka mukhyalay ____ mein hai.,True
+confirm:P159:Q27436:Q12439,P159,urdu,clean,کیڈلیک کا مکھیالیہ ____ میں ہیث,کیڈلیک کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q27436:Q12439,P159,urdu,corrupt,کیلکٹا ٹرامویز کمپنی کا مکھیالیہ ____ میں ہیث,کیلکٹا ٹرامویز کمپنی کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q5513791:Q1355,P159,roman,clean,jiiemaaar samooh ka mukhyalay ____ mein hai।,jiiemaaar samooh ka mukhyalay ____ mein hai.,True
+confirm:P159:Q5513791:Q1355,P159,roman,corrupt,tata ttelisarvisej ka mukhyalay ____ mein hai।,tata ttelisarvisej ka mukhyalay ____ mein hai.,True
+confirm:P159:Q5513791:Q1355,P159,urdu,clean,جیئیمار سموہ کا مکھیالیہ ____ میں ہیث,جیئیمار سموہ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q5513791:Q1355,P159,urdu,corrupt,ٹاٹا ٹیلسروسیج کا مکھیالیہ ____ میں ہیث,ٹاٹا ٹیلسروسیج کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q777721:Q649,P159,roman,clean,smaranoph ka mukhyalay ____ mein hai।,smaranoph ka mukhyalay ____ mein hai.,True
+confirm:P159:Q777721:Q649,P159,roman,corrupt,punik football club ka mukhyalay ____ mein hai।,punik football club ka mukhyalay ____ mein hai.,True
+confirm:P159:Q777721:Q649,P159,urdu,clean,سمرناپھ کا مکھیالیہ ____ میں ہیث,سمرناپھ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q777721:Q649,P159,urdu,corrupt,پنک پھٹبال کلب کا مکھیالیہ ____ میں ہیث,پنک پھٹبال کلب کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q2894596:Q340,P159,roman,clean,bail tv ka mukhyalay ____ mein hai।,bail tv ka mukhyalay ____ mein hai.,True
+confirm:P159:Q2894596:Q340,P159,roman,corrupt,cadillac ka mukhyalay ____ mein hai।,cadillac ka mukhyalay ____ mein hai.,True
+confirm:P159:Q2894596:Q340,P159,urdu,clean,بیل ٹیوی کا مکھیالیہ ____ میں ہیث,بیل ٹیوی کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q2894596:Q340,P159,urdu,corrupt,کیڈلیک کا مکھیالیہ ____ میں ہیث,کیڈلیک کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q3519752:Q1352,P159,roman,clean,sawari dibba karkhana ka mukhyalay ____ mein hai।,sawari dibba karkhana ka mukhyalay ____ mein hai.,True
+confirm:P159:Q3519752:Q1352,P159,roman,corrupt,toyota ka mukhyalay ____ mein hai।,toyota ka mukhyalay ____ mein hai.,True
+confirm:P159:Q3519752:Q1352,P159,urdu,clean,سواری ڈبا کارخانا کا مکھیالیہ ____ میں ہیث,سواری ڈبا کارخانا کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q3519752:Q1352,P159,urdu,corrupt,ٹویوٹا کا مکھیالیہ ____ میں ہیث,ٹویوٹا کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q124976:Q1348,P159,roman,clean,coal innddiyaa limited ka mukhyalay ____ mein hai।,coal innddiyaa limited ka mukhyalay ____ mein hai.,True
+confirm:P159:Q124976:Q1348,P159,roman,corrupt,iiemaaaii ka mukhyalay ____ mein hai।,iiemaaaii ka mukhyalay ____ mein hai.,True
+confirm:P159:Q124976:Q1348,P159,urdu,clean,کول انڈیا لمٹیڈ کا مکھیالیہ ____ میں ہیث,کول انڈیا لمٹیڈ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q124976:Q1348,P159,urdu,corrupt,ایئیمائی کا مکھیالیہ ____ میں ہیث,ایئیمائی کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q7229724:Q1156,P159,roman,clean,popyular prakashan ka mukhyalay ____ mein hai।,popyular prakashan ka mukhyalay ____ mein hai.,True
+confirm:P159:Q7229724:Q1156,P159,roman,corrupt,aai ttii sii limited ka mukhyalay ____ mein hai।,aai ttii sii limited ka mukhyalay ____ mein hai.,True
+confirm:P159:Q7229724:Q1156,P159,urdu,clean,پاپیلر پرکاشن کا مکھیالیہ ____ میں ہیث,پاپیلر پرکاشن کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q7229724:Q1156,P159,urdu,corrupt,آئی ٹی سی لمٹیڈ کا مکھیالیہ ____ میں ہیث,آئی ٹی سی لمٹیڈ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q13227919:Q1156,P159,roman,clean,tata consultancy services ka mukhyalay ____ mein hai।,tata consultancy services ka mukhyalay ____ mein hai.,True
+confirm:P159:Q13227919:Q1156,P159,roman,corrupt,delhi parivahan nigam ka mukhyalay ____ mein hai।,delhi parivahan nigam ka mukhyalay ____ mein hai.,True
+confirm:P159:Q13227919:Q1156,P159,urdu,clean,ٹاٹا کنسلٹینسی سروسیج کا مکھیالیہ ____ میں ہیث,ٹاٹا کنسلٹینسی سروسیج کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q13227919:Q1156,P159,urdu,corrupt,دہلی پروہن نگم کا مکھیالیہ ____ میں ہیث,دہلی پروہن نگم کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q1692707:Q84,P159,roman,clean,square eniksa europe ka mukhyalay ____ mein hai।,square eniksa europe ka mukhyalay ____ mein hai.,True
+confirm:P159:Q1692707:Q84,P159,roman,corrupt,cadillac ka mukhyalay ____ mein hai।,cadillac ka mukhyalay ____ mein hai.,True
+confirm:P159:Q1692707:Q84,P159,urdu,clean,سکوایر اینکس یوروپ کا مکھیالیہ ____ میں ہیث,سکوایر اینکس یوروپ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q1692707:Q84,P159,urdu,corrupt,کیڈلیک کا مکھیالیہ ____ میں ہیث,کیڈلیک کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q17082888:Q1355,P159,roman,clean,sporttsakiiddaa ka mukhyalay ____ mein hai।,sporttsakiiddaa ka mukhyalay ____ mein hai.,True
+confirm:P159:Q17082888:Q1355,P159,roman,corrupt,vaattaraedd ka mukhyalay ____ mein hai।,vaattaraedd ka mukhyalay ____ mein hai.,True
+confirm:P159:Q17082888:Q1355,P159,urdu,clean,سپورٹسکیڑا کا مکھیالیہ ____ میں ہیث,سپورٹسکیڑا کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q17082888:Q1355,P159,urdu,corrupt,واٹریڈ کا مکھیالیہ ____ میں ہیث,واٹریڈ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q426992:Q84,P159,roman,clean,pepe jiinsa ka mukhyalay ____ mein hai।,pepe jiinsa ka mukhyalay ____ mein hai.,True
+confirm:P159:Q426992:Q84,P159,roman,corrupt,indusind bank ka mukhyalay ____ mein hai।,indusind bank ka mukhyalay ____ mein hai.,True
+confirm:P159:Q426992:Q84,P159,urdu,clean,پیپے جینس کا مکھیالیہ ____ میں ہیث,پیپے جینس کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q426992:Q84,P159,urdu,corrupt,انڈسنڈ بینک کا مکھیالیہ ____ میں ہیث,انڈسنڈ بینک کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q696376:Q490,P159,roman,clean,varsaache ka mukhyalay ____ mein hai।,varsaache ka mukhyalay ____ mein hai.,True
+confirm:P159:Q696376:Q490,P159,roman,corrupt,sporttsakiiddaa ka mukhyalay ____ mein hai।,sporttsakiiddaa ka mukhyalay ____ mein hai.,True
+confirm:P159:Q696376:Q490,P159,urdu,clean,ورساچے کا مکھیالیہ ____ میں ہیث,ورساچے کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q696376:Q490,P159,urdu,corrupt,سپورٹسکیڑا کا مکھیالیہ ____ میں ہیث,سپورٹسکیڑا کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q392110:Q90,P159,roman,clean,IONIS shiksha samooh ka mukhyalay ____ mein hai।,IONIS shiksha samooh ka mukhyalay ____ mein hai.,True
+confirm:P159:Q392110:Q90,P159,roman,corrupt,delhi parivahan nigam ka mukhyalay ____ mein hai।,delhi parivahan nigam ka mukhyalay ____ mein hai.,True
+confirm:P159:Q392110:Q90,P159,urdu,clean,IONIS شکشا سموہ کا مکھیالیہ ____ میں ہیث,IONIS شکشا سموہ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q392110:Q90,P159,urdu,corrupt,دہلی پروہن نگم کا مکھیالیہ ____ میں ہیث,دہلی پروہن نگم کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q830594:Q84,P159,roman,clean,vaattaraedd ka mukhyalay ____ mein hai।,vaattaraedd ka mukhyalay ____ mein hai.,True
+confirm:P159:Q830594:Q84,P159,roman,corrupt,smaranoph ka mukhyalay ____ mein hai।,smaranoph ka mukhyalay ____ mein hai.,True
+confirm:P159:Q830594:Q84,P159,urdu,clean,واٹریڈ کا مکھیالیہ ____ میں ہیث,واٹریڈ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q830594:Q84,P159,urdu,corrupt,سمرناپھ کا مکھیالیہ ____ میں ہیث,سمرناپھ کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q3085094:Q1348,P159,roman,clean,kailkattaa ttraamavez company ka mukhyalay ____ mein hai।,kailkattaa ttraamavez company ka mukhyalay ____ mein hai.,True
+confirm:P159:Q3085094:Q1348,P159,roman,corrupt,tata ttelisarvisej ka mukhyalay ____ mein hai।,tata ttelisarvisej ka mukhyalay ____ mein hai.,True
+confirm:P159:Q3085094:Q1348,P159,urdu,clean,کیلکٹا ٹرامویز کمپنی کا مکھیالیہ ____ میں ہیث,کیلکٹا ٹرامویز کمپنی کا مکھیالیہ ____ میں ہے۔,True
+confirm:P159:Q3085094:Q1348,P159,urdu,corrupt,ٹاٹا ٹیلسروسیج کا مکھیالیہ ____ میں ہیث,ٹاٹا ٹیلسروسیج کا مکھیالیہ ____ میں ہے۔,True

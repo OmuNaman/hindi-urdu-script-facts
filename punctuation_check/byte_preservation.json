@@ -1,0 +1,18 @@
+{
+  "text_archive": "punctuation_check/text_records_and_code.zip",
+  "sha256": "f0f3040eb3cb09bda55db8d8b0c81427abc836c5902ca39b41668c01c5eced15",
+  "members": 51,
+  "bytes": 771321,
+  "tensor_files": [
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/subject_states.npz",
+      "sha256": "9f12dcc785db175a668445832f4c281f9345e30bc39d25dd6e5809d53aae0a29",
+      "git_blob_bytes_identical": true
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/subject_states.npz",
+      "sha256": "15f29b598fd1f3c6143345baf7ce5786e756e43154f15a719e149fc7423eb6cd",
+      "git_blob_bytes_identical": true
+    }
+  ]
+}

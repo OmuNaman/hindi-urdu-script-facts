@@ -1,0 +1,59 @@
+{
+  "audited_utc": "2026-09-29T15:44:35.491272+00:00",
+  "frozen_commit": "31ba1682980b56b60d5171fe75be1675315604ce",
+  "latest_commit_at_audit": "bf86069ba170e67621dc80144a085696984d39ba",
+  "frozen_commit_utc": "2026-09-29T13:00:16+00:00",
+  "scope": "All revision-v5 reference inference launches; earlier exploratory revisions predate this protocol.",
+  "method": "The 40 published raw-neuron reference values were extracted before revision-v5 inference from vector bar coordinates in Figures 2 and 8 of the arXiv:2604.05090v2 PDF, calibrated against its printed axis ticks and rounded to six decimals; they were not obtained from our model outputs or released result files.",
+  "paper_sha256": "d1d16180d9ce1e3aec0641d47f8b95a8ad4ad6e1169fbe63a02abf489e631731",
+  "digitizer_sha256": "583a04a937f2de019e1c98cac74089e2a7dc7a953147525f506f24ff6fbc786c",
+  "reference_files": [
+    {
+      "file": "reports/revision-v5/digitization/digitized_bars.csv",
+      "frozen_sha256": "0179adfaafc14c00b39da7a69f1a262ac856745e9d62d05981039d5fa31193eb",
+      "latest_commit_sha256": "0179adfaafc14c00b39da7a69f1a262ac856745e9d62d05981039d5fa31193eb",
+      "git_blobs_byte_identical": true,
+      "working_copy_only_crlf_difference": true
+    },
+    {
+      "file": "reports/revision-v5/digitization/digitized_bars.json",
+      "frozen_sha256": "c9618c51abc0266def79bb2970551033db15b46ff45bb7ecfd1fc7427365f7a2",
+      "latest_commit_sha256": "c9618c51abc0266def79bb2970551033db15b46ff45bb7ecfd1fc7427365f7a2",
+      "git_blobs_byte_identical": true,
+      "working_copy_only_crlf_difference": true
+    },
+    {
+      "file": "reports/revision-v5/digitization/calibration.json",
+      "frozen_sha256": "af5cbd0b2493b810418a6625ebff7a117fe001e58906de5736f65d7f60abf504",
+      "latest_commit_sha256": "af5cbd0b2493b810418a6625ebff7a117fe001e58906de5736f65d7f60abf504",
+      "git_blobs_byte_identical": true,
+      "working_copy_only_crlf_difference": true
+    }
+  ],
+  "comparison_table_git_blob_byte_identical": true,
+  "comparison_table_working_copy_byte_identical_to_working_reference": true,
+  "all_40_compared_reference_values_equal": true,
+  "independent_pdf_extraction_matches_all_80_frozen_bars": true,
+  "inference_logs": [
+    {
+      "log": "verma_v5_reference_primary.log",
+      "sha256": "135337ad7b1510ce0fc8e93a20be6f4c991b5716091648b55e83dba5e14de6ac",
+      "local_log_created_utc": "2026-09-29T13:00:35.890578+00:00",
+      "modal_app_id": "ap-T1FLffvSENWSEm6PpcpE9a",
+      "modal_app_created_utc": "2026-09-29T13:00:41+00:00",
+      "modal_app_stopped": "2026-09-29 18:51:11+05:30",
+      "frozen_commit_precedes_both": true
+    },
+    {
+      "log": "verma_v5_reference_recovery1.log",
+      "sha256": "303e0c1e329994c62d98135fd2ef3531750a5a9c8c17cdf7e9be987822301c54",
+      "local_log_created_utc": "2026-09-29T13:25:04.768724+00:00",
+      "modal_app_id": "ap-NH4FdogvYVwfJWpUKfTqlL",
+      "modal_app_created_utc": "2026-09-29T13:25:08+00:00",
+      "modal_app_stopped": "2026-09-29 19:25:39+05:30",
+      "frozen_commit_precedes_both": true
+    }
+  ],
+  "line_endings_note": "Git stores LF; Windows working CSV/JSON use CRLF. Frozen and latest Git blobs are byte-identical, and working reference/table CSVs are byte-identical. No numerical discrepancy exists.",
+  "all_checks_passed": true
+}

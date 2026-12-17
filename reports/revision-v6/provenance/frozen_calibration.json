@@ -1,0 +1,28 @@
+{
+  "paper_sha256": "d1d16180d9ce1e3aec0641d47f8b95a8ad4ad6e1169fbe63a02abf489e631731",
+  "paper": "arXiv:2604.05090v2",
+  "calibration": [
+    {
+      "figure": 8,
+      "page_1based": 18,
+      "zero_y": 121.15277862548828,
+      "calibration_tick_y": 99.94351196289062,
+      "calibration_tick_value": 0.5,
+      "points_per_unit": 42.41853332519531,
+      "value_rounding": 1e-06,
+      "conservative_reading_uncertainty": 0.002,
+      "note": "Figure does not explicitly label the romanization variant. ASCII is the frozen primary operational choice from the released no_diacritics shell pipeline, not inferred from model results."
+    },
+    {
+      "figure": 2,
+      "page_1based": 4,
+      "zero_y": 140.77972412109375,
+      "calibration_tick_y": 124.11534118652344,
+      "calibration_tick_value": 0.2,
+      "points_per_unit": 83.32191467285156,
+      "value_rounding": 1e-06,
+      "conservative_reading_uncertainty": 0.002,
+      "note": "Figure does not explicitly label the romanization variant. ASCII is the frozen primary operational choice from the released no_diacritics shell pipeline, not inferred from model results."
+    }
+  ]
+}

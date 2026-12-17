@@ -1,0 +1,1645 @@
+[
+  {
+    "file": "prediction_main.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Native AUC",
+      "$\\Delta$ raw",
+      "$\\Delta$ corrected",
+      "$\\Delta$ both-side"
+    ],
+    "caption_draft": "Cosine adds predictive information beyond the surface-plus-native-confidence model. The three increments are paired AUC changes relative to that model, with entity-bootstrap intervals conditional on fitted out-of-fold predictions. Both-side confidence is a comparison, not a guaranteed upper bound. Original uroman cohort; mean-pooled cosines from all layers form each cosine feature block.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "causal_controls.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "$n$",
+      "Control margin [interval]",
+      "One-sided lower",
+      "Pass"
+    ],
+    "caption_draft": "All same-intervention positive controls pass on Devanagari recipients. Control is same-script minus unrelated donor, averaged within each fact over the registered layer window.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/causal_primary_with_ceiling.csv"
+    ]
+  },
+  {
+    "file": "causal_primary_roman.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Gain [interval]",
+      "Holm $p$",
+      "Confirmed",
+      "Ceiling share (\\%)"
+    ],
+    "caption_draft": "Registered Roman-target margin gain from a Devanagari rather than same-script donor. Confirmation also requires the positive control. Ceiling ratios are descriptive; Sarvam Urdu is omitted because the whole-span effect denominator is small. Intervals are two-sided; decisions use the registered one-sided procedure.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/causal_primary_with_ceiling.csv"
+    ]
+  },
+  {
+    "file": "causal_primary_urdu.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Gain [interval]",
+      "Holm $p$",
+      "Confirmed",
+      "Ceiling share (\\%)"
+    ],
+    "caption_draft": "Registered Urdu script-target margin gain from a Devanagari rather than same-script donor. Confirmation also requires the positive control. Ceiling ratios are descriptive; Sarvam Urdu is omitted because the whole-span effect denominator is small. Intervals are two-sided; decisions use the registered one-sided procedure.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/causal_primary_with_ceiling.csv"
+    ]
+  },
+  {
+    "file": "causal_multiplicity.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Roman: within",
+      "Roman: all",
+      "Urdu: within",
+      "Urdu: all"
+    ],
+    "caption_draft": "Saved one-sided primary-test p-values under Holm correction within each model's two targets and, as a pre-specified sensitivity, across all ten model-target tests. The positive-control gate is unchanged. These are adjusted p-values rather than effect intervals.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/causal_primary_with_ceiling.csv"
+    ]
+  },
+  {
+    "file": "donor_controls_roman.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "$n$",
+      "Context [interval]",
+      "Subject [interval]"
+    ],
+    "caption_draft": "Exploratory subject and context contrasts for Roman targets use the same subject-swapped recipients and fixed layer window. Context compares unrelated Devanagari versus unrelated same-script donors. Subject compares correct-subject versus unrelated Devanagari donors.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/donor_context_subject.csv"
+    ]
+  },
+  {
+    "file": "donor_controls_urdu.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "$n$",
+      "Context [interval]",
+      "Subject [interval]"
+    ],
+    "caption_draft": "Exploratory subject and context contrasts for Urdu script targets use the same subject-swapped recipients and fixed layer window. Context compares unrelated Devanagari versus unrelated same-script donors. Subject compares correct-subject versus unrelated Devanagari donors.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/donor_context_subject.csv"
+    ]
+  },
+  {
+    "file": "clean_accuracy_roman.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Donor",
+      "$n$",
+      "Before (\\%)",
+      "After (\\%)",
+      "Net pp [interval]"
+    ],
+    "caption_draft": "Clean-recipient Roman accuracy averages over the fixed layer window on all facts, including harm to already-correct answers. Paired fact-bootstrap intervals accompany the net percentage-point change.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/net_accuracy_effect.csv"
+    ]
+  },
+  {
+    "file": "clean_harm_roman.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Donor",
+      "$n$ wrong",
+      "Rescued (\\%) [interval]",
+      "$n$ right",
+      "Harmed (\\%) [interval]"
+    ],
+    "caption_draft": "Clean-recipient benefit and harm have different conditioning sets. Rescue here includes every initially wrong fact; it is distinct from the Devanagari-right conditional-rescue table. Layer-window averages and fact-bootstrap intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/net_accuracy_effect.csv"
+    ]
+  },
+  {
+    "file": "clean_accuracy_urdu.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Donor",
+      "$n$",
+      "Before (\\%)",
+      "After (\\%)",
+      "Net pp [interval]"
+    ],
+    "caption_draft": "Clean-recipient Urdu script accuracy averages over the fixed layer window on all facts, including harm to already-correct answers. Paired fact-bootstrap intervals accompany the net percentage-point change.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/net_accuracy_effect.csv"
+    ]
+  },
+  {
+    "file": "clean_harm_urdu.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Donor",
+      "$n$ wrong",
+      "Rescued (\\%) [interval]",
+      "$n$ right",
+      "Harmed (\\%) [interval]"
+    ],
+    "caption_draft": "Clean-recipient benefit and harm have different conditioning sets. Rescue here includes every initially wrong fact; it is distinct from the Devanagari-right conditional-rescue table. Layer-window averages and fact-bootstrap intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/net_accuracy_effect.csv"
+    ]
+  },
+  {
+    "file": "conditional_rescue_roman.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Donor",
+      "Eligible $n$",
+      "Rescue (\\%) [interval]"
+    ],
+    "caption_draft": "Conditional clean-recipient rescue for Roman targets includes only facts initially wrong in the target and right in Devanagari. Donors are compared on the same eligible facts. Rates are averaged over the fixed layer window.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_rescue.csv"
+    ]
+  },
+  {
+    "file": "conditional_rescue_urdu.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Donor",
+      "Eligible $n$",
+      "Rescue (\\%) [interval]"
+    ],
+    "caption_draft": "Conditional clean-recipient rescue for Urdu script targets includes only facts initially wrong in the target and right in Devanagari. Donors are compared on the same eligible facts. Rates are averaged over the fixed layer window.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_rescue.csv"
+    ]
+  },
+  {
+    "file": "causal_secondary_raw_margin.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Target",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Registered secondary analysis, outside the confirmation rule. Threshold applies to the target-specific clean-minus-corrupt margin. All effects retain within-fact fixed-window averaging.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_secondary.csv"
+    ]
+  },
+  {
+    "file": "causal_secondary_net_recovery.tex",
+    "rows": 10,
+    "columns": [
+      "Model",
+      "Target",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Registered secondary analysis, outside the confirmation rule. Threshold applies to the target-specific clean-minus-corrupt margin. All effects retain within-fact fixed-window averaging.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_secondary.csv"
+    ]
+  },
+  {
+    "file": "causal_secondary_same_minus_unrelated_net.tex",
+    "rows": 30,
+    "columns": [
+      "Model",
+      "Target",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Registered secondary analysis, outside the confirmation rule. Threshold applies to the target-specific clean-minus-corrupt margin. All effects retain within-fact fixed-window averaging.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_secondary.csv"
+    ]
+  },
+  {
+    "file": "causal_secondary_deva_minus_same_net.tex",
+    "rows": 20,
+    "columns": [
+      "Model",
+      "Target",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Registered secondary analysis, outside the confirmation rule. Threshold applies to the target-specific clean-minus-corrupt margin. All effects retain within-fact fixed-window averaging.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_secondary.csv"
+    ]
+  },
+  {
+    "file": "whole_span_deva.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Subset",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Whole-subject-span same-script patching is a descriptive ceiling, not the last-token positive control. Raw-margin effects are relative to the unrelated donor; net recovery rows use the recorded denominator filter.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_whole_span_ceiling.csv"
+    ]
+  },
+  {
+    "file": "whole_span_roman.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Subset",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Whole-subject-span same-script patching is a descriptive ceiling, not the last-token positive control. Raw-margin effects are relative to the unrelated donor; net recovery rows use the recorded denominator filter.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_whole_span_ceiling.csv"
+    ]
+  },
+  {
+    "file": "whole_span_urdu.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Subset",
+      "Threshold",
+      "$n$",
+      "Effect [interval]"
+    ],
+    "caption_draft": "Whole-subject-span same-script patching is a descriptive ceiling, not the last-token positive control. Raw-margin effects are relative to the unrelated donor; net recovery rows use the recorded denominator filter.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_whole_span_ceiling.csv"
+    ]
+  },
+  {
+    "file": "behavior_seven_conditions.tex",
+    "rows": 35,
+    "columns": [
+      "Model",
+      "Source",
+      "Script",
+      "$n$",
+      "Accuracy (\\%)"
+    ],
+    "caption_draft": "All seven original factual-recognition conditions are shown as frozen point estimates. Absolute-accuracy confidence intervals are withheld because preserved analysis passes report different intervals for identical estimates; none was selected silently. The paired rendering improvements and gap-closure intervals are reported separately. English is the shared English condition, not a third source-language register.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_behavior_accuracy.csv"
+    ]
+  },
+  {
+    "file": "rendering_gaps_hi.tex",
+    "rows": 10,
+    "columns": [
+      "Model",
+      "Subset",
+      "$n$",
+      "Residual gap pp [interval]",
+      "Share closed (\\%) [interval]"
+    ],
+    "caption_draft": "Hindi-source recognition gaps use saved paired entity-bootstrap estimates. Residual gap is native minus word-composed accuracy; share closed is (word-composed minus uroman)/(native minus uroman). Absolute-accuracy intervals duplicated across different analysis passes are not shown. Sarvam Urdu ratios are omitted and intervals are not clipped.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/rendering_gap_closure.csv"
+    ]
+  },
+  {
+    "file": "rendering_gaps_ur.tex",
+    "rows": 10,
+    "columns": [
+      "Model",
+      "Subset",
+      "$n$",
+      "Residual gap pp [interval]",
+      "Share closed (\\%) [interval]"
+    ],
+    "caption_draft": "Urdu-source recognition gaps use saved paired entity-bootstrap estimates. Residual gap is native minus word-composed accuracy; share closed is (word-composed minus uroman)/(native minus uroman). Absolute-accuracy intervals duplicated across different analysis passes are not shown. Sarvam Urdu ratios are omitted and intervals are not clipped.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/rendering_gap_closure.csv"
+    ]
+  },
+  {
+    "file": "rendering_paired_improvement.tex",
+    "rows": 20,
+    "columns": [
+      "Model",
+      "Source",
+      "Subset",
+      "$n$",
+      "Gain pp [interval]"
+    ],
+    "caption_draft": "Word-composed Roman versus uroman questions improve recognition on the same facts. These unique paired improvements do not reuse disputed absolute-accuracy intervals. Attested means every question word is covered; questions are machine-composed.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_rendering_comparison.csv"
+    ]
+  },
+  {
+    "file": "quality_slopes.tex",
+    "rows": 10,
+    "columns": [
+      "Model",
+      "Target",
+      "$n$",
+      "Slope [interval]"
+    ],
+    "caption_draft": "Exploratory relation-adjusted donor-gain slopes use Roman word-attestation share and Urdu inter-tool character error rate. Only the designated primary proxies are shown here. Intervals resample facts; proxy quality is not human validation.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/rendering_quality_slopes.csv"
+    ]
+  },
+  {
+    "file": "causal_quality_strata_roman.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Quality stratum",
+      "$n$",
+      "Gain [interval]"
+    ],
+    "caption_draft": "Descriptive Roman strata use full-question word attestation (Roman) or automatic transliteration agreement (Urdu script). The yes-minus-no contrast is a different estimand from either subgroup mean.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_rendering_strata.csv"
+    ]
+  },
+  {
+    "file": "causal_quality_strata_urdu.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Quality stratum",
+      "$n$",
+      "Gain [interval]"
+    ],
+    "caption_draft": "Descriptive Urdu script strata use full-question word attestation (Roman) or automatic transliteration agreement (Urdu script). The yes-minus-no contrast is a different estimand from either subgroup mean.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_rendering_strata.csv"
+    ]
+  },
+  {
+    "file": "donor_strength.tex",
+    "rows": 10,
+    "columns": [
+      "Model",
+      "Target",
+      "$n$",
+      "Unadjusted slope [interval]",
+      "Relation-adjusted [interval]"
+    ],
+    "caption_draft": "Pre-specified descriptive donor-strength regressions on the fresh cohort, outside the confirmatory decision. The response is the Devanagari-minus-same-script raw-margin gain; the predictor is clean Devanagari minus clean target margin. Both unadjusted and relation-adjusted slopes use the saved fact-bootstrap intervals. This is not the later post-hoc rendering-quality regression.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_donor_strength.csv"
+    ]
+  },
+  {
+    "file": "causal_denominator_diagnostics.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Target",
+      "$n_{D>0.5}$",
+      "$n_{D>0.05}$",
+      "$D_{\\min}$",
+      "$D_{\\mathrm{median}}$",
+      "$D_{\\max}$",
+      "$n_{D\\leq0}$"
+    ],
+    "caption_draft": "Clean-minus-corrupt margin D before patching is shown for each model and target. Eligibility counts apply separately to each target in the secondary net-recovery analyses; every primary raw-margin test retains all selected facts. Minimum, median, maximum and nonpositive counts are copied from the saved diagnostic rows, not recomputed. These are denominator differences, not separate clean and corrupt margin estimates.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_denominators.csv"
+    ]
+  },
+  {
+    "file": "reproduction_bars_1.tex",
+    "rows": 20,
+    "columns": [
+      "Language",
+      "Comparison",
+      "Published",
+      "Reproduced [interval]",
+      "Difference"
+    ],
+    "caption_draft": "Published raw-neuron bars and reproduced values for Gemma 2 2B. References were extracted from PDF vector coordinates before reference inference. Diacritics, full language panel, released selector. The failed original ASCII-primary gate is separately disclosed.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/v5_reference_all_languages.csv"
+    ]
+  },
+  {
+    "file": "reproduction_bars_2.tex",
+    "rows": 20,
+    "columns": [
+      "Language",
+      "Comparison",
+      "Published",
+      "Reproduced [interval]",
+      "Difference"
+    ],
+    "caption_draft": "Published raw-neuron bars and reproduced values for Llama 3.2 1B. References were extracted from PDF vector coordinates before reference inference. Diacritics, full language panel, released selector. The failed original ASCII-primary gate is separately disclosed.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/v5_reference_all_languages.csv"
+    ]
+  },
+  {
+    "file": "unit_selection_compact_diacritics.tex",
+    "rows": 24,
+    "columns": [
+      "Model",
+      "Fraction (\\%)",
+      "Language",
+      "Target-only",
+      "Background",
+      "Both"
+    ],
+    "caption_draft": "Full-panel selected-unit overlap across selection fractions; ICU diacritics. Both reference models and the Hindi, Urdu and actual-English controls are shown. Excluded ASCII target-only descendants are dashes. Spanish and copied-English repetitions remain in the complete machine-readable tables; the primary paired tables retain copied-English controls. All contrasts and intervals are saved estimates.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_selection_compact_ascii.tex",
+    "rows": 24,
+    "columns": [
+      "Model",
+      "Fraction (\\%)",
+      "Language",
+      "Target-only",
+      "Background",
+      "Both"
+    ],
+    "caption_draft": "Full-panel selected-unit overlap across selection fractions; ICU ascii. Both reference models and the Hindi, Urdu and actual-English controls are shown. Excluded ASCII target-only descendants are dashes. Spanish and copied-English repetitions remain in the complete machine-readable tables; the primary paired tables retain copied-English controls. All contrasts and intervals are saved estimates.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_panel_compact_diacritics.tex",
+    "rows": 26,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only",
+      "Background",
+      "Both"
+    ],
+    "caption_draft": "Nine-minus-eleven-panel selected-unit overlap across selection fractions; ICU diacritics. Both reference models and the Hindi, Urdu and actual-English controls are shown. Excluded ASCII target-only descendants are dashes. Spanish and copied-English repetitions remain in the complete machine-readable tables; the primary paired tables retain copied-English controls. All contrasts and intervals are saved estimates.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/panel9_minus11.csv"
+    ]
+  },
+  {
+    "file": "unit_panel_compact_ascii.tex",
+    "rows": 26,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only",
+      "Background",
+      "Both"
+    ],
+    "caption_draft": "Nine-minus-eleven-panel selected-unit overlap across selection fractions; ICU ascii. Both reference models and the Hindi, Urdu and actual-English controls are shown. Excluded ASCII target-only descendants are dashes. Spanish and copied-English repetitions remain in the complete machine-readable tables; the primary paired tables retain copied-English controls. All contrasts and intervals are saved estimates.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/panel9_minus11.csv"
+    ]
+  },
+  {
+    "file": "four_row_comparison.tex",
+    "rows": 16,
+    "columns": [
+      "Model",
+      "Source",
+      "Row",
+      "Overlap [interval]"
+    ],
+    "caption_draft": "Rows are published reference; released code on FLORES+; released code on Dakshina human Roman; adapted selector on the same Dakshina counts. The two matched selectors agree. Published vector-digitized points have no bootstrap interval.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/four_row_comparison.csv"
+    ]
+  },
+  {
+    "file": "romanizers_1.tex",
+    "rows": 8,
+    "columns": [
+      "Source",
+      "Roman version",
+      "Target-only [interval]",
+      "Both-changed [interval]"
+    ],
+    "caption_draft": "Matched native Dakshina sentences under alternative Roman renderings for Gemma 2 2B. Saved sentence-bootstrap intervals refit the selector. Human Roman is upstream sentence-level attestation, not newly written questions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/romanizer_comparison.csv"
+    ]
+  },
+  {
+    "file": "romanizers_2.tex",
+    "rows": 8,
+    "columns": [
+      "Source",
+      "Roman version",
+      "Target-only [interval]",
+      "Both-changed [interval]"
+    ],
+    "caption_draft": "Matched native Dakshina sentences under alternative Roman renderings for Llama 3.2 1B. Saved sentence-bootstrap intervals refit the selector. Human Roman is upstream sentence-level attestation, not newly written questions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/romanizer_comparison.csv"
+    ]
+  },
+  {
+    "file": "unit_bridge_1.tex",
+    "rows": 12,
+    "columns": [
+      "Source",
+      "Contrast",
+      "Difference [interval]"
+    ],
+    "caption_draft": "Saved paired both-changed pipeline contrasts for Gemma 2 2B. Human-versus-ICU intervals apply to both-changed, not target-only. Ordered bridge steps are not independent causal effects.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/row2_to4_bridge.csv"
+    ]
+  },
+  {
+    "file": "unit_bridge_2.tex",
+    "rows": 12,
+    "columns": [
+      "Source",
+      "Contrast",
+      "Difference [interval]"
+    ],
+    "caption_draft": "Saved paired both-changed pipeline contrasts for Llama 3.2 1B. Human-versus-ICU intervals apply to both-changed, not target-only. Ordered bridge steps are not independent causal effects.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/row2_to4_bridge.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_01.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Gemma 2 2B; romanizer=ascii; panel=11; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_02.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Gemma 2 2B; romanizer=ascii; panel=9; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_03.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Gemma 2 2B; romanizer=diacritics; panel=11; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_04.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Gemma 2 2B; romanizer=diacritics; panel=9; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_05.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Llama 3.2 1B; romanizer=ascii; panel=11; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_06.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Llama 3.2 1B; romanizer=ascii; panel=9; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_07.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Llama 3.2 1B; romanizer=diacritics; panel=11; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_factorial_sensitivity_08.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Selected-unit overlap; model=Llama 3.2 1B; romanizer=diacritics; panel=9; control=actual and strict copied English. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_01.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=ascii; panel=11; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_02.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=ascii; panel=11; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_03.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=ascii; panel=9; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_04.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=ascii; panel=9; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_05.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=diacritics; panel=11; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_06.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=diacritics; panel=11; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_07.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=diacritics; panel=9; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_08.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Gemma 2 2B; romanizer=diacritics; panel=9; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_09.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=ascii; panel=11; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_10.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=ascii; panel=11; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_11.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=ascii; panel=9; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_12.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=ascii; panel=9; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_13.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=diacritics; panel=11; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_14.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=diacritics; panel=11; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_15.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=diacritics; panel=9; control=actual_icu. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "unit_paired_sensitivity_16.tex",
+    "rows": 8,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired differences from English; model=Llama 3.2 1B; romanizer=diacritics; panel=9; control=strict_copied_english. Excluded ASCII cells are shown as dashes; strict copied-English controls are preserved. Intervals use saved sentence-bootstrap selector refits.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_all_settings.csv"
+    ]
+  },
+  {
+    "file": "factorial_primary.tex",
+    "rows": 8,
+    "columns": [
+      "Model",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "The full-panel diacritics factorial separates target and background changes. Main rows use actual ICU English, whose text is unchanged in this condition. Strict copied-English and all permitted selection/panel sensitivities are separate.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_primary.csv"
+    ]
+  },
+  {
+    "file": "factorial_primary_paired_1.tex",
+    "rows": 4,
+    "columns": [
+      "Language",
+      "English control",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired language-minus-English differences for Gemma 2 2B, full-panel ICU diacritics and the primary selection fraction. Intervals preserve joint sentence resampling.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_primary.csv"
+    ]
+  },
+  {
+    "file": "factorial_primary_paired_2.tex",
+    "rows": 4,
+    "columns": [
+      "Language",
+      "English control",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Paired language-minus-English differences for Llama 3.2 1B, full-panel ICU diacritics and the primary selection fraction. Intervals preserve joint sentence resampling.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/factorial_minus_english_primary.csv"
+    ]
+  },
+  {
+    "file": "unit_panel_difference_1.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Saved nine-minus-eleven-panel differences; model=Gemma 2 2B; romanizer=ascii. Excluded actual-English ASCII descendants are dashes. Strict copied controls remain separate.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/panel9_minus11.csv"
+    ]
+  },
+  {
+    "file": "unit_panel_difference_2.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Saved nine-minus-eleven-panel differences; model=Gemma 2 2B; romanizer=diacritics. Excluded actual-English ASCII descendants are dashes. Strict copied controls remain separate.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/panel9_minus11.csv"
+    ]
+  },
+  {
+    "file": "unit_panel_difference_3.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Saved nine-minus-eleven-panel differences; model=Llama 3.2 1B; romanizer=ascii. Excluded actual-English ASCII descendants are dashes. Strict copied controls remain separate.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/panel9_minus11.csv"
+    ]
+  },
+  {
+    "file": "unit_panel_difference_4.tex",
+    "rows": 20,
+    "columns": [
+      "Fraction (\\%)",
+      "Language",
+      "Target-only [interval]",
+      "Background [interval]",
+      "Both [interval]"
+    ],
+    "caption_draft": "Saved nine-minus-eleven-panel differences; model=Llama 3.2 1B; romanizer=diacritics. Excluded actual-English ASCII descendants are dashes. Strict copied controls remain separate.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/panel9_minus11.csv"
+    ]
+  },
+  {
+    "file": "retrieval_grid_1.tex",
+    "rows": 6,
+    "columns": [
+      "Source",
+      "Script pair",
+      "Raw layer",
+      "Raw R@1 (\\%)",
+      "Corr. layer",
+      "Corr. R@1 (\\%)"
+    ],
+    "caption_draft": "Full three-pair symmetric retrieval grid for Qwen3. Raw and corrected retrieval each use their own calibration-selected layer; they are not compared at a common fixed layer in this grid. This differs from the shared-intact-layer surface-control comparison. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_geometry_selected.csv"
+    ]
+  },
+  {
+    "file": "retrieval_grid_2.tex",
+    "rows": 6,
+    "columns": [
+      "Source",
+      "Script pair",
+      "Raw layer",
+      "Raw R@1 (\\%)",
+      "Corr. layer",
+      "Corr. R@1 (\\%)"
+    ],
+    "caption_draft": "Full three-pair symmetric retrieval grid for Qwen3 Base. Raw and corrected retrieval each use their own calibration-selected layer; they are not compared at a common fixed layer in this grid. This differs from the shared-intact-layer surface-control comparison. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_geometry_selected.csv"
+    ]
+  },
+  {
+    "file": "retrieval_grid_3.tex",
+    "rows": 6,
+    "columns": [
+      "Source",
+      "Script pair",
+      "Raw layer",
+      "Raw R@1 (\\%)",
+      "Corr. layer",
+      "Corr. R@1 (\\%)"
+    ],
+    "caption_draft": "Full three-pair symmetric retrieval grid for Llama 3.1. Raw and corrected retrieval each use their own calibration-selected layer; they are not compared at a common fixed layer in this grid. This differs from the shared-intact-layer surface-control comparison. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_geometry_selected.csv"
+    ]
+  },
+  {
+    "file": "retrieval_grid_4.tex",
+    "rows": 6,
+    "columns": [
+      "Source",
+      "Script pair",
+      "Raw layer",
+      "Raw R@1 (\\%)",
+      "Corr. layer",
+      "Corr. R@1 (\\%)"
+    ],
+    "caption_draft": "Full three-pair symmetric retrieval grid for Gemma 2. Raw and corrected retrieval each use their own calibration-selected layer; they are not compared at a common fixed layer in this grid. This differs from the shared-intact-layer surface-control comparison. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_geometry_selected.csv"
+    ]
+  },
+  {
+    "file": "retrieval_grid_5.tex",
+    "rows": 6,
+    "columns": [
+      "Source",
+      "Script pair",
+      "Raw layer",
+      "Raw R@1 (\\%)",
+      "Corr. layer",
+      "Corr. R@1 (\\%)"
+    ],
+    "caption_draft": "Full three-pair symmetric retrieval grid for Sarvam 1. Raw and corrected retrieval each use their own calibration-selected layer; they are not compared at a common fixed layer in this grid. This differs from the shared-intact-layer surface-control comparison. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retained_v3_geometry_selected.csv"
+    ]
+  },
+  {
+    "file": "retrieval_controls_1.tex",
+    "rows": 30,
+    "columns": [
+      "Source",
+      "Transform",
+      "Condition",
+      "Layer",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Surface controls for Qwen3 use symmetric recall and a shared intact-corrected-calibration layer, except input embeddings. Corrected refits calibration means and masks within each perturbation; intact-fitted transfers the original correction. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "retrieval_controls_2.tex",
+    "rows": 30,
+    "columns": [
+      "Source",
+      "Transform",
+      "Condition",
+      "Layer",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Surface controls for Qwen3 Base use symmetric recall and a shared intact-corrected-calibration layer, except input embeddings. Corrected refits calibration means and masks within each perturbation; intact-fitted transfers the original correction. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "retrieval_controls_3.tex",
+    "rows": 30,
+    "columns": [
+      "Source",
+      "Transform",
+      "Condition",
+      "Layer",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Surface controls for Llama 3.1 use symmetric recall and a shared intact-corrected-calibration layer, except input embeddings. Corrected refits calibration means and masks within each perturbation; intact-fitted transfers the original correction. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "retrieval_controls_4.tex",
+    "rows": 30,
+    "columns": [
+      "Source",
+      "Transform",
+      "Condition",
+      "Layer",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Surface controls for Gemma 2 use symmetric recall and a shared intact-corrected-calibration layer, except input embeddings. Corrected refits calibration means and masks within each perturbation; intact-fitted transfers the original correction. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "retrieval_controls_5.tex",
+    "rows": 30,
+    "columns": [
+      "Source",
+      "Transform",
+      "Condition",
+      "Layer",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Surface controls for Sarvam 1 use symmetric recall and a shared intact-corrected-calibration layer, except input embeddings. Corrected refits calibration means and masks within each perturbation; intact-fitted transfers the original correction. Saved article-cluster intervals are retained.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "retrieval_transfer_compact_1.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Source",
+      "Condition",
+      "Condition-fitted",
+      "Intact-fitted"
+    ],
+    "caption_draft": "Hindi symmetric recall at rank one, in percent, compares correction fitted to each perturbation's calibration inputs with the intact calibration correction transferred unchanged. Both use the same layer selected once on intact corrected calibration retrieval. Brackets contain the saved article-bootstrap intervals; these are separate intervals for each estimate, not a paired difference test.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "retrieval_transfer_compact_2.tex",
+    "rows": 15,
+    "columns": [
+      "Model",
+      "Source",
+      "Condition",
+      "Condition-fitted",
+      "Intact-fitted"
+    ],
+    "caption_draft": "Urdu symmetric recall at rank one, in percent, compares correction fitted to each perturbation's calibration inputs with the intact calibration correction transferred unchanged. Both use the same layer selected once on intact corrected calibration retrieval. Brackets contain the saved article-bootstrap intervals; these are separate intervals for each estimate, not a paired difference test.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/retrieval_strong_controls.csv"
+    ]
+  },
+  {
+    "file": "paraphrase_retrieval_hi.tex",
+    "rows": 30,
+    "columns": [
+      "Model",
+      "Transform",
+      "Condition",
+      "Layer",
+      "$n$",
+      "Pool",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Hindi generated and automatically filtered paraphrases. Both changes means a native-script paraphrase query retrieving its Roman original from the candidate pool; script-only and rewording-only controls are retained. Raw and corrected retrieval both use the layer selected by symmetric recall on intact corrected calibration data, shown explicitly. These raw scores therefore differ from the transform-specific layer comparison in the lower-overlap table. No human validation was performed.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/cross_script_paraphrase_retrieval.csv"
+    ]
+  },
+  {
+    "file": "paraphrase_retrieval_ur.tex",
+    "rows": 30,
+    "columns": [
+      "Model",
+      "Transform",
+      "Condition",
+      "Layer",
+      "$n$",
+      "Pool",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Urdu generated and automatically filtered paraphrases. Both changes means a native-script paraphrase query retrieving its Roman original from the candidate pool; script-only and rewording-only controls are retained. Raw and corrected retrieval both use the layer selected by symmetric recall on intact corrected calibration data, shown explicitly. These raw scores therefore differ from the transform-specific layer comparison in the lower-overlap table. No human validation was performed.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/cross_script_paraphrase_retrieval.csv"
+    ]
+  },
+  {
+    "file": "paraphrase_lower_overlap_hi.tex",
+    "rows": 20,
+    "columns": [
+      "Model",
+      "Transform",
+      "Layer",
+      "Subset",
+      "$n$",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Hindi native-script paraphrase queries retrieve their Roman originals, comparing the lower-overlap half with all accepted generated paraphrases. Each transform uses its own layer selected by symmetric recall on intact calibration data; that layer is held fixed across the two subsets. This differs from the common corrected-calibration layer used for raw and corrected scores in the preceding paraphrase table. Saved candidate pools are preserved. Lower overlap is relative to this generated set, not a claim of little lexical overlap.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/low_overlap_paraphrase_retrieval.csv"
+    ]
+  },
+  {
+    "file": "paraphrase_lower_overlap_ur.tex",
+    "rows": 20,
+    "columns": [
+      "Model",
+      "Transform",
+      "Layer",
+      "Subset",
+      "$n$",
+      "R@1 (\\%) [interval]"
+    ],
+    "caption_draft": "Urdu native-script paraphrase queries retrieve their Roman originals, comparing the lower-overlap half with all accepted generated paraphrases. Each transform uses its own layer selected by symmetric recall on intact calibration data; that layer is held fixed across the two subsets. This differs from the common corrected-calibration layer used for raw and corrected scores in the preceding paraphrase table. Saved candidate pools are preserved. Lower overlap is relative to this generated set, not a claim of little lexical overlap.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/low_overlap_paraphrase_retrieval.csv"
+    ]
+  },
+  {
+    "file": "paraphrase_word_overlap.tex",
+    "rows": 2,
+    "columns": [
+      "Source",
+      "$n$",
+      "Lower-half $n$",
+      "Minimum",
+      "Q1",
+      "Median",
+      "Q3",
+      "Maximum"
+    ],
+    "caption_draft": "Generated paraphrases retain substantial word overlap. These are saved multiset-Dice distribution summaries; the lower half is selected within source with fixed tie breaking.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/paraphrase_overlap_distribution.csv"
+    ]
+  },
+  {
+    "file": "prediction_original_all_agreement.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=original_all, outcome=agreement. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_original_all_joint_correct.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=original_all, outcome=joint_correct. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_original_attested_agreement.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=original_attested, outcome=agreement. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_original_attested_joint_correct.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=original_attested, outcome=joint_correct. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_word_composed_all_agreement.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=word_composed_all, outcome=agreement. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_word_composed_all_joint_correct.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=word_composed_all, outcome=joint_correct. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_word_composed_attested_agreement.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=word_composed_attested, outcome=agreement. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "prediction_word_composed_attested_joint_correct.tex",
+    "rows": 25,
+    "columns": [
+      "Model",
+      "Features",
+      "AUC [interval]",
+      "$\\Delta$ AUC [interval]",
+      "$\\Delta$ nats [interval]"
+    ],
+    "caption_draft": "Dataset=word_composed_attested, outcome=joint_correct. B is surface baseline; N adds native confidence; N+raw and N+corr. add all-layer mean-pooled cosine features; Both uses surface plus both-side confidence. N-minus-B is the native-confidence increment; all cosine/Both increments are relative to N. Negative nats indicates improvement. Saved entity-bootstrap intervals are conditional on fitted out-of-fold predictions.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/native_confidence_prediction.csv"
+    ]
+  },
+  {
+    "file": "compact_primary.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Control [interval]",
+      "Roman gain [interval]",
+      "Urdu gain [interval]",
+      "Urdu Holm $p$"
+    ],
+    "caption_draft": "All controls and Roman hypotheses pass; Urdu Llama is not confirmed.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/causal_primary_with_ceiling.csv"
+    ]
+  },
+  {
+    "file": "compact_accuracy.tex",
+    "rows": 12,
+    "columns": [
+      "Model / target",
+      "Before",
+      "After",
+      "Net pp [interval]",
+      "Rescue \\% [interval]",
+      "$n$"
+    ],
+    "caption_draft": "Clean-recipient accuracy and conditional Devanagari-right rescue, all fixed-window averages.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/causal_rescue.csv",
+      "reports/revision-v6/tables/net_accuracy_effect.csv"
+    ]
+  },
+  {
+    "file": "compact_donors.tex",
+    "rows": 12,
+    "columns": [
+      "Model / target",
+      "Subject [interval]",
+      "Context [interval]",
+      "Ceiling share \\% [interval]"
+    ],
+    "caption_draft": "Subject/context contrasts and descriptive share of same-script whole-span effect.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/causal_primary_with_ceiling.csv",
+      "reports/revision-v6/tables/donor_context_subject.csv"
+    ]
+  },
+  {
+    "file": "compact_romanizers.tex",
+    "rows": 4,
+    "columns": [
+      "Model / source",
+      "Human [interval]",
+      "ICU diacritics [interval]",
+      "ICU ASCII [interval]"
+    ],
+    "caption_draft": "Target-only selected-unit overlaps on matched Dakshina sentences.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/romanizer_comparison.csv"
+    ]
+  },
+  {
+    "file": "compact_fourrows.tex",
+    "rows": 4,
+    "columns": [
+      "Model / source",
+      "Reported",
+      "FLORES+",
+      "Dakshina",
+      "Adapted"
+    ],
+    "caption_draft": "Published / released reference / released matched / adaptation.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v6/tables/four_row_comparison.csv"
+    ]
+  },
+  {
+    "file": "compact_paraphrases.tex",
+    "rows": 5,
+    "columns": [
+      "Model",
+      "Hindi full",
+      "Hindi lower half",
+      "Urdu full",
+      "Urdu lower half"
+    ],
+    "caption_draft": "Cross-script paraphrase recall@1 with article-bootstrap intervals; percent.",
+    "preferred_font_size_pt": 9,
+    "sources": [
+      "reports/revision-v5/tables/cross_script_paraphrase_retrieval.csv",
+      "reports/revision-v6/tables/low_overlap_paraphrase_retrieval.csv"
+    ]
+  }
+]

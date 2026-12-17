@@ -1,0 +1,5 @@
+model,language,counts_identical,all_bootstrap_probabilities_identical,jaccard,lower,upper
+google--gemma-2-2b,English,True,True,0.1375,0.12476563056961573,0.1444506682389937
+google--gemma-2-2b,Spanish,True,True,0.19284603421461896,0.1864406779661017,0.1986193104243986
+meta-llama--Llama-3.2-1B,English,True,True,0.09322033898305085,0.08815967741935483,0.10236853541938287
+meta-llama--Llama-3.2-1B,Spanish,True,True,0.13898305084745763,0.13730538576865411,0.14798937534949508

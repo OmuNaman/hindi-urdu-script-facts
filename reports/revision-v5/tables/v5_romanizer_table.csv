@@ -1,0 +1,5 @@
+model,condition,status
+Gemma 2 2B,Dakshina ICU ASCII versus human Roman,Not run: pre-registered stop rule
+Gemma 2 2B,Dakshina ICU diacritics versus human Roman,Not run: pre-registered stop rule
+Llama 3.2 1B,Dakshina ICU ASCII versus human Roman,Not run: pre-registered stop rule
+Llama 3.2 1B,Dakshina ICU diacritics versus human Roman,Not run: pre-registered stop rule

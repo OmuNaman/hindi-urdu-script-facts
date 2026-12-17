@@ -1,0 +1,1416 @@
+{
+  "prereg_commit": "241feced6caab640da04c3dd8d8ca74e92433425",
+  "config": {
+    "selection_seed": 20261002,
+    "bootstrap_seed": 20261003,
+    "bootstrap_resamples": 2000,
+    "alpha": 0.05,
+    "relative_depth": "zero_based_layer_index / (number_of_layers - 1)",
+    "window": [
+      0.1,
+      0.35
+    ],
+    "n_facts": 250,
+    "per_relation": 25,
+    "relations": [
+      "P36",
+      "P19",
+      "P20",
+      "P17",
+      "P27",
+      "P30",
+      "P37",
+      "P103",
+      "P140",
+      "P159"
+    ],
+    "minimum_confirmed_models": 4,
+    "secondary_denominator_thresholds": [
+      0.5,
+      0.05
+    ],
+    "unit_bootstrap_seed": 20261004,
+    "unit_bootstrap_resamples": 50
+  },
+  "n_facts": 250,
+  "relations": [
+    {
+      "relation": "P36",
+      "eligible_single_valued_join": 317,
+      "after_overlap_exclusions": 228,
+      "usable": 228,
+      "selected": 29,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P19",
+      "eligible_single_valued_join": 29,
+      "after_overlap_exclusions": 4,
+      "usable": 4,
+      "selected": 4,
+      "initial_quota_shortfall": 21
+    },
+    {
+      "relation": "P20",
+      "eligible_single_valued_join": 65,
+      "after_overlap_exclusions": 25,
+      "usable": 25,
+      "selected": 25,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P17",
+      "eligible_single_valued_join": 134,
+      "after_overlap_exclusions": 59,
+      "usable": 59,
+      "selected": 29,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P27",
+      "eligible_single_valued_join": 79,
+      "after_overlap_exclusions": 29,
+      "usable": 29,
+      "selected": 29,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P30",
+      "eligible_single_valued_join": 243,
+      "after_overlap_exclusions": 155,
+      "usable": 155,
+      "selected": 29,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P37",
+      "eligible_single_valued_join": 340,
+      "after_overlap_exclusions": 248,
+      "usable": 248,
+      "selected": 29,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P103",
+      "eligible_single_valued_join": 112,
+      "after_overlap_exclusions": 41,
+      "usable": 41,
+      "selected": 29,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P140",
+      "eligible_single_valued_join": 222,
+      "after_overlap_exclusions": 141,
+      "usable": 141,
+      "selected": 28,
+      "initial_quota_shortfall": 0
+    },
+    {
+      "relation": "P159",
+      "eligible_single_valued_join": 63,
+      "after_overlap_exclusions": 19,
+      "usable": 19,
+      "selected": 19,
+      "initial_quota_shortfall": 6
+    }
+  ],
+  "multivalued_subjects_excluded": {
+    "P36": 8,
+    "P19": 0,
+    "P20": 0,
+    "P17": 1,
+    "P27": 0,
+    "P30": 2,
+    "P37": 143,
+    "P103": 1,
+    "P140": 6,
+    "P159": 2
+  },
+  "target_subject_overlap_exploratory": 0,
+  "target_subject_overlap_older461": 5,
+  "fact_triple_overlap_previous": 0,
+  "selected": [
+    {
+      "relation": "P36",
+      "subject": "Q142",
+      "object": "Q90"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q80702",
+      "object": "Q2807"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q1951",
+      "object": "Q2096"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q4948",
+      "object": "Q641"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q34",
+      "object": "Q1754"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q184",
+      "object": "Q2280"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q222",
+      "object": "Q19689"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q1185",
+      "object": "Q1355"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q842931",
+      "object": "Q1354"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q389688",
+      "object": "Q5684"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q726917",
+      "object": "Q37100"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q27306",
+      "object": "Q64"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q12717",
+      "object": "Q6602"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q173822",
+      "object": "Q140147"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q30805",
+      "object": "Q85"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q214094",
+      "object": "Q3766"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q2131",
+      "object": "Q2887"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q1191",
+      "object": "Q1156"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q15121",
+      "object": "Q490"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q657004",
+      "object": "Q79990"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q17167",
+      "object": "Q220"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q173",
+      "object": "Q29364"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q854",
+      "object": "Q35381"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q759",
+      "object": "Q28249"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q713750",
+      "object": "Q586"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q23115",
+      "object": "Q192240"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q240",
+      "object": "Q239"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q238445",
+      "object": "Q8810"
+    },
+    {
+      "relation": "P36",
+      "subject": "Q9337",
+      "object": "Q239"
+    },
+    {
+      "relation": "P19",
+      "subject": "Q6122147",
+      "object": "Q1165"
+    },
+    {
+      "relation": "P19",
+      "subject": "Q312712",
+      "object": "Q84"
+    },
+    {
+      "relation": "P19",
+      "subject": "Q2076898",
+      "object": "Q84"
+    },
+    {
+      "relation": "P19",
+      "subject": "Q2121062",
+      "object": "Q172"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q310129",
+      "object": "Q8652"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q455625",
+      "object": "Q1754"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q83233",
+      "object": "Q90"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q41640",
+      "object": "Q16869"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q4794148",
+      "object": "Q1352"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q36620",
+      "object": "Q1085"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q290572",
+      "object": "Q1352"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q455438",
+      "object": "Q84"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q529276",
+      "object": "Q1297"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q233265",
+      "object": "Q641"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q82409",
+      "object": "Q84"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q11758",
+      "object": "Q270"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q45661",
+      "object": "Q90"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q29179",
+      "object": "Q2807"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q18425",
+      "object": "Q90"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q1346713",
+      "object": "Q10086"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q21209",
+      "object": "Q64"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q313776",
+      "object": "Q29364"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q29297",
+      "object": "Q64"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q1452713",
+      "object": "Q1345"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q46830",
+      "object": "Q84"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q128967",
+      "object": "Q160642"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q470140",
+      "object": "Q23436"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q1373408",
+      "object": "Q1156"
+    },
+    {
+      "relation": "P20",
+      "subject": "Q184535",
+      "object": "Q1754"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q235727",
+      "object": "Q262"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q1288",
+      "object": "Q40"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q171382",
+      "object": "Q889"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q3505860",
+      "object": "Q842"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q2973",
+      "object": "Q183"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q7163363",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q43269",
+      "object": "Q717"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q858304",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q191771",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q2561180",
+      "object": "Q783"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q646290",
+      "object": "Q252"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q2737438",
+      "object": "Q1036"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q28911",
+      "object": "Q33"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q1357107",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q7130687",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q232734",
+      "object": "Q43"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q3348933",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q5575508",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q131694",
+      "object": "Q805"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q3376",
+      "object": "Q38"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q2775236",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q310786",
+      "object": "Q846"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q1368483",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q15090",
+      "object": "Q29"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q924257",
+      "object": "Q837"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q7929306",
+      "object": "Q668"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q208270",
+      "object": "Q843"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q861255",
+      "object": "Q17"
+    },
+    {
+      "relation": "P17",
+      "subject": "Q876032",
+      "object": "Q17"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q179266",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q6323816",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q30755",
+      "object": "Q142"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q779006",
+      "object": "Q222"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q6485256",
+      "object": "Q794"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q7238452",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q3366099",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q2267636",
+      "object": "Q837"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q468374",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q501356",
+      "object": "Q424"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q4913680",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q3519776",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q3346285",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q3143159",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q58586",
+      "object": "Q183"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q6354410",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q7237579",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q7631751",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q2721919",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q2607426",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q7668481",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q6963169",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q3633440",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q5678746",
+      "object": "Q843"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q699336",
+      "object": "Q79"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q3527789",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q5712227",
+      "object": "Q668"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q162306",
+      "object": "Q837"
+    },
+    {
+      "relation": "P27",
+      "subject": "Q7436908",
+      "object": "Q408"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q70",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q23661",
+      "object": "Q538"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q25",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q145",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q16645",
+      "object": "Q538"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q214",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q1550766",
+      "object": "Q51"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q27293",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q157137",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q128102",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q15242351",
+      "object": "Q51"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q6111656",
+      "object": "Q51"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q3392",
+      "object": "Q15"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q1757",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q863",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q82019",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q141648",
+      "object": "Q51"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q881",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q191",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q5413",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q1193",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q695",
+      "object": "Q538"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q1483337",
+      "object": "Q48"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q28513",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q141915",
+      "object": "Q15"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q12536",
+      "object": "Q15"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q200223",
+      "object": "Q51"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q31747",
+      "object": "Q46"
+    },
+    {
+      "relation": "P30",
+      "subject": "Q821911",
+      "object": "Q15"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q47048",
+      "object": "Q1412"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q219",
+      "object": "Q7918"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q165783",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q189",
+      "object": "Q294"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q804",
+      "object": "Q1321"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q9337",
+      "object": "Q7411"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1212",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q734",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1214",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q786",
+      "object": "Q1321"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q834",
+      "object": "Q150"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q6809",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q16641",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q5466",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q22",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q854",
+      "object": "Q5885"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q837",
+      "object": "Q33823"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q657",
+      "object": "Q150"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q9885",
+      "object": "Q5885"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1044",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q37024",
+      "object": "Q9299"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1020",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q2184",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1341",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1415",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1437",
+      "object": "Q1568"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q1948",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q610669",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P37",
+      "subject": "Q5267",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q4802166",
+      "object": "Q8097"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q23333",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q3764382",
+      "object": "Q8097"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q1530559",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q49496",
+      "object": "Q150"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q383541",
+      "object": "Q9027"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q425373",
+      "object": "Q150"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q234458",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q203591",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q7288658",
+      "object": "Q8097"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q2050534",
+      "object": "Q36236"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q39803",
+      "object": "Q1321"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q138765",
+      "object": "Q5885"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q7232984",
+      "object": "Q8097"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q44980",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q3519797",
+      "object": "Q5885"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q6150953",
+      "object": "Q8097"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q47163",
+      "object": "Q397"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q151983",
+      "object": "Q150"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q277422",
+      "object": "Q36236"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q441272",
+      "object": "Q150"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q12997551",
+      "object": "Q9610"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q7282980",
+      "object": "Q8097"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q296313",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q132537",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q10125",
+      "object": "Q1860"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q1134840",
+      "object": "Q36236"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q93284",
+      "object": "Q7737"
+    },
+    {
+      "relation": "P103",
+      "subject": "Q6480418",
+      "object": "Q36236"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q168705",
+      "object": "Q47740"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q234898",
+      "object": "Q9089"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q6734521",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q2733487",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q180123",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q466581",
+      "object": "Q9089"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q3595379",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q171349",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q44003",
+      "object": "Q9268"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q746990",
+      "object": "Q9089"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q182914",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q263791",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q491106",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q34627",
+      "object": "Q9268"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q272588",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q28428",
+      "object": "Q748"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q312976",
+      "object": "Q10090"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q141317",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q1479952",
+      "object": "Q9089"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q57336",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q34105",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q2478124",
+      "object": "Q9089"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q7331",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q188711",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q741545",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q369957",
+      "object": "Q432"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q2429461",
+      "object": "Q9089"
+    },
+    {
+      "relation": "P140",
+      "subject": "Q171195",
+      "object": "Q748"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q244317",
+      "object": "Q1953"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q483020",
+      "object": "Q90"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q131479",
+      "object": "Q220"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q1655008",
+      "object": "Q1348"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q27436",
+      "object": "Q12439"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q5513791",
+      "object": "Q1355"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q777721",
+      "object": "Q649"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q2894596",
+      "object": "Q340"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q3519752",
+      "object": "Q1352"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q124976",
+      "object": "Q1348"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q7229724",
+      "object": "Q1156"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q13227919",
+      "object": "Q1156"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q1692707",
+      "object": "Q84"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q17082888",
+      "object": "Q1355"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q426992",
+      "object": "Q84"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q696376",
+      "object": "Q490"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q392110",
+      "object": "Q90"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q830594",
+      "object": "Q84"
+    },
+    {
+      "relation": "P159",
+      "subject": "Q3085094",
+      "object": "Q1348"
+    }
+  ],
+  "source_sha256": {
+    "data\\raw\\mlama\\hi\\P36.jsonl": "16863adfc06a63210fe68486f77f58aa4a20226efbe001e7387cbc9e6eb3ad5b",
+    "data\\raw\\mlama\\en\\P36.jsonl": "ba16638ca4df437c3da3d07782828e93295a2beae267d7dea45f3334a1a93540",
+    "data\\raw\\mlama\\hi\\P19.jsonl": "0efad981f50ace4b1855e922b502be41870b66fe5d2dc62978633f1f6bc87698",
+    "data\\raw\\mlama\\en\\P19.jsonl": "ecefda81dd7e1c64e03bc19b9be248728d94989a8d6a2ba49d69f77811893dd8",
+    "data\\raw\\mlama\\hi\\P20.jsonl": "1f647b407e55c5d4e58334b435a7b5b95fa82479b0cb648544d1111083c7ce7c",
+    "data\\raw\\mlama\\en\\P20.jsonl": "b198c5815a7453c40b70e9a0dc95dc6988840588b731f87a7e08270781b1ea78",
+    "data\\raw\\mlama\\hi\\P17.jsonl": "9d1aeb776a6a67abad63ddde5821c1bed2f483df54b6d52c27b53c171051ebf7",
+    "data\\raw\\mlama\\en\\P17.jsonl": "6fbdd8f8ff13e836f75be7788fccd95cebf9cc8e76d2ca2415fa874ab3496745",
+    "data\\raw\\mlama\\hi\\P27.jsonl": "369dc2f184846023776a86a65833b120d62f646dd24d24649871d2cf0b8c060d",
+    "data\\raw\\mlama\\en\\P27.jsonl": "2a3245da6b9e5f8005bb89a8474dbaa83c04d4c36221411c53111723a87332d5",
+    "data\\raw\\mlama\\hi\\P30.jsonl": "b8adc58a9d0c60591c85471b3d015abbfee1ab90bb92f26da42e1737a1f452a8",
+    "data\\raw\\mlama\\en\\P30.jsonl": "b6d672afecb9b6e348375a2ead5479c6e79b83e474683dba177af4b533b6f3a8",
+    "data\\raw\\mlama\\hi\\P37.jsonl": "fed355a0dcd42f04c88ae584ec10ed145611697545b9787614a24a6be147edd5",
+    "data\\raw\\mlama\\en\\P37.jsonl": "2965e1fd3ae0742e24d1c2e281e6e370b3b13e6cfd49e9c9ed6f57328f3778d7",
+    "data\\raw\\mlama\\hi\\P103.jsonl": "a6c8e4c7719befaceb8336b443fe378ff92f9b374d2128ff4840e225daecc85a",
+    "data\\raw\\mlama\\en\\P103.jsonl": "a6eea10a3d99040ac67bd58970628a234333a18053a4d8257a6eff1307598067",
+    "data\\raw\\mlama\\hi\\P140.jsonl": "d922be228abc1659ba9bbe808fa2af0cc57ce6b228828258ec2d136df603fd16",
+    "data\\raw\\mlama\\en\\P140.jsonl": "001fef7a7fae932cf4d261a5f156f0eeb3c256db873e2074d72ebfea640a865a",
+    "data\\raw\\mlama\\hi\\P159.jsonl": "c1df7e3b0d7b5452beca760c4897713ce85616dda1afbacca45fe3164d3cf13c",
+    "data\\raw\\mlama\\en\\P159.jsonl": "5a29ea9d751fc1ec7e12fba1acef4360a3cdc477d8190e53517540ba126d5bc5",
+    "data\\raw\\mlama\\hi\\templates.jsonl": "8b0cfa8459e33aa44ebe1058dc84f2e01707b624adfd86fb6cb8597143b5d961"
+  },
+  "cohort_sha256": "4eb5309700ebf6907eb2491d1fa57d098d21551c4fa3fa4f2b37b43f06ff1c5c",
+  "preserved_sha256": {
+    "outputs/same-words-three-scripts-revision-v3.zip": "d40995c57ccf7314487ec1dffba884d3c4f5f7563fac7189c6050713f05d2797",
+    "outputs/revision-v3/research_report.pdf": "f0b8ee27fa566e555120ab98c7fbb9b4352e29934a749c7158145c484c672b54",
+    "outputs/revision-v3/paper_draft.pdf": "1bc59e9a2e9f6523063abdcb1f1aab51801513cbcd09092e2512d9c866065abe",
+    "outputs/revision-v2/tables/subject_positive_controls.csv": "119dee847158f8ffa0355d949f94f120335e341621e6e5b7c3ccec6b4733550b"
+  },
+  "fully_attested_questions": 82
+}

@@ -1,0 +1,12 @@
+model,condition,attempt,status,function_seconds,reused_complete_languages
+google/gemma-2-2b,ascii,primary,cancelled after sibling worker-reuse failure,1213.7583627700806,0
+google/gemma-2-2b,diacritics,primary,cancelled after sibling worker-reuse failure,1212.2995495796204,0
+google/gemma-2-2b,native,primary,cancelled after sibling worker-reuse failure,1210.9936900138855,0
+google/gemma-2-2b,ascii,recovery1,completed,1809.6124386787415,5
+google/gemma-2-2b,diacritics,recovery1,completed,1357.8848474025726,6
+google/gemma-2-2b,native,recovery1,completed,1373.0458679199219,6
+meta-llama/Llama-3.2-1B,ascii,primary,completed,1073.1020605564117,0
+meta-llama/Llama-3.2-1B,native,primary,cancelled after sibling worker-reuse failure,1212.7906324863434,0
+meta-llama/Llama-3.2-1B,diacritics,recovery1,completed,1421.6993687152863,0
+meta-llama/Llama-3.2-1B,native,recovery1,completed,578.7407174110413,9
+meta-llama/Llama-3.2-1B,diacritics,primary,failed before inference: fixed temporary directory already existed,,0

@@ -1,0 +1,16 @@
+model,target_script,middle_max_recovery,middle_max_layer,positive_control_pass,n_eligible,n_facts,gate_rule
+google--gemma-2-9b,deva,0.20890299866620704,14,False,234,250,same-script mean normalized recovery >=0.5 in middle third
+google--gemma-2-9b,roman,0.1291808089824022,14,False,207,250,same-script mean normalized recovery >=0.5 in middle third
+google--gemma-2-9b,urdu,0.22418663344737294,14,False,213,250,same-script mean normalized recovery >=0.5 in middle third
+meta-llama--Llama-3.1-8B,deva,0.09317471015873753,10,False,241,250,same-script mean normalized recovery >=0.5 in middle third
+meta-llama--Llama-3.1-8B,roman,0.031460755645501826,10,False,205,250,same-script mean normalized recovery >=0.5 in middle third
+meta-llama--Llama-3.1-8B,urdu,0.12422788660275855,10,False,219,250,same-script mean normalized recovery >=0.5 in middle third
+Qwen--Qwen3-8B,deva,0.32661344857867,12,False,240,250,same-script mean normalized recovery >=0.5 in middle third
+Qwen--Qwen3-8B,roman,0.3175520441878103,12,False,209,250,same-script mean normalized recovery >=0.5 in middle third
+Qwen--Qwen3-8B,urdu,0.47491451199269924,12,False,225,250,same-script mean normalized recovery >=0.5 in middle third
+Qwen--Qwen3-8B-Base,deva,0.3264658322955272,12,False,239,250,same-script mean normalized recovery >=0.5 in middle third
+Qwen--Qwen3-8B-Base,roman,0.2672810102514737,12,False,203,250,same-script mean normalized recovery >=0.5 in middle third
+Qwen--Qwen3-8B-Base,urdu,0.40234818034541747,12,False,212,250,same-script mean normalized recovery >=0.5 in middle third
+sarvamai--sarvam-1,deva,0.5397572995910094,11,True,242,250,same-script mean normalized recovery >=0.5 in middle third
+sarvamai--sarvam-1,roman,0.2552304705034712,11,False,196,250,same-script mean normalized recovery >=0.5 in middle third
+sarvamai--sarvam-1,urdu,0.21324882538306827,12,False,101,250,same-script mean normalized recovery >=0.5 in middle third

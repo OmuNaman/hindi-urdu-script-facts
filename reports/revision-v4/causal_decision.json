@@ -1,0 +1,9 @@
+{
+  "primary": "confirmed",
+  "roman_confirmed_models": 5,
+  "urdu_confirmed_models": 4,
+  "passing_controls": 5,
+  "model_rule": "4 of 5, including Sarvam",
+  "sensitivity_3_of_4": "confirmed",
+  "prereg_commit": "241feced6caab640da04c3dd8d8ca74e92433425"
+}

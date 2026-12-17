@@ -1,0 +1,5 @@
+language,variant,words,changed,missing_length_bin,unavoidable_unchanged
+hi,deva,14239,14239.0,0.0,0.0
+hi,roman,14256,14255.0,1.0,0.0
+ur,roman,13590,13590.0,0.0,0.0
+ur,urdu,13587,13587.0,0.0,0.0

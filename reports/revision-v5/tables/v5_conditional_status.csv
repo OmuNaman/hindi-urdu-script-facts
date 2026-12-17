@@ -1,0 +1,25 @@
+model,condition,status
+Gemma 2 2B,Dakshina ICU ASCII versus human Roman,Not run: pre-registered stop rule
+Gemma 2 2B,Dakshina ICU diacritics versus human Roman,Not run: pre-registered stop rule
+Gemma 2 2B,11 versus 9 languages,Not run: pre-registered stop rule
+Gemma 2 2B,Activity cutoff >0 versus >0.01,Not run: pre-registered stop rule
+Gemma 2 2B,Activity percentile .95 versus .80,Not run: pre-registered stop rule
+Gemma 2 2B,Selection 0.5/1/2/5 percent,Not run: pre-registered stop rule
+Gemma 2 2B,Default BOS versus no BOS,Not run: pre-registered stop rule
+Gemma 2 2B,Float32 versus BF16,Not run: pre-registered stop rule
+Gemma 2 2B,Full-panel target/background factorial,Not run: pre-registered stop rule
+Gemma 2 2B,Hindi/Urdu minus strict English identity,Not run: pre-registered stop rule
+Gemma 2 2B,Dakshina human-Roman factorial,Not run: pre-registered stop rule
+Gemma 2 2B,Released SAE-LAPE track,Not run: pre-registered stop rule
+Llama 3.2 1B,Dakshina ICU ASCII versus human Roman,Not run: pre-registered stop rule
+Llama 3.2 1B,Dakshina ICU diacritics versus human Roman,Not run: pre-registered stop rule
+Llama 3.2 1B,11 versus 9 languages,Not run: pre-registered stop rule
+Llama 3.2 1B,Activity cutoff >0 versus >0.01,Not run: pre-registered stop rule
+Llama 3.2 1B,Activity percentile .95 versus .80,Not run: pre-registered stop rule
+Llama 3.2 1B,Selection 0.5/1/2/5 percent,Not run: pre-registered stop rule
+Llama 3.2 1B,Default BOS versus no BOS,Not run: pre-registered stop rule
+Llama 3.2 1B,Float32 versus BF16,Not run: pre-registered stop rule
+Llama 3.2 1B,Full-panel target/background factorial,Not run: pre-registered stop rule
+Llama 3.2 1B,Hindi/Urdu minus strict English identity,Not run: pre-registered stop rule
+Llama 3.2 1B,Dakshina human-Roman factorial,Not run: pre-registered stop rule
+Llama 3.2 1B,Released SAE-LAPE track,Not run: pre-registered stop rule

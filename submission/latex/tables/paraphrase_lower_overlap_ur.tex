@@ -1,0 +1,26 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & Transform & Layer & Subset & $n$ & R@1 (\%) [interval] \\
+\midrule
+Qwen3 & Raw & $5$ & All accepted & $196$ & $5.6\,[2.5,8.8]$ \\
+Qwen3 & Raw & $5$ & Lower half & $98$ & $2.0\,[0.0,5.2]$ \\
+Qwen3 & Corrected & $5$ & All accepted & $196$ & $84.7\,[79.1,89.8]$ \\
+Qwen3 & Corrected & $5$ & Lower half & $98$ & $74.5\,[66.0,82.8]$ \\
+Qwen3 Base & Raw & $5$ & All accepted & $196$ & $5.6\,[2.5,8.9]$ \\
+Qwen3 Base & Raw & $5$ & Lower half & $98$ & $3.1\,[0.0,7.0]$ \\
+Qwen3 Base & Corrected & $5$ & All accepted & $196$ & $84.2\,[78.6,89.6]$ \\
+Qwen3 Base & Corrected & $5$ & Lower half & $98$ & $74.5\,[66.3,83.0]$ \\
+Llama 3.1 & Raw & $7$ & All accepted & $196$ & $59.7\,[52.3,67.3]$ \\
+Llama 3.1 & Raw & $7$ & Lower half & $98$ & $59.2\,[50.0,69.1]$ \\
+Llama 3.1 & Corrected & $1$ & All accepted & $196$ & $67.9\,[61.4,73.9]$ \\
+Llama 3.1 & Corrected & $1$ & Lower half & $98$ & $50.0\,[40.2,59.6]$ \\
+Gemma 2 & Raw & $6$ & All accepted & $196$ & $62.8\,[55.8,69.5]$ \\
+Gemma 2 & Raw & $6$ & Lower half & $98$ & $51.0\,[41.3,61.7]$ \\
+Gemma 2 & Corrected & $7$ & All accepted & $196$ & $90.8\,[86.4,94.7]$ \\
+Gemma 2 & Corrected & $7$ & Lower half & $98$ & $84.7\,[77.7,91.4]$ \\
+Sarvam 1 & Raw & $20$ & All accepted & $196$ & $0.5\,[0.0,1.6]$ \\
+Sarvam 1 & Raw & $20$ & Lower half & $98$ & $0.0\,[0.0,0.0]$ \\
+Sarvam 1 & Corrected & $20$ & All accepted & $196$ & $28.6\,[21.9,35.4]$ \\
+Sarvam 1 & Corrected & $20$ & Lower half & $98$ & $20.4\,[12.5,29.2]$ \\
+\bottomrule
+\end{tabular}

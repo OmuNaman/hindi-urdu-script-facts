@@ -1,0 +1,32 @@
+[
+  {
+    "model": "google/gemma-2-2b",
+    "mode": "native",
+    "attempt": "recovery1",
+    "resume_from": "primary"
+  },
+  {
+    "model": "google/gemma-2-2b",
+    "mode": "ascii",
+    "attempt": "recovery1",
+    "resume_from": "primary"
+  },
+  {
+    "model": "google/gemma-2-2b",
+    "mode": "diacritics",
+    "attempt": "recovery1",
+    "resume_from": "primary"
+  },
+  {
+    "model": "meta-llama/Llama-3.2-1B",
+    "mode": "native",
+    "attempt": "recovery1",
+    "resume_from": "primary"
+  },
+  {
+    "model": "meta-llama/Llama-3.2-1B",
+    "mode": "diacritics",
+    "attempt": "recovery1",
+    "resume_from": "primary"
+  }
+]

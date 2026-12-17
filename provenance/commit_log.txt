@@ -1,0 +1,65 @@
+# Development commit log
+#
+# This public repository is a curated export of a private development repository.
+# The log below is that repository's full history (48 commits), oldest first:
+# short hash, commit time (IST), message. Files exported here are byte-identical
+# to their versions at the final commit, 88e5079. Hashes in configs/ and in the
+# ending_check/ and punctuation_check/ manifests refer to these commits.
+#
+# Key pre-registration points:
+#   261a6e6, 98cac2c  causal confirmation pre-registered and clarified
+#   75b6998           final causal protocol, selection code, seeds and source hashes frozen
+#   94f3a7b           250 fresh facts selected and frozen (after 75b6998, before any inference)
+#   31ba168           Verma et al. reproduction pre-registered before model inference
+#   89d6d3e, 7b0eeb6  continuation amendment authorized
+#   5f9d24b           ending correction planned and frozen before inference
+#   ca82a82           punctuation check inputs and code frozen before inference
+
+7d671af  2026-09-29T04:01:01+05:30  Initialize reproducible tri-script research study
+4c2667b  2026-09-29T05:05:56+05:30  Complete five-model script alignment study and exploratory controls
+5080f9e  2026-09-29T13:17:24+05:30  Add confidence and geometry audits, subject controls, and hard retrieval revision
+98c9191  2026-09-29T14:10:28+05:30  Record prospective surface controls and conditional causal confirmation plan
+4779c0f  2026-09-29T15:37:04+05:30  Add surface controls, rendering audits and partial neuron-selection replication
+261a6e6  2026-09-29T16:14:54+05:30  Preregister independent causal confirmation and v4 identity controls
+98cac2c  2026-09-29T16:16:15+05:30  Clarify v4 primary raw-margin test and last-token control before inference
+75b6998  2026-09-29T16:30:25+05:30  Freeze final causal protocol, selection code, seeds and source hashes before selection
+241fece  2026-09-29T16:31:05+05:30  Make preregistered source hashes portable before cohort selection
+94f3a7b  2026-09-29T16:32:18+05:30  Freeze 250 fresh facts and document prespecified relation shortfalls
+f2d8d3a  2026-09-29T16:44:58+05:30  Implement factorial identity bootstraps, stronger retrieval controls and frozen causal analysis
+e2a009a  2026-09-29T16:54:02+05:30  Add complete v4 analysis, figures and independent causal verification
+f024184  2026-09-29T17:31:13+05:30  Complete v4 causal confirmation, stronger controls, audited reports and private release tooling
+31ba168  2026-09-29T18:30:16+05:30  Preregister full-panel Verma reproduction before model inference
+9b30f61  2026-09-29T18:37:42+05:30  Isolate reused Modal workers without changing frozen reproduction settings
+252ebdf  2026-09-29T18:54:53+05:30  Preserve partial reference counts and isolate recovery tasks
+83d935e  2026-09-29T19:10:11+05:30  Prepare gated matched-data experiments and explicit reference reporting
+e5e1e76  2026-09-29T19:10:37+05:30  Record conditional implementation choices and normalize audit log encoding
+95845cc  2026-09-29T19:14:45+05:30  Add private checksum-verified backup of lossless v5 evidence
+3f6fdc8  2026-09-29T19:26:10+05:30  Record successful count audits and add independent evidence checks
+1ab2053  2026-09-29T19:51:59+05:30  Preserve full-panel reproduction, frozen gate and verified evidence
+bf86069  2026-09-29T19:53:52+05:30  Record verified private v5 release and local package checksums
+89d6d3e  2026-09-29T21:16:32+05:30  Audit frozen reference provenance and authorize scoped v6 continuation
+7b0eeb6  2026-09-29T21:16:33+05:30  Record continuation amendment commit
+6d315e0  2026-09-29T21:20:50+05:30  Implement authorized saved-count factorial and matched romanizer runs
+2e189b3  2026-09-29T21:22:14+05:30  Restrict continuation dispatch to the two authorized models
+7589a25  2026-09-29T21:22:41+05:30  Freeze matched Dakshina rendering hashes before inference
+f14b3f9  2026-09-29T21:26:02+05:30  Add saved-data quality, ceiling, accuracy and native-confidence analyses
+30cd3af  2026-09-29T21:31:52+05:30  Prepare post-hoc donor parity checks and matched overlap analysis
+e4f08cd  2026-09-29T21:36:54+05:30  Preserve preempted factorial attempt and recover without changing analysis
+3bc13e9  2026-09-29T21:39:35+05:30  Add deterministic single-command analytical regeneration
+ea27876  2026-09-29T21:40:27+05:30  Record completed counts and ensure clean dispatch teardown
+7164958  2026-09-29T21:41:57+05:30  Add private lossless backup of all matched-count evidence
+13921f8  2026-09-29T21:50:52+05:30  Preserve count backups and prepare final verification and release
+3e578e4  2026-09-29T21:53:11+05:30  Include preserved prior figures in the analytical freeze
+380c50f  2026-09-29T22:00:44+05:30  Freeze all revision-six analytical tables figures and audit evidence
+42aeca6  2026-09-29T22:10:22+05:30  Complete frozen revision-six manuscript report and release audit
+9e3d1f5  2026-09-29T22:16:15+05:30  Record verified v6 private snapshot and immutable local package checksums
+65f1a40  2026-09-29T23:25:36+05:30  Prepare evidence-checked submission outline and storytelling plan
+35f9974  2026-09-30T00:28:30+05:30  Draft anonymous ACL review paper from frozen evidence
+09f1207  2026-09-30T01:53:07+05:30  Revise anonymous submission paper with verified evidence and compact appendix
+5f9d24b  2026-09-30T04:05:22+05:30  Plan and freeze exploratory ending correction before inference
+8177511  2026-09-30T04:21:19+05:30  Preserve all ending-correction results and original-output parity checks
+ab2950a  2026-09-30T04:42:25+05:30  Rewrite review paper around subject transfer and add ending sensitivity
+923590f  2026-09-30T05:00:51+05:30  Plan paired punctuation check and Urdu state numerical investigation
+ca82a82  2026-09-30T05:06:04+05:30  Freeze punctuation inputs and tested follow-up implementation before inference
+106dbd5  2026-09-30T05:34:32+05:30  Revise paper with restored controls and committed punctuation diagnostics
+88e5079  2026-09-30T05:36:08+05:30  Preserve byte-exact follow-up records and binary state checks

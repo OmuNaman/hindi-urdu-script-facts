@@ -1,0 +1,3 @@
+key,billions,source_file,source_line,source_sha256,source_excerpt
+MinParams,2,reports/revision-v6/paper_draft.md,23,893ca5f41d85c31357809ef97dae52c7dc10289986b43a959e884507a56c720b,"The five principal checkpoints are Qwen3 8B, Qwen3 8B Base, Llama 3.1 8B, Gemma 2 9B and Sarvam 1, at pinned revisions. Sarvam is approximately 2B; the five checkpoints are neither size-matched nor five independent families. "
+MaxParams,9,reports/revision-v6/paper_draft.md,23,893ca5f41d85c31357809ef97dae52c7dc10289986b43a959e884507a56c720b,"The five principal checkpoints are Qwen3 8B, Qwen3 8B Base, Llama 3.1 8B, Gemma 2 9B and Sarvam 1, at pinned revisions. Sarvam is approximately 2B; the five checkpoints are neither size-matched nor five independent families. "

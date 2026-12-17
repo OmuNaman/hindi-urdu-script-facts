@@ -1,0 +1,14 @@
+{
+  "rows": 16000,
+  "pairs_per_condition": 2000,
+  "conditions": [
+    "deranged",
+    "protected_shuffled",
+    "random_same_length",
+    "sentence_shuffled"
+  ],
+  "sha256": {
+    "surface_inputs.jsonl": "e0f940294575600c879332eff78c6d8f4565bce326b99ff0cb3c9afee949f152",
+    "surface_word_audit.jsonl": "5eb1a7856ea072fd4c09faa89d094fb9947aab1910ab9fc8f1262e2add3e2e5b"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "prepared_utc": "2026-09-29T23:36:03.944874+00:00",
+  "n_per_source": 461,
+  "n": 922,
+  "batch_size": 24,
+  "batches": 39,
+  "bootstrap_seed": 20261004,
+  "bootstrap_draws": 2000,
+  "source_sha256": {
+    "data/revision-v3/corrected_composition.jsonl": "6b45a16a3ebbf0b8a356af4736bb94009b6a8c31ffe968ab0ecbf316e3f4c56c",
+    "data/revision-v3/surface_inputs.jsonl": "faf3efe6a4e2b330640e5d68803e0d6d47538754a29e2b14d03303fbeaf287e6",
+    "data/revision-v4/subject_facts.jsonl": "4eb5309700ebf6907eb2491d1fa57d098d21551c4fa3fa4f2b37b43f06ff1c5c",
+    "ending_check/inputs/corrected.jsonl": "b39eec5cedbe69a263bf1bdd00d6cd58d9b842abce36a65146ad608b9355bf01",
+    "configs/models.json": "7fbe51ea71129e8fb3f7b36d3c92e32ced673cb2c7c249ca7a181d7bae7aa9d3",
+    "src/inference.py": "5c52c4c031ed3425aa120ab34c103e4ca6303cc856761230b02cbff66c975545",
+    "src/subject_patch_v4.py": "a43f73c2d0fb1422350b96caf1356cf91b2b0257418db603877941c79103ccb3",
+    "src/causal_design_v4.py": "30c0ed51008d631a430c240d58d29efe0a919e3ca09aa402c5f63a02f6c3c896",
+    "reports/revision-v5/tables/retained_v3_rendering_comparison.csv": "1d29574ec62adeeca8bf38a98f132b2e7b297d472b527d8a10552c8ba3fab862",
+    "results/surface-v3/google--gemma-2-9b/predictions.jsonl": "8ed02363588fd1117e097d77d1765684104fa4a279c524ba3d14eb5d535a3f1b",
+    "results/surface-v3/meta-llama--Llama-3.1-8B/predictions.jsonl": "e2251accff167951e95fc683e3f99e00aa2627592a163abdf9f2e7f09bdc6928",
+    "results/surface-v3/Qwen--Qwen3-8B/predictions.jsonl": "03f9f08a96722ab47dbf754e6a5a656d5e639b251f46671952beabdd74d0e050",
+    "results/surface-v3/Qwen--Qwen3-8B-Base/predictions.jsonl": "19dadea26e960a2b91059eee95c46680bd9b72ef5f4d51afa87794de304915bf",
+    "results/surface-v3/sarvamai--sarvam-1/predictions.jsonl": "2cd6075c697223a980acef2ac7f01e92ba25f0be100802eede98ca7602eef061"
+  },
+  "input_sha256": {
+    "punctuation_check/inputs/batches.json": "12909d86c55139c16c5ac298df933509efb3289c2d46e36170a1c784bf70ca84",
+    "punctuation_check/inputs/corrected.jsonl": "f08e4fe3adc0b8d0b3576d56678402d54070b648ba1f02de2c02e61d3bdf34ef",
+    "punctuation_check/inputs/edits.csv": "8d90baaad741e765e44c863b9a95d0410ba5987ba8d764bced5a0061f9d346da"
+  }
+}

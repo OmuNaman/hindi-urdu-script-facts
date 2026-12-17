@@ -1,0 +1,13 @@
+{
+  "prereg_verma_repro.md": "d410e021896204027796fe2d39abd047b7e82c1256541ef8b2d30766b4adbe58",
+  "modal_verma_v5.py": "75e62719166e20242acc3f8be22156f012ba8ad839ae0e4229e4780d5d6907e8",
+  "scripts/prepare_verma_v5.py": "56368974c33761570e8a17f8cffc88fb6057c460b2df907d63d21b345b8dbb18",
+  "scripts/digitize_verma_v5.py": "583a04a937f2de019e1c98cac74089e2a7dc7a953147525f506f24ff6fbc786c",
+  "scripts/verma_v5_auxiliary.py": "8cbb3e157de94d41d7034699301739ee7b8648c9f37197e77a9d117b99cd1787",
+  "scripts/analyze_verma_v5.py": "4aef80e8f645e5887c10243e20cf9c6110034fd2761ee6c2b73f3dabd44dfa29",
+  "configs/revision-v5/setup.json": "9198d63ef96b7661b142bdfcd004278be7ee20ac10c94d85e41aa8db6ebdb40e",
+  "configs/revision-v5/dakshina_manifest.json": "b72ba76ca908815e3c5752e9c84cfccc557cc4ab682ab4f8c871484800ec481a",
+  "reports/revision-v5/setup/import_only.patch": "5294e90f3e17259cd2ca2f6e2e0aeffad4f59721261d1d9f1cb00862ed0dc025",
+  "reports/revision-v5/setup/environment.log": "736aa6fc7046c1cc5c8c8142aa7b406be2fd88c2af90ebba0b48d09a6e750f6e",
+  "reports/revision-v5/digitization/digitized_bars.json": "2e276075f7b7583d0a8e477349c9c324748fee082e0fe2f42169f0541a8ae83e"
+}

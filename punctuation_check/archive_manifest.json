@@ -1,0 +1,226 @@
+{
+  "plan_commit": "923590f",
+  "execution_commit": "ca82a8211a743f848671cafa44445fa103821b32",
+  "run_count": 5,
+  "failures": 0,
+  "automatic_retries": 0,
+  "original_option_logit_max_error": 0,
+  "source_inputs_unchanged": true,
+  "files": [
+    {
+      "path": "punctuation_check/inputs/batches.json",
+      "bytes": 1842469,
+      "sha256": "12909d86c55139c16c5ac298df933509efb3289c2d46e36170a1c784bf70ca84"
+    },
+    {
+      "path": "punctuation_check/inputs/corrected.jsonl",
+      "bytes": 917933,
+      "sha256": "f08e4fe3adc0b8d0b3576d56678402d54070b648ba1f02de2c02e61d3bdf34ef"
+    },
+    {
+      "path": "punctuation_check/inputs/edits.csv",
+      "bytes": 98035,
+      "sha256": "8d90baaad741e765e44c863b9a95d0410ba5987ba8d764bced5a0061f9d346da"
+    },
+    {
+      "path": "punctuation_check/inputs/manifest.json",
+      "bytes": 2240,
+      "sha256": "2fbfe9c44a0941b3a154521f4370d21352e13f862bbf316624313f456ef8331d"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/launch.json",
+      "bytes": 754,
+      "sha256": "9cc582a10675fdeba67c02efc69a90fca7580f72ea6336423e4e7c0ac0340d18"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/punctuation_logits.jsonl",
+      "bytes": 577255,
+      "sha256": "22f3bc1e611ca4cd116a5c31079dc9ca979ca3e1813070a0baa0d7cb1cd7fa9c"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/punctuation_parity.csv",
+      "bytes": 32961,
+      "sha256": "a2d85e0b2c3ccfc68a56d43fc22124f04431fd564158544bab443a7ecfb846fb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/return.json",
+      "bytes": 488,
+      "sha256": "cd35c6008aca6286c0e860b11b31b8e989972b1feae90be0835e35ac497948b6"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/run.json",
+      "bytes": 471,
+      "sha256": "37e45e4dd8634d944b8f2f3c8d3568a574e87c589523a11c75b834d99187dc0c"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/state_diagnostics.csv",
+      "bytes": 944898,
+      "sha256": "cd79a31ce014db3c7141667fd06e2ebf67d8373b7dd230336d3b720a860202f0"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/state_shapes.csv",
+      "bytes": 264,
+      "sha256": "1f7314510800af7098ba13e2f62eee7cc891919caa7ffb7ca005ed27b4f683f4"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/google--gemma-2-9b/subject_states.npz",
+      "bytes": 33447371,
+      "sha256": "9f12dcc785db175a668445832f4c281f9345e30bc39d25dd6e5809d53aae0a29"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/launch.json",
+      "bytes": 766,
+      "sha256": "30b84e8c47a15fd476390b9b1c380e60e0c660866291d446fbd8ac67d370ff74"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/launch.json",
+      "bytes": 754,
+      "sha256": "9cc582a10675fdeba67c02efc69a90fca7580f72ea6336423e4e7c0ac0340d18"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/punctuation_logits.jsonl",
+      "bytes": 487444,
+      "sha256": "57027f00d8057514870569673d32c7f329a34b90bf85a13dea67292f4f335ebb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/punctuation_parity.csv",
+      "bytes": 32961,
+      "sha256": "a2d85e0b2c3ccfc68a56d43fc22124f04431fd564158544bab443a7ecfb846fb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/return.json",
+      "bytes": 495,
+      "sha256": "2222d3397a1ca1c24f316123abae363ee9b1687413e3d2c1e200ac588309ac95"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/run.json",
+      "bytes": 478,
+      "sha256": "d7ea55f8757e4af8161cc7cf435c36dfbfcabf4c9777f72509f7d388fb2bed99"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/state_diagnostics.csv",
+      "bytes": 620491,
+      "sha256": "744c1484195682a8018fa40eac11b6e17a1fdac8efd4db6f566fc85fd8975a9f"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/state_shapes.csv",
+      "bytes": 212,
+      "sha256": "6ea4cae12192b393a86ca0a06ee2617fa7e9e32fcbaad821942acb1f615cc530"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/meta-llama--Llama-3.1-8B/subject_states.npz",
+      "bytes": 26503552,
+      "sha256": "15f29b598fd1f3c6143345baf7ce5786e756e43154f15a719e149fc7423eb6cd"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B/launch.json",
+      "bytes": 754,
+      "sha256": "9cc582a10675fdeba67c02efc69a90fca7580f72ea6336423e4e7c0ac0340d18"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B/punctuation_logits.jsonl",
+      "bytes": 486705,
+      "sha256": "4cc57549552f24364811232e06324858bd1a942cfe56a9a13e670efb2ffbe4de"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B/punctuation_parity.csv",
+      "bytes": 32961,
+      "sha256": "a2d85e0b2c3ccfc68a56d43fc22124f04431fd564158544bab443a7ecfb846fb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B/return.json",
+      "bytes": 340,
+      "sha256": "651b8d59a39a6669ef86e21cc271fce5a0749b01af93c742b1f47296f52d98a0"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B/run.json",
+      "bytes": 328,
+      "sha256": "c11c44bac68a45e8225d68e82bad09e9c731d5e597c0e7a26f0487c8742db395"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B-Base/launch.json",
+      "bytes": 754,
+      "sha256": "9cc582a10675fdeba67c02efc69a90fca7580f72ea6336423e4e7c0ac0340d18"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B-Base/punctuation_logits.jsonl",
+      "bytes": 481378,
+      "sha256": "594c8ceaa0ea8698bcde7de3a701c2b654145e7563e3fd2a64dc8914b335f084"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B-Base/punctuation_parity.csv",
+      "bytes": 32961,
+      "sha256": "a2d85e0b2c3ccfc68a56d43fc22124f04431fd564158544bab443a7ecfb846fb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B-Base/return.json",
+      "bytes": 345,
+      "sha256": "32d3e1b85e9a16afe545658030631580a21101d28e71d8846a3eccfee9ac0488"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/Qwen--Qwen3-8B-Base/run.json",
+      "bytes": 333,
+      "sha256": "339fd8e35c951f1a09f70c00f80a4a21a94f0c1163d82f06e6813c9692d2b429"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/runs.json",
+      "bytes": 2179,
+      "sha256": "fb036dc42cc3991cd5d7754b74d916baa7c149a7749662324fca22c6886d99bb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/sarvamai--sarvam-1/launch.json",
+      "bytes": 754,
+      "sha256": "9cc582a10675fdeba67c02efc69a90fca7580f72ea6336423e4e7c0ac0340d18"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/sarvamai--sarvam-1/punctuation_logits.jsonl",
+      "bytes": 488522,
+      "sha256": "28e272da43aa6504a4f0322d8b2741a86bd82154dd56c0920270a34f6c78bb5a"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/sarvamai--sarvam-1/punctuation_parity.csv",
+      "bytes": 32961,
+      "sha256": "a2d85e0b2c3ccfc68a56d43fc22124f04431fd564158544bab443a7ecfb846fb"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/sarvamai--sarvam-1/return.json",
+      "bytes": 343,
+      "sha256": "9ac186ed6e6c6a79f6ae004b4a0b2e433080f94382a272948ca43a34a2b63bc8"
+    },
+    {
+      "path": "punctuation_check/results/ca82a8211a743f848671cafa44445fa103821b32/sarvamai--sarvam-1/run.json",
+      "bytes": 331,
+      "sha256": "f51f69366a51e30ada94216b79f65c02af4a8b3a812ef27607d623bd6e596519"
+    },
+    {
+      "path": "punctuation_check/analysis/ca82a8211a743f848671cafa44445fa103821b32/accuracy.csv",
+      "bytes": 4276,
+      "sha256": "76b3ef015631727d828e50fb923889677411d0705dd23f7205dbba26a2626f84"
+    },
+    {
+      "path": "punctuation_check/analysis/ca82a8211a743f848671cafa44445fa103821b32/additional_provenance.json",
+      "bytes": 864,
+      "sha256": "681a9a0c07e212be623f5ee273dd48873ac70e4b7bdb94b981ba1b6ce240565f"
+    },
+    {
+      "path": "punctuation_check/analysis/ca82a8211a743f848671cafa44445fa103821b32/manifest.json",
+      "bytes": 6245,
+      "sha256": "5aa344d2e1e683f636f5efde78bc62922f2e0deb20b3b46841e2c1f25b134753"
+    },
+    {
+      "path": "punctuation_check/analysis/ca82a8211a743f848671cafa44445fa103821b32/per_fact.csv",
+      "bytes": 259966,
+      "sha256": "25caa8b4aed0f91e789a85ff4efdfaf058ecba3508c804e6283031618247cf22"
+    },
+    {
+      "path": "punctuation_check/analysis/ca82a8211a743f848671cafa44445fa103821b32/state_details.csv",
+      "bytes": 1859241,
+      "sha256": "f575e22bc886b27be7dd8e8e9e5d6f27c27d240a1679cbe46aa8c9fa2effd25f"
+    },
+    {
+      "path": "punctuation_check/analysis/ca82a8211a743f848671cafa44445fa103821b32/state_summary.csv",
+      "bytes": 2272,
+      "sha256": "260383d2e503ae3b068349b9f406e410eb118c7ef2608b1810baa272ff3c343a"
+    }
+  ]
+}

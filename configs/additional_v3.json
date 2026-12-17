@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sentence-transformers/LaBSE",
+    "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+    "access": true
+  },
+  {
+    "id": "meta-llama/Llama-3.2-1B",
+    "access": false,
+    "error": "GatedRepoError"
+  },
+  {
+    "id": "google/gemma-2-2b",
+    "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+    "access": true
+  }
+]

@@ -1,0 +1,9 @@
+model,row,method,result
+Gemma 2 2B,1,Published Hindi raw-neuron bar,0.101512; CI unavailable
+Gemma 2 2B,2,Released code + import-only repair; FLORES+ full 11,"ASCII: 0.160858 [0.155, 0.168]; diacritics: 0.101512 [0.096, 0.105]"
+Gemma 2 2B,3,Released code; Dakshina human Roman,Not run: pre-registered stop rule
+Gemma 2 2B,4,Our adaptation; same Dakshina items,Not run: pre-registered stop rule
+Llama 3.2 1B,1,Published Hindi raw-neuron bar,0.102941; CI unavailable
+Llama 3.2 1B,2,Released code + import-only repair; FLORES+ full 11,"ASCII: 0.168459 [0.161, 0.174]; diacritics: 0.102941 [0.101, 0.112]"
+Llama 3.2 1B,3,Released code; Dakshina human Roman,Not run: pre-registered stop rule
+Llama 3.2 1B,4,Our adaptation; same Dakshina items,Not run: pre-registered stop rule

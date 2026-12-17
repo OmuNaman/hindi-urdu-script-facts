@@ -1,0 +1,5 @@
+model,variant,published_raw_bars,within_0.03,within_digitization_uncertainty_0.002,max_absolute_difference,mean_absolute_difference
+Gemma 2 2B,ascii,20,16,11,0.05999417277486911,0.013071804045176683
+Gemma 2 2B,diacritics,20,20,20,5.53956834528635e-07,2.3788944069192242e-07
+Llama 3.2 1B,ascii,20,17,2,0.0855288641571195,0.013703766916748414
+Llama 3.2 1B,diacritics,20,20,20,6.043956043959992e-07,2.5461553650892555e-07

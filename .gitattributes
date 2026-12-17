@@ -1,0 +1,5 @@
+# Keep exact bytes on every platform: manifests in configs/, ending_check/ and
+# punctuation_check/ pin SHA-256 hashes of files in this repository.
+* -text
+*.pdf binary
+*.png binary

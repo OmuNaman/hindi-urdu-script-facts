@@ -1,0 +1,171 @@
+{
+  "item_id": "mlama:P36:Q36:Q270",
+  "cohort": "older Hindi-source recognition cohort; not one of the fresh causal facts",
+  "renderings": {
+    "deva": {
+      "question": "पोलैंड की राजधानी ____ है।",
+      "options": [
+        "Limerick",
+        "Venice",
+        "Bern",
+        "Warsaw"
+      ],
+      "answer_index": 3,
+      "provenance": [
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 85,
+          "column": "question",
+          "value": "पोलैंड की राजधानी ____ है।",
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        },
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 85,
+          "column": "options",
+          "value": [
+            "Limerick",
+            "Venice",
+            "Bern",
+            "Warsaw"
+          ],
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        },
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 85,
+          "column": "answer_index",
+          "value": 3,
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        }
+      ],
+      "full_saved_prompt": "Choose the correct option. Reply with one letter: A, B, C, or D.\nQuestion: पोलैंड की राजधानी ____ है।\nA. Limerick\nB. Venice\nC. Bern\nD. Warsaw\nAnswer:"
+    },
+    "urdu": {
+      "question": "پولینڈ کی راجدھانی ____ ہیث",
+      "options": [
+        "Limerick",
+        "Venice",
+        "Bern",
+        "Warsaw"
+      ],
+      "answer_index": 3,
+      "provenance": [
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 86,
+          "column": "question",
+          "value": "پولینڈ کی راجدھانی ____ ہیث",
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        },
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 86,
+          "column": "options",
+          "value": [
+            "Limerick",
+            "Venice",
+            "Bern",
+            "Warsaw"
+          ],
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        },
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 86,
+          "column": "answer_index",
+          "value": 3,
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        }
+      ],
+      "full_saved_prompt": "Choose the correct option. Reply with one letter: A, B, C, or D.\nQuestion: پولینڈ کی راجدھانی ____ ہیث\nA. Limerick\nB. Venice\nC. Bern\nD. Warsaw\nAnswer:"
+    },
+    "roman": {
+      "question": "polaimdd kii raajadhaanii ____ hai.",
+      "options": [
+        "Limerick",
+        "Venice",
+        "Bern",
+        "Warsaw"
+      ],
+      "answer_index": 3,
+      "provenance": [
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 87,
+          "column": "question",
+          "value": "polaimdd kii raajadhaanii ____ hai.",
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        },
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 87,
+          "column": "options",
+          "value": [
+            "Limerick",
+            "Venice",
+            "Bern",
+            "Warsaw"
+          ],
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        },
+        {
+          "file": "data/processed/facts.jsonl",
+          "row": 87,
+          "column": "answer_index",
+          "value": 3,
+          "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+        }
+      ],
+      "full_saved_prompt": "Choose the correct option. Reply with one letter: A, B, C, or D.\nQuestion: polaimdd kii raajadhaanii ____ hai.\nA. Limerick\nB. Venice\nC. Bern\nD. Warsaw\nAnswer:"
+    },
+    "word_composed": {
+      "question": "poland ki rajdhani ____ hai।",
+      "options": [
+        "Limerick",
+        "Venice",
+        "Bern",
+        "Warsaw"
+      ],
+      "answer_index": 3,
+      "provenance": [
+        {
+          "file": "data/revision-v3/corrected_composition.jsonl",
+          "row": 25,
+          "column": "question",
+          "value": "poland ki rajdhani ____ hai।",
+          "sha256": "6b45a16a3ebbf0b8a356af4736bb94009b6a8c31ffe968ab0ecbf316e3f4c56c"
+        },
+        {
+          "file": "data/revision-v3/corrected_composition.jsonl",
+          "row": 25,
+          "column": "options",
+          "value": [
+            "Limerick",
+            "Venice",
+            "Bern",
+            "Warsaw"
+          ],
+          "sha256": "6b45a16a3ebbf0b8a356af4736bb94009b6a8c31ffe968ab0ecbf316e3f4c56c"
+        },
+        {
+          "file": "data/revision-v3/corrected_composition.jsonl",
+          "row": 25,
+          "column": "answer_index",
+          "value": 3,
+          "sha256": "6b45a16a3ebbf0b8a356af4736bb94009b6a8c31ffe968ab0ecbf316e3f4c56c"
+        }
+      ],
+      "full_saved_prompt": "Choose the correct option. Reply with one letter: A, B, C, or D.\nQuestion: poland ki rajdhani ____ hai।\nA. Limerick\nB. Venice\nC. Bern\nD. Warsaw\nAnswer:"
+    }
+  },
+  "native_corrupted_prompt": "Choose the correct option. Reply with one letter: A, B, C, or D.\nQuestion: काउंटी लिमरिक की राजधानी ____ है।\nA. Limerick\nB. Venice\nC. Bern\nD. Warsaw\nAnswer:",
+  "native_corruption_source": {
+    "file": "data/processed/facts.jsonl",
+    "row": 85,
+    "column": "corrupt_text",
+    "value": "Choose the correct option. Reply with one letter: A, B, C, or D.\nQuestion: काउंटी लिमरिक की राजधानी ____ है।\nA. Limerick\nB. Venice\nC. Bern\nD. Warsaw\nAnswer:",
+    "sha256": "8a387824d012c6abc40ff8649d04502b80b7bb292ce635798ff8018e65c54172"
+  },
+  "caution": "Word-composed corrupt_text is inherited native metadata and must not be presented as a composed corrupted prompt. The clean word-composed question is the evaluated field."
+}

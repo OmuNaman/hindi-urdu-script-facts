@@ -1,0 +1,14 @@
+{
+  "prereg_causal_v2.md": "e7b882a824d63870e40e525314a723ed223aa29c6325d05e421729cf0ac4c297",
+  "configs/causal_v4.json": "7fc9c4323ea450df7b41b14e776fadbb69343876eaf01856f3e57c24e9e757c8",
+  "configs/models.json": "2cf78fe447ee53dae82a6e9df21a9d6f7f958e7ec2d3397eb23655cc9fe10d6a",
+  "src/causal_design_v4.py": "30c0ed51008d631a430c240d58d29efe0a919e3ca09aa402c5f63a02f6c3c896",
+  "src/subject_patch_v4.py": "a43f73c2d0fb1422350b96caf1356cf91b2b0257418db603877941c79103ccb3",
+  "src/inference.py": "5c52c4c031ed3425aa120ab34c103e4ca6303cc856761230b02cbff66c975545",
+  "modal_causal_v4.py": "d1869058ea1665f1e9dc72f448700666ad7746b7cdc76342312f483cedef3965",
+  "scripts/prepare_causal_v4.py": "5cfa4e1120438029f81956557b3eda3c720e2a40b50a8a1d60acaa079e00d156",
+  "scripts/prepare_data.py": "d92279d769e58da5b987a4728375a568593701e401aac9d834d8df163a8e919e",
+  "scripts/prepare_revision_v3.py": "3c6ef97da68d87b73e7a172cfab7dbc7c941250d3bf925195463c2603cf6e052",
+  "scripts/hutrans_compat.py": "ee0c966405725078fffc38cd14ada50ef425fcdbc315c687e638381815e4eefa",
+  "tests/test_causal_v4.py": "f6bafedc2b4ffbdbc58ef904f52abd5dffe79238d99267d772d6af457d1408ac"
+}

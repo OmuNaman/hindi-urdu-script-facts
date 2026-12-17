@@ -1,0 +1,7 @@
+{
+  "tag": "samewords-v6-analysis-freeze",
+  "analytical_commit": "380c50f00b2ebb44297acab9f20d993ca24913fc",
+  "manifest_sha256": "455d28dce73e8333e3b21de51a10cef75518750c21c5b269c41f51db69c87de7",
+  "artifact_count": 150,
+  "drafting_started_after_tag": true
+}

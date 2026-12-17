@@ -1,0 +1,22 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.env*
+.venv/
+
+# Not redistributed: source data, raw model outputs, weights (see DATA.md)
+data/
+results/
+references/
+artifacts/
+logs/
+*.npz
+*.pt
+*.safetensors
+budget_ledger.json
+budget_ledger.json.lock
+
+# Written by the paper builders (rebuild_paper_displays.py)
+submission/trace/
+submission/qa/
+submission/readability_revision/

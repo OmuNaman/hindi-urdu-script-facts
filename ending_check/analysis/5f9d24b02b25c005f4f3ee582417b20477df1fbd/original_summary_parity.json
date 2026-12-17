@@ -1,0 +1,1052 @@
+[
+  {
+    "comparison": "Qwen--Qwen3-8B:control",
+    "passes": true,
+    "differences": {
+      "mean": -4.440892098500626e-16,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 5.551115123125783e-17,
+      "hi": -2.220446049250313e-16,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:roman:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B:urdu:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:control",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 5.551115123125783e-17,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 5.551115123125783e-17,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:roman:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "Qwen--Qwen3-8B-Base:urdu:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:control",
+    "passes": true,
+    "differences": {
+      "mean": 5.551115123125783e-17,
+      "lo": 0.0,
+      "hi": 5.551115123125783e-17,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman",
+    "passes": true,
+    "differences": {
+      "mean": 2.7755575615628914e-17,
+      "lo": 6.245004513516506e-17,
+      "hi": 8.326672684688674e-17,
+      "p": 2.47198095326695e-17
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu",
+    "passes": true,
+    "differences": {
+      "mean": 6.938893903907228e-17,
+      "lo": -5.551115123125783e-17,
+      "hi": 0.0,
+      "p": 6.938893903907228e-17
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:roman:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "meta-llama--Llama-3.1-8B:urdu:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:control",
+    "passes": true,
+    "differences": {
+      "mean": 5.551115123125783e-17,
+      "lo": 5.551115123125783e-17,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 5.551115123125783e-17,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu",
+    "passes": true,
+    "differences": {
+      "mean": 5.551115123125783e-17,
+      "lo": 2.7755575615628914e-17,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:roman:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "google--gemma-2-9b:urdu:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:control",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 5.551115123125783e-17,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu",
+    "passes": true,
+    "differences": {
+      "mean": 5.551115123125783e-17,
+      "lo": 5.551115123125783e-17,
+      "hi": 0.0,
+      "p": 3.122502256758253e-17
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:roman:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:same_script:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:same_script:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:same_script:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:deva:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:deva:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:deva:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:unrelated:net_accuracy_change",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:unrelated:harm_already_correct",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  },
+  {
+    "comparison": "sarvamai--sarvam-1:urdu:unrelated:rescue_all_wrong",
+    "passes": true,
+    "differences": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 0.0
+    }
+  }
+]
